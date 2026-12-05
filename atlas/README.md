@@ -1,6 +1,6 @@
 # rnd-data: how it works
 
-Mapped at 2026-12-05 from commit 9404eb7 by Atlas 1.26.0.
+Mapped at 2026-12-05 from commit 0f7e9f1 by Atlas 1.28.0.
 
 ## What this is
 
@@ -8,9 +8,9 @@ The raw data behind the studio's research: every run's receipts and outputs, wit
 
 6 parts, mostly shell (79 files), Python (70), CSS (2), TypeScript (2), Astro (1), JavaScript (1) and Rust (1). Work enters through 4 doors; CI and Release each reach 3 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.
 
-## What changed since 2026-11-25 (890653c)
+## What changed since 2026-12-05 (9404eb7)
 
-Nothing structural changed since 2026-11-25; 2 files changed content.
+Nothing structural changed since 2026-12-05; 1 file changed content.
 
 ## What comes in
 
@@ -65,7 +65,7 @@ Nothing in this repository writes to a tracked place this map can see.
 
 ## Hand-authored
 
-People write .github/, the repository root, runs/ and site/; 84 writes with paths built at run time may land here.
+People write .github/, the repository root and site/. The data in runs/ is written by no code this map names; 84 writes with paths built at run time may land here.
 
 ## Where to start
 
