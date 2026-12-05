@@ -8524,11 +8524,11 @@
           "path": "site/astro.config.mjs"
         },
         {
-          "hash": "bfaee447202e6cfb7fb65fc5cd0cb76a062e54ad35d3fcefdcc0b9c7d9615d43",
+          "hash": "1d612a486e6f027e99f0ff80ac9355c1ae4fa5b1f6844fd82165259adf4716f9",
           "path": "site/package-lock.json"
         },
         {
-          "hash": "3d6a0ba855f8b5fdd67cf410eca7311b73b2cc857a2758f8899d0b4c8e9528d9",
+          "hash": "0b160438385bead1ea3bcf51bd088c6fd3974229021a376667dab925ee301398",
           "path": "site/package.json"
         },
         {
@@ -9652,7 +9652,7 @@
   ],
   "engine": "1.26.0",
   "generatedFrom": {
-    "commit": "890653c5949c9c368faea783ff5535802eefbec6",
+    "commit": "9404eb79271c148e3d77105a001ced4ea3a12f07",
     "tracked": 1266
   },
   "landings": [
