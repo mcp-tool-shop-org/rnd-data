@@ -1,27 +1,35 @@
 # rnd-data: how it works
 
-Mapped at 2026-12-05 from commit 0f7e9f1 by Atlas 1.28.0.
+Mapped at 2026-12-08 from commit bf30659 by Atlas 1.28.0.
 
 ## What this is
 
 The raw data behind the studio's research: every run's receipts and outputs, with a manifest per run (rnd-data-run/v1) that pins each file by SHA-256, plus its MIT read-only Python package under src/. (written by a person)
 
-6 parts, mostly shell (79 files), Python (70), CSS (2), TypeScript (2), Astro (1), JavaScript (1) and Rust (1). Work enters through 4 doors; CI and Release each reach 3 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.
+7 parts, in shell (79 files), Python (73 files), CSS (2 files), TypeScript (2 files), Astro (1 file), JavaScript (1 file) and Rust (1 file). Work enters through 5 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.
 
-## What changed since 2026-12-05 (9404eb7)
+## What changed since 2026-12-05 (0f7e9f1)
 
-Nothing structural changed since 2026-12-05; 1 file changed content.
+- fuzz now imports src.
+- tests now imports fuzz.
+- CI's push trigger now also names `CONTRIBUTING.md`, `fuzz/**` and `uv.lock`.
+- CI now also checks fuzz/.
+- Release now also starts when a tag matching `v*` is pushed.
+- And 3 more changes to doors.
+- fuzz is a new part, drawn from `fuzz/**`.
+- 7 files added and 8 changed content, across 5 parts.
 
 ## What comes in
 
-1. **CI.** On a pull request to main; on a push to main touching 13 paths; or by hand. Runs src/rnd_data/cli.py, tests/ and verify.sh; checks src/.
-2. **Release.** When a release is published; or by hand. Runs src/rnd_data/__init__.py, tests/ and verify.sh; checks src/.
+1. **CI.** On a pull request to main; on a push to main touching 16 paths; or by hand. Runs src/rnd_data/cli.py, tests/ and verify.sh; checks fuzz/ and src/.
+2. **Release.** When a tag matching `v*` is pushed; or by hand. Runs src/rnd_data/__init__.py, tests/ and verify.sh; checks fuzz/ and src/.
 3. **Deploy site to GitHub Pages.** On a push to main touching 2 paths; or by hand. Runs site/astro.config.mjs and site/src/.
-4. **rnd-data** (a command people run). Runs src/rnd_data/cli.py.
+4. **OpenSSF Scorecard.** On a `branch_protection_rule` event; on a schedule (`23 1 * * 1`), Monday at 01:23 UTC; or by hand. Runs no file this map can see.
+5. **rnd-data** (a command people run). Runs src/rnd_data/cli.py.
 
 ## What happens through CI
 
-1. The workflow runs verify.sh in the repository root, src/rnd_data/cli.py in src and tests/ in tests; it checks src/ in src.
+1. The workflow runs verify.sh in the repository root, src/rnd_data/cli.py in src and tests/ in tests; it checks fuzz/ in fuzz and src/ in src.
 
 ## Who reads the results
 
@@ -29,15 +37,18 @@ CI writes nothing this map can see.
 
 ## The other doors
 
-**Release** runs src/rnd_data/__init__.py, tests/ and verify.sh, checks src/, and publishes to PyPI.
+**Release** runs src/rnd_data/__init__.py, tests/ and verify.sh, checks fuzz/ and src/, publishes to PyPI, creates a GitHub release, and uploads release-assets/* and files named at run time to the release.
 
 **Deploy site to GitHub Pages** runs site/astro.config.mjs and site/src/, and deploys the site.
+
+**OpenSSF Scorecard** runs no file this map can see and uploads a SARIF report to code scanning.
 
 **rnd-data** (a command people run) runs src/rnd_data/cli.py.
 
 ## What breaks what
 
-- **src** is imported only from tests, by 1 part (tests), and sits on the path of 3 doors.
+- **src** is imported by 1 part (fuzz), and by 1 more only from tests; it sits on the path of 3 doors.
+- **fuzz** is imported only from tests, by 1 part (tests), and sits on the path of 2 doors.
 - **the repository root** is imported by no other part and sits on the path of 2 doors.
 - **tests** is imported by no other part and sits on the path of 2 doors.
 

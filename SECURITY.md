@@ -22,8 +22,9 @@ rnd-data is public raw data, so the risks are about what reaches it. Report:
 
 ## Reporting a Vulnerability
 
-Report it privately, through GitHub's private vulnerability reporting (the repository's **Security** tab →
-**Report a vulnerability**), or by email: **64996768+mcp-tool-shop@users.noreply.github.com**
+Report it privately through [GitHub private vulnerability reporting](https://github.com/mcp-tool-shop-org/rnd-data/security/advisories/new)
+(the repository's **Security** tab → **Report a vulnerability**), or by email:
+**64996768+mcp-tool-shop@users.noreply.github.com**
 
 Please don't open a public issue, which would repeat the material.
 

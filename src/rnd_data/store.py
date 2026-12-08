@@ -17,9 +17,9 @@ from .schema import (
     validate_file,
 )
 
-_HEX_RE = re.compile(r"^[0-9a-f]+$")
-_SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
-_SAFE_RUN_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
+_HEX_RE = re.compile(r"^[0-9a-f]+\Z")
+_SHA256_RE = re.compile(r"^[0-9a-f]{64}\Z")
+_SAFE_RUN_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*\Z")
 
 
 class RndDataError(Exception):

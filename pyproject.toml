@@ -30,12 +30,21 @@ dependencies = []
 dev = [
     "build>=1.0",
     "coverage>=7.0",
+    "pip-audit>=2.10.1",
     "pytest>=8.0",
     "pytest-cov>=5.0",
     "ruff>=0.5",
     "setuptools>=77",
     "twine>=5.0",
 ]
+
+[dependency-groups]
+verify = [
+    "mcptoolshop-rnd",
+]
+
+[tool.uv.sources]
+mcptoolshop-rnd = { git = "https://github.com/mcp-tool-shop-org/rnd", rev = "77978647b10b191a15490826860592da8f436961" }
 
 [project.urls]
 Homepage = "https://mcp-tool-shop-org.github.io/rnd-data/"

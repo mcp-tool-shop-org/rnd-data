@@ -1,28 +1,15 @@
 name: Release
 
-# Publishes rnd-data to PyPI when a GitHub release is published.
+# Publishes rnd-data to PyPI and seals an immutable, SLSA-attested, Cosign-signed
+# GitHub Release when a version tag (vX.Y.Z) is pushed or dispatched.
 # Trusted publishing (OIDC): PyPI trusts this repo (mcp-tool-shop-org/rnd-data),
 # this workflow file name (release.yml), and the `pypi` environment, so no token
 # is stored.
-#
-# Standards compliance:
-# - PIN_PER_STEP: actions and build tools (build, twine, pytest, ruff) and rnd
-#   are pinned by SHA or exact version.
-# - ANDON_AUTHORITY: tag validation, verify.sh, ruff, pytest (--cov-fail-under=90),
-#   version-matches-tag check, and twine check --strict must all pass before
-#   publishing.
-# - NAMED_COMPENSATORS / Compensator: a PyPI upload cannot be deleted and re-used.
-#   If a release is wrong, yank it on pypi.org (Manage -> Releases -> Yank), fix,
-#   and publish the next patch version. Owner: the Director.
-# - DECOMPOSE_BY_SECRETS: the `verify` job runs with `contents: read` only;
-#   `permissions: id-token: write` and `environment: pypi` are granted on the
-#   `pypi` publish job only. Release workflows trigger on release (and manual
-#   workflow_dispatch) only, so they do not count toward the two push-triggered
-#   workflows.
 
 on:
-  release:
-    types: [published]
+  push:
+    tags:
+      - "v*"
   workflow_dispatch:
     inputs:
       tag:
@@ -46,81 +33,149 @@ jobs:
     env:
       TAG: ${{ inputs.tag || github.ref_name }}
     steps:
-      - name: The tag is a released version tag
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Validate release tag format
         run: |
           [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "not a version tag: $TAG"; exit 1; }
-          draft=$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft) || { echo "no GitHub release for $TAG"; exit 1; }
-          test "$draft" = "false" || { echo "the release for $TAG is a draft"; exit 1; }
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ inputs.tag || github.ref }}
+          ref: ${{ inputs.tag && format('refs/tags/{0}', inputs.tag) || github.ref }}
+          persist-credentials: false
 
-      - name: Set up Python 3.12
-        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+      - name: Set up uv and Python 3.12
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: "3.12"
+          enable-cache: true
 
-      - name: Install rnd (pinned to a commit, same as ci.yml)
-        run: python -m pip install "git+https://github.com/mcp-tool-shop-org/rnd@77978647b10b191a15490826860592da8f436961"  # rnd 1.1.22.0.0, tag v1.1.22.0.0
+      - name: Install locked dependencies
+        run: uv sync --locked --extra dev --group verify
 
       - name: Verify store manifests (verify.sh)
-        run: bash verify.sh
-
-      - name: Install package and test dependencies
-        run: python -m pip install -e ".[dev]"
+        run: uv run --no-sync bash verify.sh
 
       - name: Lint (ruff)
-        run: ruff check src tests
+        run: uv run --no-sync ruff check src tests fuzz
 
-      - name: Test with coverage
-        run: pytest --cov=rnd_data --cov-report=term-missing --cov-fail-under=90
-
-      - name: Version matches the tag
-        run: |
-          v=$(python -c "import rnd_data; print(rnd_data.__version__)")
-          test "v$v" = "$TAG" || { echo "tag $TAG != package v$v"; exit 1; }
-
-  pypi:
-    needs: verify
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    environment: pypi
-    permissions:
-      contents: read
-      id-token: write  # PyPI trusted publishing (publish job only)
-    env:
-      TAG: ${{ inputs.tag || github.ref_name }}
-    steps:
-      - name: The tag is a released version tag
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "not a version tag: $TAG"; exit 1; }
-          draft=$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft) || { echo "no GitHub release for $TAG"; exit 1; }
-          test "$draft" = "false" || { echo "the release for $TAG is a draft"; exit 1; }
-
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: ${{ inputs.tag || github.ref }}
-
-      - name: Set up Python 3.12
-        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
-        with:
-          python-version: "3.12"
+      - name: Test with coverage (-W error)
+        run: uv run --no-sync pytest -W error --cov=rnd_data --cov-report=term-missing --cov-fail-under=90
 
       - name: Version matches the tag
         run: |
-          v=$(PYTHONPATH=src python -c "import rnd_data; print(rnd_data.__version__)")
+          v=$(uv run --no-sync python -c "import rnd_data; print(rnd_data.__version__)")
           test "v$v" = "$TAG" || { echo "tag $TAG != package v$v"; exit 1; }
 
       - name: Build and check
         run: |
-          python -m pip install build==1.6.1 twine==7.0.0
-          python -m build
-          python -m twine check --strict dist/*
+          uv run --no-sync python -m build
+          uv run --no-sync twine check --strict dist/*
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: dist
+          path: |
+            dist/*.whl
+            dist/*.tar.gz
+          if-no-files-found: error
+
+  stage-draft:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dist
+          path: release-assets
+
+      - name: Generate SHA-256 checksums
+        run: |
+          set -euo pipefail
+          VERSION="${TAG#v}"
+          pushd release-assets >/dev/null
+          sha256sum *.whl *.tar.gz > "checksums-${VERSION}.txt"
+          cat "checksums-${VERSION}.txt"
+          popd >/dev/null
+
+      - name: Attest SLSA build provenance
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: "release-assets/*"
+
+      - name: Install Cosign
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+
+      - name: Sign release artifacts (.sigstore.json)
+        run: |
+          set -euo pipefail
+          for artifact in release-assets/*; do
+            cosign sign-blob --yes --bundle "${artifact}.sigstore.json" "${artifact}"
+          done
+
+      - name: Stage signed assets onto draft GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" --repo "$GH_REPO" >/dev/null 2>&1; then
+            IS_DRAFT="$(gh release view "$TAG" --repo "$GH_REPO" --json isDraft --jq '.isDraft')"
+            if [ "$IS_DRAFT" = "true" ]; then
+              gh release upload "$TAG" release-assets/* --clobber --repo "$GH_REPO"
+            else
+              echo "Immutable release $TAG is already published; skipping asset mutation."
+            fi
+          else
+            gh release create "$TAG" \
+              --repo "$GH_REPO" \
+              --draft \
+              --verify-tag \
+              --title "rnd-data ${TAG}" \
+              --generate-notes \
+              release-assets/*
+          fi
+
+  publish:
+    needs: stage-draft
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: pypi
+    permissions:
+      id-token: write  # PyPI trusted publishing (publish job only)
+      actions: read
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dist
+          path: dist
 
       - name: Publish to PyPI
-        uses: pypa/gh-action-pypi-publish@dc37677b2e1c63e2034f94d8a5b11f265b73ba33 # v1.14.2
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          skip-existing: true
+
+  publish-release:
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - name: Seal immutable GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          IS_DRAFT="$(gh release view "$TAG" --repo "$GH_REPO" --json isDraft --jq '.isDraft')"
+          if [ "$IS_DRAFT" = "true" ]; then
+            gh release edit "$TAG" --draft=false --repo "$GH_REPO"
+          fi
