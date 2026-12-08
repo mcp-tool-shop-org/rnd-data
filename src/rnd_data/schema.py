@@ -18,8 +18,8 @@ SCHEMA_FILES = {
 }
 
 _SCHEMAS_DIR = Path(__file__).resolve().parent / "schemas"
-_LEGACY_RND_WATCH_RE = re.compile(r"^rnd-watch(?:--.+)?$")
-_SAFE_REL_POSIX_RE = re.compile(r"^(?![A-Za-z]:)(?!.*(?:^|/)\.\.(?:/|$))[^/\\][^\\]*$")
+_LEGACY_RND_WATCH_RE = re.compile(r"^rnd-watch(?:--.+)?\Z")
+_SAFE_REL_POSIX_RE = re.compile(r"^(?![A-Za-z]:)(?!.*(?:^|/)\.\.(?:/|$))[^/\\][^\\]*\Z")
 _DRIVE_RE = re.compile(r"^[A-Za-z]:")
 
 
@@ -41,6 +41,8 @@ def is_safe_rel_posix_path(path: object) -> bool:
     if not isinstance(path, str) or not path:
         return False
     if path.startswith("/") or "\\" in path or _DRIVE_RE.match(path):
+        return False
+    if any(ch in path for ch in ("\n", "\r", "\x00")):
         return False
     if ".." in path.split("/"):
         return False
@@ -111,14 +113,17 @@ def _validate_node(
     if isinstance(value, str):
         if "minLength" in schema and len(value) < schema["minLength"]:
             problems.append(f"{where}: must be a non-empty string")
-        if "pattern" in schema and not re.match(schema["pattern"], value):
-            if where.endswith((".path", ".location")):
-                problems.append(
-                    f"{where}: unsafe path "
-                    "(must be a relative POSIX path with no leading '/', '..', backslash or drive)"
-                )
-            else:
-                problems.append(f"{where}: does not match required pattern {schema['pattern']}")
+        if "pattern" in schema:
+            pat = schema["pattern"]
+            trailing_nl_violation = pat.endswith("$") and not pat.endswith(r"\$") and value.endswith("\n")
+            if trailing_nl_violation or not re.match(pat, value):
+                if where.endswith((".path", ".location")):
+                    problems.append(
+                        f"{where}: unsafe path "
+                        "(must be a relative POSIX path with no leading '/', '..', backslash or drive)"
+                    )
+                else:
+                    problems.append(f"{where}: does not match required pattern {pat}")
 
     if _is_int(value):
         if "minimum" in schema and value < schema["minimum"]:
@@ -273,6 +278,8 @@ def validate_file(path: str | Path) -> tuple[str | None, list[str]]:
     file_path = Path(path)
     try:
         raw = file_path.read_text(encoding="utf-8")
+    except UnicodeDecodeError:
+        return None, ["not valid UTF-8"]
     except OSError as exc:
         return None, [f"cannot read file ({exc.strerror or type(exc).__name__})"]
     try:

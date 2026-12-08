@@ -9,16 +9,24 @@
       "externals": 0,
       "files": [
         {
-          "hash": "132628ae673867779273ae34ec39039ee76d89dd1d0adf04d99aecb48f2ea3d3",
+          "hash": "bbf9909a1bb4797b193ff7b70b2d93c29eaff593c2f0b1c9f6aa46e804e8da6c",
+          "path": ".github/dependabot.yml"
+        },
+        {
+          "hash": "f7454fac26f9425bab22c45d12d6b6b33c80465e4f66ba9888d1179ff308bb63",
           "path": ".github/workflows/ci.yml"
         },
         {
-          "hash": "cf1ad38464c54f14127d46750a5763f224b286cac09ac46aafc8ebbcd993f3ff",
+          "hash": "2d13f3d4ab44a8480b899cd722cc9c389f39d09472133ee41d292d41330c2729",
           "path": ".github/workflows/pages.yml"
         },
         {
-          "hash": "29f3e71d5cfbf8df244441ba352eb952156ba974fe4fd1d76e7e2a8bb7fd6dc0",
+          "hash": "9c95c5a768c25be0d03febd834a0de3ed54b6c7ea5c46908ecde123d2091d6ca",
           "path": ".github/workflows/release.yml"
+        },
+        {
+          "hash": "1ab060d959e26c04136a962fe22423d62ef4c1f3c39292bb7ab85aee9a5284c7",
+          "path": ".github/workflows/scorecard.yml"
         }
       ],
       "globs": [
@@ -29,6 +37,125 @@
       "origin": "authored",
       "role": "config",
       "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "d7d8c42935e523f74261e216e47e176a8077a2ecab93acd1a54071b1a72b4731",
+          "noStatements": true,
+          "path": "fuzz/__init__.py"
+        },
+        {
+          "exports": [
+            "TestOneInput",
+            "main"
+          ],
+          "failurePaths": [
+            {
+              "kind": "except",
+              "line": 30
+            },
+            {
+              "in": "_exercise_helpers",
+              "kind": "raise",
+              "line": 79
+            },
+            {
+              "in": "_exercise_helpers",
+              "kind": "except",
+              "line": 86
+            },
+            {
+              "in": "_exercise_helpers",
+              "kind": "raise",
+              "line": 90
+            },
+            {
+              "in": "_exercise_json_and_schema",
+              "kind": "except",
+              "line": 103
+            },
+            {
+              "in": "_exercise_json_and_schema",
+              "kind": "raise",
+              "line": 108
+            },
+            {
+              "in": "_exercise_json_and_schema",
+              "kind": "raise",
+              "line": 116
+            },
+            {
+              "in": "_exercise_disk_and_store",
+              "kind": "raise",
+              "line": 127
+            },
+            {
+              "in": "_exercise_disk_and_store",
+              "kind": "raise",
+              "line": 129
+            },
+            {
+              "in": "_exercise_disk_and_store",
+              "kind": "except",
+              "line": 146
+            },
+            {
+              "in": "_exercise_cli",
+              "kind": "except",
+              "line": 154
+            },
+            {
+              "in": "_exercise_cli",
+              "kind": "except",
+              "line": 162
+            },
+            {
+              "in": "_exercise_cli",
+              "kind": "raise",
+              "line": 166
+            },
+            {
+              "in": "_exercise_cli",
+              "kind": "raise",
+              "line": 168
+            },
+            {
+              "in": "main",
+              "kind": "raise",
+              "line": 185
+            },
+            {
+              "kind": "raise",
+              "line": 192
+            }
+          ],
+          "hash": "8d48d9d8c1327a46cdcb8e8b269270b766e5b064c6df8819c88c7cc0a6a8cca2",
+          "importsFiles": [
+            "src/rnd_data/__init__.py",
+            "src/rnd_data/cli.py"
+          ],
+          "path": "fuzz/fuzz_rnd_data.py"
+        }
+      ],
+      "globs": [
+        "fuzz/**"
+      ],
+      "importConfidence": "full",
+      "name": "fuzz",
+      "origin": "authored",
+      "role": "test",
+      "testRunners": [
+        "pytest"
+      ],
+      "testedBy": 1,
       "unresolvedSites": 0
     },
     {
@@ -54,6 +181,10 @@
         {
           "hash": "f61c98986c861a489dd3fbd73a0e74ff780e66ae1449999d824f0c362d13e04f",
           "path": "CHANGELOG.md"
+        },
+        {
+          "hash": "ab01b67b810b621be4cbd685e3b0362de12b471a572a12763774462c9e67db18",
+          "path": "CONTRIBUTING.md"
         },
         {
           "hash": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
@@ -84,7 +215,7 @@
           "path": "README.ja.md"
         },
         {
-          "hash": "336d3edd71971bd05e1699b54034973742adb1206df17a8bd196c48df3ca41ff",
+          "hash": "3bab99fd3fb04cae4bacc570fd76ae5235b84e1f5c37d12f112d3a2b579136d2",
           "path": "README.md"
         },
         {
@@ -100,7 +231,7 @@
           "path": "SCORECARD.md"
         },
         {
-          "hash": "dd98693e5f2bde67ff0e0c41c5f11ae40b87b535880fde6e2c9f43bb347dde99",
+          "hash": "fc77642382ade5e86bd1b8ff02d2c5670858110edffbcf944c87ca6ce51b21ec",
           "path": "SECURITY.md"
         },
         {
@@ -108,12 +239,16 @@
           "path": "SHIP_GATE.md"
         },
         {
-          "hash": "0c5d89ef7ecad3a719e557b883ec2396f2b5d269d5478b04d81d61f46e08b874",
+          "hash": "88e39a604b255b71bf904cab3e553dca417c5771e7ee892e45621db2b4a4a43f",
           "path": "pyproject.toml"
         },
         {
           "hash": "b71040864845bfa3c457772bf55c1373500d215655c4661e40a8058d842004ae",
           "path": "store.json"
+        },
+        {
+          "hash": "2bebf87cbc15b7ae3d198bc9c6a1f68c4006afab0b54af6f22228a4d60bea5e2",
+          "path": "uv.lock"
         },
         {
           "hash": "b6fe250c4691368f474bd7fce956f8809c2b0a526dd93c5a8ddf0cfb88165866",
@@ -8984,20 +9119,25 @@
             {
               "in": "_resolve_ref",
               "kind": "raise",
-              "line": 70
+              "line": 72
             },
             {
               "in": "validate_file",
               "kind": "except",
-              "line": 276
+              "line": 281
             },
             {
               "in": "validate_file",
               "kind": "except",
-              "line": 280
+              "line": 283
+            },
+            {
+              "in": "validate_file",
+              "kind": "except",
+              "line": 287
             }
           ],
-          "hash": "c241ada8e9e113ddaa32f10ef9e8ae443ce739409c44bf3f3c9f971140bec0be",
+          "hash": "588d5349ae79e69958682469679b25e31fa8e1544fba879b8348816451126a80",
           "path": "src/rnd_data/schema.py"
         },
         {
@@ -9071,7 +9211,7 @@
               "line": 351
             }
           ],
-          "hash": "f0a29b71c809f9a0f99ed056d7404968e9824db3b8b03ce7d9b7fb012c8aa828",
+          "hash": "64b66e752bbfc2035d4fdf68c0b239a88de04e439d879d362796a59eff85e65f",
           "importsFiles": [
             "src/rnd_data/schema.py"
           ],
@@ -9098,7 +9238,7 @@
       "testRunners": [
         "pytest"
       ],
-      "testedBy": 1,
+      "testedBy": 2,
       "unresolvedSites": 0
     },
     {
@@ -9109,6 +9249,22 @@
       "entryPoints": [],
       "externals": 0,
       "files": [
+        {
+          "exports": [
+            "test_fuzz_corpus_deterministic_random_bytes",
+            "test_fuzz_corpus_seeds",
+            "test_fuzz_regression_guards"
+          ],
+          "hash": "23d2762175f759ad13f2345002f4f23e0dad6324a1149f5736977f1de78aa24a",
+          "importsFiles": [
+            "fuzz/fuzz_rnd_data.py",
+            "src/rnd_data/__init__.py",
+            "src/rnd_data/cli.py"
+          ],
+          "path": "tests/test_fuzz_corpus.py",
+          "pytestStyle": true,
+          "testFramework": "pytest"
+        },
         {
           "exports": [
             "make_run_manifest",
@@ -9161,21 +9317,21 @@
   ],
   "doors": [
     {
-      "checksCount": 1,
+      "checksCount": 2,
       "commands": [
         {
           "dir": "",
           "job": "ci",
           "programs": [
-            "python"
+            "uv"
           ],
-          "step": "Install rnd (pinned to a commit)"
+          "step": "Install locked dependencies"
         },
         {
           "dir": "",
           "job": "ci",
           "programs": [
-            "bash"
+            "uv"
           ],
           "step": "Verify (every git copy against its manifest; the private-file rules)"
         },
@@ -9183,16 +9339,7 @@
           "dir": "",
           "job": "ci",
           "programs": [
-            "python"
-          ],
-          "step": "Install package and dev dependencies"
-        },
-        {
-          "dir": "",
-          "job": "ci",
-          "programs": [
-            "pip-audit",
-            "python"
+            "uv"
           ],
           "step": "Dependency audit (pip-audit)"
         },
@@ -9200,7 +9347,7 @@
           "dir": "",
           "job": "ci",
           "programs": [
-            "ruff"
+            "uv"
           ],
           "step": "Lint (ruff)"
         },
@@ -9208,16 +9355,15 @@
           "dir": "",
           "job": "ci",
           "programs": [
-            "pytest"
+            "uv"
           ],
-          "step": "Test with coverage"
+          "step": "Test with coverage (-W error)"
         },
         {
           "dir": "",
           "job": "ci",
           "programs": [
-            "python",
-            "twine"
+            "uv"
           ],
           "step": "Build and twine check"
         },
@@ -9225,7 +9371,7 @@
           "dir": "",
           "job": "ci",
           "programs": [
-            "python"
+            "uv"
           ],
           "step": "Fresh-venv wheel install and ls check"
         },
@@ -9236,6 +9382,14 @@
             "npx"
           ],
           "step": "Atlas check"
+        },
+        {
+          "dir": "site",
+          "job": "ci",
+          "programs": [
+            "npm"
+          ],
+          "step": "Audit site npm dependencies"
         }
       ],
       "elsewhere": [],
@@ -9260,22 +9414,11 @@
             {
               "ranges": [
                 {
-                  "from": "3.12",
-                  "range": ">=3.12.0 <3.13.0-0"
-                }
-              ],
-              "step": "Set up Python 3.12",
-              "uses": "actions/setup-python",
-              "version": "3.12"
-            },
-            {
-              "ranges": [
-                {
                   "from": "22",
                   "range": ">=22.0.0 <23.0.0-0"
                 }
               ],
-              "step": "10",
+              "step": "9",
               "uses": "actions/setup-node",
               "version": "22"
             }
@@ -9291,6 +9434,11 @@
       "pushes": false,
       "reach": [
         {
+          "boundary": "fuzz",
+          "depth": 0,
+          "files": 2
+        },
+        {
           "boundary": "root",
           "depth": 0,
           "files": 1
@@ -9303,11 +9451,17 @@
         {
           "boundary": "tests",
           "depth": 0,
-          "files": 1
+          "files": 2
         }
       ],
       "readers": [],
       "runs": [
+        {
+          "directory": true,
+          "job": "ci",
+          "path": "fuzz/",
+          "runKind": "checks"
+        },
         {
           "directory": true,
           "job": "ci",
@@ -9331,7 +9485,7 @@
           "runKind": "executes"
         }
       ],
-      "runsCount": 4,
+      "runsCount": 5,
       "secrets": [],
       "sends": {
         "deploysPages": false,
@@ -9348,10 +9502,10 @@
         {
           "config": "pyproject.toml",
           "coverage": true,
-          "files": 1,
+          "files": 2,
           "job": "ci",
           "runner": "pytest",
-          "step": "Test with coverage"
+          "step": "Test with coverage (-W error)"
         }
       ],
       "triggers": [
@@ -9369,16 +9523,19 @@
           "paths": [
             ".github/workflows/**",
             "CHANGELOG.md",
+            "CONTRIBUTING.md",
             "LICENSE*",
             "README.md",
             "SECURITY.md",
             "atlas/**",
+            "fuzz/**",
             "pyproject.toml",
             "runs/**",
             "site/**",
             "src/**",
             "store.json",
             "tests/**",
+            "uv.lock",
             "verify.sh"
           ]
         },
@@ -9386,10 +9543,21 @@
           "event": "workflow_dispatch"
         }
       ],
+      "unresolvedChecks": [
+        {
+          "job": "ci",
+          "manifest": "pyproject.toml",
+          "requires": ">=3.10",
+          "rule": "D1-python",
+          "step": "Install locked dependencies",
+          "tool": "uv sync",
+          "why": "no setup-python step before it"
+        }
+      ],
       "uses": [
         "actions/checkout",
         "actions/setup-node",
-        "actions/setup-python"
+        "astral-sh/setup-uv"
       ],
       "usesWorkflowToken": false
     },
@@ -9536,31 +9704,29 @@
       "usesWorkflowToken": false
     },
     {
-      "checksCount": 1,
+      "checksCount": 2,
       "commands": [
         {
           "dir": "",
           "job": "verify",
           "programs": [
-            "echo",
-            "gh",
-            "test"
+            "echo"
           ],
-          "step": "The tag is a released version tag"
+          "step": "Validate release tag format"
         },
         {
           "dir": "",
           "job": "verify",
           "programs": [
-            "python"
+            "uv"
           ],
-          "step": "Install rnd (pinned to a commit, same as ci.yml)"
+          "step": "Install locked dependencies"
         },
         {
           "dir": "",
           "job": "verify",
           "programs": [
-            "bash"
+            "uv"
           ],
           "step": "Verify store manifests (verify.sh)"
         },
@@ -9568,15 +9734,7 @@
           "dir": "",
           "job": "verify",
           "programs": [
-            "python"
-          ],
-          "step": "Install package and test dependencies"
-        },
-        {
-          "dir": "",
-          "job": "verify",
-          "programs": [
-            "ruff"
+            "uv"
           ],
           "step": "Lint (ruff)"
         },
@@ -9584,47 +9742,64 @@
           "dir": "",
           "job": "verify",
           "programs": [
-            "pytest"
+            "uv"
           ],
-          "step": "Test with coverage"
+          "step": "Test with coverage (-W error)"
         },
         {
           "dir": "",
           "job": "verify",
           "programs": [
             "echo",
-            "python",
-            "test"
+            "test",
+            "uv"
           ],
           "step": "Version matches the tag"
         },
         {
           "dir": "",
-          "job": "pypi",
+          "job": "verify",
           "programs": [
-            "echo",
-            "gh",
-            "test"
-          ],
-          "step": "The tag is a released version tag"
-        },
-        {
-          "dir": "",
-          "job": "pypi",
-          "programs": [
-            "echo",
-            "python",
-            "test"
-          ],
-          "step": "Version matches the tag"
-        },
-        {
-          "dir": "",
-          "job": "pypi",
-          "programs": [
-            "python"
+            "uv"
           ],
           "step": "Build and check"
+        },
+        {
+          "dir": "",
+          "job": "stage-draft",
+          "programs": [
+            "cat",
+            "popd",
+            "pushd",
+            "sha256sum"
+          ],
+          "step": "Generate SHA-256 checksums"
+        },
+        {
+          "dir": "",
+          "job": "stage-draft",
+          "programs": [
+            "cosign"
+          ],
+          "step": "Sign release artifacts (.sigstore.json)"
+        },
+        {
+          "dir": "",
+          "job": "stage-draft",
+          "programs": [
+            "1",
+            "echo",
+            "gh"
+          ],
+          "step": "Stage signed assets onto draft GitHub Release"
+        },
+        {
+          "dir": "",
+          "job": "publish-release",
+          "programs": [
+            "gh"
+          ],
+          "step": "Seal immutable GitHub Release"
         }
       ],
       "elsewhere": [],
@@ -9644,27 +9819,11 @@
                 "os": "linux"
               }
             }
-          ],
-          "setup": [
-            {
-              "ranges": [
-                {
-                  "from": "3.12",
-                  "range": ">=3.12.0 <3.13.0-0"
-                }
-              ],
-              "step": "Set up Python 3.12",
-              "uses": "actions/setup-python",
-              "version": "3.12"
-            }
           ]
         },
         {
           "basis": "declared",
-          "environment": {
-            "name": "pypi"
-          },
-          "name": "pypi",
+          "name": "stage-draft",
           "runsOn": [
             {
               "labels": [
@@ -9676,18 +9835,40 @@
                 "os": "linux"
               }
             }
-          ],
-          "setup": [
+          ]
+        },
+        {
+          "basis": "declared",
+          "environment": {
+            "name": "pypi"
+          },
+          "name": "publish",
+          "runsOn": [
             {
-              "ranges": [
-                {
-                  "from": "3.12",
-                  "range": ">=3.12.0 <3.13.0-0"
-                }
+              "labels": [
+                "ubuntu-latest"
               ],
-              "step": "Set up Python 3.12",
-              "uses": "actions/setup-python",
-              "version": "3.12"
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ]
+        },
+        {
+          "basis": "declared",
+          "name": "publish-release",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
             }
           ]
         }
@@ -9696,11 +9877,19 @@
       "mentions": [],
       "name": "Release",
       "permissions": [
+        "actions:read",
+        "attestations:write",
         "contents:read",
+        "contents:write",
         "id-token:write"
       ],
       "pushes": false,
       "reach": [
+        {
+          "boundary": "fuzz",
+          "depth": 0,
+          "files": 2
+        },
         {
           "boundary": "root",
           "depth": 0,
@@ -9714,28 +9903,22 @@
         {
           "boundary": "tests",
           "depth": 0,
-          "files": 1
+          "files": 2
         }
       ],
       "readers": [],
       "runs": [
         {
           "directory": true,
-          "job": "pypi",
-          "path": "src/",
-          "runKind": "checks",
-          "via": "build pyproject.toml"
+          "job": "verify",
+          "path": "fuzz/",
+          "runKind": "checks"
         },
         {
           "directory": true,
           "job": "verify",
           "path": "src/",
           "runKind": "checks"
-        },
-        {
-          "job": "pypi",
-          "path": "src/rnd_data/__init__.py",
-          "runKind": "executes"
         },
         {
           "job": "verify",
@@ -9754,9 +9937,13 @@
           "runKind": "executes"
         }
       ],
-      "runsCount": 4,
+      "runsCount": 5,
       "secrets": [],
       "sends": {
+        "assets": [
+          "file:release-assets/*",
+          "files"
+        ],
         "deploysPages": false,
         "dispatchesTo": [],
         "opensIssues": false,
@@ -9766,25 +9953,108 @@
         "publishesTo": [
           "pypi"
         ],
-        "releases": false
+        "releases": true
       },
       "stages": [],
       "tests": [
         {
           "config": "pyproject.toml",
           "coverage": true,
-          "files": 1,
+          "files": 2,
           "job": "verify",
           "runner": "pytest",
-          "step": "Test with coverage"
+          "step": "Test with coverage (-W error)"
         }
       ],
       "triggers": [
         {
-          "event": "release",
-          "types": [
-            "published"
+          "event": "push",
+          "tags": [
+            "v*"
           ]
+        },
+        {
+          "event": "workflow_dispatch"
+        }
+      ],
+      "unresolvedChecks": [
+        {
+          "job": "verify",
+          "manifest": "pyproject.toml",
+          "requires": ">=3.10",
+          "rule": "D1-python",
+          "step": "Install locked dependencies",
+          "tool": "uv sync",
+          "why": "no setup-python step before it"
+        }
+      ],
+      "uses": [
+        "actions/attest-build-provenance",
+        "actions/checkout",
+        "actions/download-artifact",
+        "actions/upload-artifact",
+        "astral-sh/setup-uv",
+        "pypa/gh-action-pypi-publish",
+        "sigstore/cosign-installer"
+      ],
+      "usesWorkflowToken": true
+    },
+    {
+      "checksCount": 0,
+      "commands": [],
+      "elsewhere": [],
+      "file": ".github/workflows/scorecard.yml",
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "analysis",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [],
+      "name": "OpenSSF Scorecard",
+      "permissions": [
+        "actions:read",
+        "contents:read",
+        "id-token:write",
+        "security-events:write"
+      ],
+      "pushes": false,
+      "reach": [],
+      "readers": [],
+      "runs": [],
+      "runsCount": 0,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "triggers": [
+        {
+          "event": "branch_protection_rule"
+        },
+        {
+          "cron": "23 1 * * 1",
+          "event": "schedule"
         },
         {
           "event": "workflow_dispatch"
@@ -9792,10 +10062,11 @@
       ],
       "uses": [
         "actions/checkout",
-        "actions/setup-python",
-        "pypa/gh-action-pypi-publish"
+        "actions/upload-artifact",
+        "github/codeql-action/upload-sarif",
+        "ossf/scorecard-action"
       ],
-      "usesWorkflowToken": true
+      "usesWorkflowToken": false
     },
     {
       "checksCount": 0,
@@ -9842,6 +10113,17 @@
   ],
   "edges": [
     {
+      "from": "fuzz",
+      "kind": "file",
+      "to": "src"
+    },
+    {
+      "from": "tests",
+      "fromTests": true,
+      "kind": "file",
+      "to": "fuzz"
+    },
+    {
       "from": "tests",
       "fromTests": true,
       "kind": "file",
@@ -9850,8 +10132,8 @@
   ],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "0f7e9f1fd4a9650a2073b2e3e71bf1b9ee31aff3",
-    "tracked": 1266
+    "commit": "bf30659da5fc6eb571d07dcb85a1fff175647d82",
+    "tracked": 1273
   },
   "landings": [
     {
@@ -23337,7 +23619,7 @@
       "path": "site/package.json",
       "private": true,
       "role": "installed",
-      "roleFrom": "door Deploy site to GitHub Pages, job build, step Install site dependencies: npm ci in site",
+      "roleFrom": "door CI, job ci, step Audit site npm dependencies: npm ci in site",
       "version": "0.0.1"
     }
   ],
@@ -23398,6 +23680,6 @@
   "packagesPublished": [],
   "submodules": [],
   "symlinks": [],
-  "testFiles": 2,
+  "testFiles": 3,
   "unassigned": []
 }
