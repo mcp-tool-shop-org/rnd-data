@@ -982,7 +982,7 @@ def test_wheel_and_sdist_ship_no_data(tmp_path: Path) -> None:
     assert not any(n.endswith("/store.json") for n in sdist_names)
 
     # Module __version__ and python -m rnd_data --version
-    assert rnd_data.__version__ == "0.1.0"
+    assert rnd_data.__version__ == "0.1.1"
     ver_res = subprocess.run(
         [sys.executable, "-m", "rnd_data", "--version"],
         cwd=REPO_ROOT / "src",
@@ -992,4 +992,4 @@ def test_wheel_and_sdist_ship_no_data(tmp_path: Path) -> None:
         timeout=30,
     )
     assert ver_res.returncode == 0
-    assert "rnd-data 0.1.0" in ver_res.stdout
+    assert "rnd-data 0.1.1" in ver_res.stdout

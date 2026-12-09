@@ -7,11 +7,22 @@ repository by its commit, and the `rnd-data` Python package follows Semantic Ver
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-08
+
 ### Added
 
 - Run `merchant-league--m2-xrpl-rust-spike-2026-11-14`: merchant-league's M2 xrpl-rust Testnet spike receipt and the
   `league-dice` escrow-condition encoding at `1d031a3e`, kept because the spike's PR (#2) is closed unmerged; 9 public
   files, ingested under rnd's `docs/raw-data-rules/merchant-league-receipts.json`.
+- OpenSSF Scorecard workflow (`.github/workflows/scorecard.yml`) and OpenSSF Best Practices passing badge (#15, #18).
+- Supply-chain and security hardening: SHA-pinned GitHub Actions, scoped job permissions, `uv.lock`, Dependabot config, SLSA build provenance attestation and Cosign signing in `release.yml`, `CONTRIBUTING.md`, and Atheris fuzzing harness (`fuzz/`) with corpus tests (#16).
+
+### Fixed
+
+- Validator edge-case fixes in `rnd_data.schema` and `rnd_data.store` (#16).
+- Constrained `uv.lock` to Python >= 3.11 to drop EOL `filelock` 4.1.0 (#17).
+- Bumped `site/` Astro dependency to resolve upstream advisories and pinned `@dogfood-lab/atlas` to `1.28.0` in CI (#13, #14).
+- Redacted an expired Colab proxy token from a window-2 receipt log (#10).
 
 ## [0.1.0] - 2026-11-03
 
