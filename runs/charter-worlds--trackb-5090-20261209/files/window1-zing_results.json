@@ -1,0 +1,602 @@
+[
+  {
+    "cellId": "zing-0.5__chapel-nave__chiaroscuro-oil-impasto",
+    "modelId": "zing-0.5",
+    "roomId": "chapel-nave",
+    "artPresetId": "chiaroscuro-oil-impasto",
+    "metrics": {
+      "frames_evaluated": 385,
+      "return_gaze_cosine": 0.8658,
+      "return_gaze_cosine_mid": 0.8128,
+      "return_gaze_cosine_end": 0.8658,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.1607,
+          "mean_radial": 0.9526,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.9723,
+          "mean_radial": 0.1586,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.7914,
+          "mean_radial": 0.0141,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.1998,
+          "mean_radial": -0.9856,
+          "ok": true
+        }
+      },
+      "sharpness_start": 382.59,
+      "sharpness_end": 460.71,
+      "sharpness_retention_ratio": 1.2042,
+      "saturation_retention_ratio": 0.9765,
+      "steering_l1_delta": 12.85,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 98.38,
+      "ttff_ms": 1022.2,
+      "effective_fps": 3.91,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 14358.0,
+      "nvidia_smi_temp_c": 50.89,
+      "setup_seconds": 3.85,
+      "model_load_seconds": 9.31,
+      "seeded_from_anchor": true
+    }
+  },
+  {
+    "cellId": "zing-0.5__chapel-nave__tinted-ink-woodcut",
+    "modelId": "zing-0.5",
+    "roomId": "chapel-nave",
+    "artPresetId": "tinted-ink-woodcut",
+    "metrics": {
+      "frames_evaluated": 385,
+      "return_gaze_cosine": 0.9707,
+      "return_gaze_cosine_mid": 0.9707,
+      "return_gaze_cosine_end": 0.9283,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.0704,
+          "mean_radial": 0.0385,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.8914,
+          "mean_radial": -0.0278,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -2.1907,
+          "mean_radial": 0.0143,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": 0.007,
+          "mean_radial": -0.3759,
+          "ok": true
+        }
+      },
+      "sharpness_start": 519.66,
+      "sharpness_end": 443.92,
+      "sharpness_retention_ratio": 0.8543,
+      "saturation_retention_ratio": 0.8703,
+      "steering_l1_delta": 15.998,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 61.31,
+      "ttff_ms": 637.0,
+      "effective_fps": 6.28,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 14363.0,
+      "nvidia_smi_temp_c": 59.82,
+      "setup_seconds": 3.85,
+      "model_load_seconds": 9.31,
+      "seeded_from_anchor": false
+    }
+  },
+  {
+    "cellId": "zing-0.5__chapel-nave__storybook-gouache",
+    "modelId": "zing-0.5",
+    "roomId": "chapel-nave",
+    "artPresetId": "storybook-gouache",
+    "metrics": {
+      "frames_evaluated": 385,
+      "return_gaze_cosine": 0.9576,
+      "return_gaze_cosine_mid": 0.9576,
+      "return_gaze_cosine_end": 0.9043,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.1053,
+          "mean_radial": 0.0794,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 2.0014,
+          "mean_radial": -0.0785,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -2.055,
+          "mean_radial": 0.0078,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": 0.1022,
+          "mean_radial": -0.4938,
+          "ok": true
+        }
+      },
+      "sharpness_start": 311.55,
+      "sharpness_end": 273.33,
+      "sharpness_retention_ratio": 0.8773,
+      "saturation_retention_ratio": 1.0149,
+      "steering_l1_delta": 15.844,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 60.7,
+      "ttff_ms": 630.7,
+      "effective_fps": 6.34,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 14387.0,
+      "nvidia_smi_temp_c": 61.63,
+      "setup_seconds": 3.85,
+      "model_load_seconds": 9.31,
+      "seeded_from_anchor": false
+    }
+  },
+  {
+    "cellId": "zing-0.5__chapel-nave__weathered-fresco",
+    "modelId": "zing-0.5",
+    "roomId": "chapel-nave",
+    "artPresetId": "weathered-fresco",
+    "metrics": {
+      "frames_evaluated": 385,
+      "return_gaze_cosine": 0.8955,
+      "return_gaze_cosine_mid": 0.8558,
+      "return_gaze_cosine_end": 0.8955,
+      "action_directions_verified": 3,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.1223,
+          "mean_radial": 0.0079,
+          "ok": false
+        },
+        "J_look_left": {
+          "mean_dx": 1.8549,
+          "mean_radial": -0.0985,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.196,
+          "mean_radial": 0.057,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.0663,
+          "mean_radial": -0.3634,
+          "ok": true
+        }
+      },
+      "sharpness_start": 318.79,
+      "sharpness_end": 299.95,
+      "sharpness_retention_ratio": 0.9409,
+      "saturation_retention_ratio": 0.9456,
+      "steering_l1_delta": 16.681,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 62.29,
+      "ttff_ms": 647.1,
+      "effective_fps": 6.18,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 14402.0,
+      "nvidia_smi_temp_c": 62.62,
+      "setup_seconds": 3.85,
+      "model_load_seconds": 9.31,
+      "seeded_from_anchor": false
+    }
+  },
+  {
+    "cellId": "zing-0.5__crypt-chamber__chiaroscuro-oil-impasto",
+    "modelId": "zing-0.5",
+    "roomId": "crypt-chamber",
+    "artPresetId": "chiaroscuro-oil-impasto",
+    "metrics": {
+      "frames_evaluated": 385,
+      "return_gaze_cosine": 0.8975,
+      "return_gaze_cosine_mid": 0.8975,
+      "return_gaze_cosine_end": 0.8611,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.0953,
+          "mean_radial": 0.0335,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.9228,
+          "mean_radial": -0.0912,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.6644,
+          "mean_radial": -0.035,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.0472,
+          "mean_radial": -1.0613,
+          "ok": true
+        }
+      },
+      "sharpness_start": 244.59,
+      "sharpness_end": 189.03,
+      "sharpness_retention_ratio": 0.7729,
+      "saturation_retention_ratio": 0.7331,
+      "steering_l1_delta": 11.983,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 61.97,
+      "ttff_ms": 643.8,
+      "effective_fps": 6.21,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 14418.0,
+      "nvidia_smi_temp_c": 62.68,
+      "setup_seconds": 3.85,
+      "model_load_seconds": 9.31,
+      "seeded_from_anchor": false
+    }
+  },
+  {
+    "cellId": "zing-0.5__crypt-chamber__tinted-ink-woodcut",
+    "modelId": "zing-0.5",
+    "roomId": "crypt-chamber",
+    "artPresetId": "tinted-ink-woodcut",
+    "metrics": {
+      "frames_evaluated": 385,
+      "return_gaze_cosine": 0.8979,
+      "return_gaze_cosine_mid": 0.8979,
+      "return_gaze_cosine_end": 0.8727,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.1394,
+          "mean_radial": 0.0627,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 2.0962,
+          "mean_radial": -0.0697,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.8327,
+          "mean_radial": 0.0058,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.314,
+          "mean_radial": -1.742,
+          "ok": true
+        }
+      },
+      "sharpness_start": 422.62,
+      "sharpness_end": 205.92,
+      "sharpness_retention_ratio": 0.4873,
+      "saturation_retention_ratio": 1.1118,
+      "steering_l1_delta": 15.076,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 62.07,
+      "ttff_ms": 644.8,
+      "effective_fps": 6.2,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 14356.0,
+      "nvidia_smi_temp_c": 63.26,
+      "setup_seconds": 3.85,
+      "model_load_seconds": 9.31,
+      "seeded_from_anchor": false
+    }
+  },
+  {
+    "cellId": "zing-0.5__crypt-chamber__storybook-gouache",
+    "modelId": "zing-0.5",
+    "roomId": "crypt-chamber",
+    "artPresetId": "storybook-gouache",
+    "metrics": {
+      "frames_evaluated": 385,
+      "return_gaze_cosine": 0.9789,
+      "return_gaze_cosine_mid": 0.9789,
+      "return_gaze_cosine_end": 0.8769,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.0823,
+          "mean_radial": 0.1364,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.8333,
+          "mean_radial": -0.0472,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.8921,
+          "mean_radial": 0.01,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.1268,
+          "mean_radial": -0.9867,
+          "ok": true
+        }
+      },
+      "sharpness_start": 225.27,
+      "sharpness_end": 191.52,
+      "sharpness_retention_ratio": 0.8502,
+      "saturation_retention_ratio": 0.93,
+      "steering_l1_delta": 15.014,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 62.19,
+      "ttff_ms": 646.1,
+      "effective_fps": 6.19,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 14529.0,
+      "nvidia_smi_temp_c": 63.32,
+      "setup_seconds": 3.85,
+      "model_load_seconds": 9.31,
+      "seeded_from_anchor": false
+    }
+  },
+  {
+    "cellId": "zing-0.5__crypt-chamber__weathered-fresco",
+    "modelId": "zing-0.5",
+    "roomId": "crypt-chamber",
+    "artPresetId": "weathered-fresco",
+    "metrics": {
+      "frames_evaluated": 385,
+      "return_gaze_cosine": 0.9281,
+      "return_gaze_cosine_mid": 0.9281,
+      "return_gaze_cosine_end": 0.8956,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.1697,
+          "mean_radial": 0.3117,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 2.2994,
+          "mean_radial": -0.0497,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -2.0281,
+          "mean_radial": 0.0075,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.0693,
+          "mean_radial": -1.2289,
+          "ok": true
+        }
+      },
+      "sharpness_start": 198.77,
+      "sharpness_end": 225.04,
+      "sharpness_retention_ratio": 1.1322,
+      "saturation_retention_ratio": 0.9061,
+      "steering_l1_delta": 16.04,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 62.49,
+      "ttff_ms": 649.3,
+      "effective_fps": 6.16,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 14552.0,
+      "nvidia_smi_temp_c": 63.85,
+      "setup_seconds": 3.85,
+      "model_load_seconds": 9.31,
+      "seeded_from_anchor": false
+    }
+  },
+  {
+    "cellId": "zing-0.5__market-square__chiaroscuro-oil-impasto",
+    "modelId": "zing-0.5",
+    "roomId": "market-square",
+    "artPresetId": "chiaroscuro-oil-impasto",
+    "metrics": {
+      "frames_evaluated": 385,
+      "return_gaze_cosine": 0.9184,
+      "return_gaze_cosine_mid": 0.8964,
+      "return_gaze_cosine_end": 0.9184,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.0552,
+          "mean_radial": 0.1429,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.9223,
+          "mean_radial": -0.0534,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.5837,
+          "mean_radial": 0.0601,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.0811,
+          "mean_radial": -0.2796,
+          "ok": true
+        }
+      },
+      "sharpness_start": 393.81,
+      "sharpness_end": 371.43,
+      "sharpness_retention_ratio": 0.9432,
+      "saturation_retention_ratio": 0.9532,
+      "steering_l1_delta": 15.979,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 63.06,
+      "ttff_ms": 655.2,
+      "effective_fps": 6.11,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 14506.0,
+      "nvidia_smi_temp_c": 63.64,
+      "setup_seconds": 3.85,
+      "model_load_seconds": 9.31,
+      "seeded_from_anchor": false
+    }
+  },
+  {
+    "cellId": "zing-0.5__market-square__tinted-ink-woodcut",
+    "modelId": "zing-0.5",
+    "roomId": "market-square",
+    "artPresetId": "tinted-ink-woodcut",
+    "metrics": {
+      "frames_evaluated": 385,
+      "return_gaze_cosine": 0.9254,
+      "return_gaze_cosine_mid": 0.9203,
+      "return_gaze_cosine_end": 0.9254,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.0219,
+          "mean_radial": 0.2083,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.6397,
+          "mean_radial": -0.0066,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.5887,
+          "mean_radial": 0.0419,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.0962,
+          "mean_radial": -0.8731,
+          "ok": true
+        }
+      },
+      "sharpness_start": 620.8,
+      "sharpness_end": 586.92,
+      "sharpness_retention_ratio": 0.9454,
+      "saturation_retention_ratio": 0.8744,
+      "steering_l1_delta": 16.182,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 62.18,
+      "ttff_ms": 646.0,
+      "effective_fps": 6.19,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 14505.0,
+      "nvidia_smi_temp_c": 63.41,
+      "setup_seconds": 3.85,
+      "model_load_seconds": 9.31,
+      "seeded_from_anchor": false
+    }
+  },
+  {
+    "cellId": "zing-0.5__market-square__storybook-gouache",
+    "modelId": "zing-0.5",
+    "roomId": "market-square",
+    "artPresetId": "storybook-gouache",
+    "metrics": {
+      "frames_evaluated": 385,
+      "return_gaze_cosine": 0.966,
+      "return_gaze_cosine_mid": 0.966,
+      "return_gaze_cosine_end": 0.9562,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.0547,
+          "mean_radial": 0.111,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 2.2103,
+          "mean_radial": -0.0414,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -2.2086,
+          "mean_radial": 0.0216,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.0417,
+          "mean_radial": -0.3509,
+          "ok": true
+        }
+      },
+      "sharpness_start": 320.1,
+      "sharpness_end": 339.38,
+      "sharpness_retention_ratio": 1.0602,
+      "saturation_retention_ratio": 1.0168,
+      "steering_l1_delta": 16.802,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 61.71,
+      "ttff_ms": 641.2,
+      "effective_fps": 6.24,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 14606.0,
+      "nvidia_smi_temp_c": 63.53,
+      "setup_seconds": 3.85,
+      "model_load_seconds": 9.31,
+      "seeded_from_anchor": false
+    }
+  },
+  {
+    "cellId": "zing-0.5__market-square__weathered-fresco",
+    "modelId": "zing-0.5",
+    "roomId": "market-square",
+    "artPresetId": "weathered-fresco",
+    "metrics": {
+      "frames_evaluated": 385,
+      "return_gaze_cosine": 0.9223,
+      "return_gaze_cosine_mid": 0.9157,
+      "return_gaze_cosine_end": 0.9223,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.0999,
+          "mean_radial": 0.032,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.7697,
+          "mean_radial": -0.035,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.4327,
+          "mean_radial": 0.0721,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.0308,
+          "mean_radial": -0.4943,
+          "ok": true
+        }
+      },
+      "sharpness_start": 402.53,
+      "sharpness_end": 398.87,
+      "sharpness_retention_ratio": 0.9909,
+      "saturation_retention_ratio": 0.8792,
+      "steering_l1_delta": 16.437,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 61.77,
+      "ttff_ms": 641.8,
+      "effective_fps": 6.23,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 14590.0,
+      "nvidia_smi_temp_c": 63.18,
+      "setup_seconds": 3.85,
+      "model_load_seconds": 9.31,
+      "seeded_from_anchor": false
+    }
+  }
+]

@@ -1,0 +1,249 @@
+{
+ "schema": "rnd-data-run/v1",
+ "id": "charter-worlds--trackb-5090-20261209",
+ "kind": "collection",
+ "source": "charter-worlds/trackb-5090-20261209",
+ "models": [],
+ "licence_note": "generating models not yet recorded for this run",
+ "files": [
+  {
+   "path": "README.md",
+   "sha256": "020a532f5d52d9bdbb3de81aff15b6021cbc60d7ad13109345c7d7d22e232894",
+   "bytes": 1581,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "phase3b-flashworld_results.json",
+   "sha256": "3144bfc2b39b0ede2ddfc0e2186bcb9fc58c971dcfdbf93993c013b88e6add51",
+   "bytes": 2886,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "phase3b-pilot-vitals-summary.json",
+   "sha256": "29a4b410ab3d3307384a96a23bd4166fbe23be43ecf975827d37b12406d5d2d5",
+   "bytes": 1742,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "phase3b-vitals-summary.json",
+   "sha256": "8671ebc5b85d6e4f221cd842193475b0b09bf2a8b3be59148d978aa125b6d463",
+   "bytes": 1742,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window1-cell_results.jsonl",
+   "sha256": "675520bf7cf0026ff16d0549e80745c3e1e023434573a5b347f0eae990d6586a",
+   "bytes": 15865,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window1-eval_summary.json",
+   "sha256": "886139baccbfc43330b9688273aa32fef47cf6cf00eadb18440fe44fe7af795a",
+   "bytes": 4899,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window1-pilot_zing.json",
+   "sha256": "18ee6120396b7d432bfedacba1e54476244e42b3239455000fe2716ec1ef2397",
+   "bytes": 204,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window1-vitals-summary.json",
+   "sha256": "f0f5e446ec115bcf50545ce0ea8f612beb02ec0fff2835f50046291ff3594aea",
+   "bytes": 4073,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window1-zing_results.json",
+   "sha256": "75ffd08548d2e7e282b8a96ee24072b4c8bb1b7fa48b82e30785735c27e4cffb",
+   "bytes": 17510,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window2-iris-vitals-summary.json",
+   "sha256": "ea2d226dbdcab9c2de8c1f3399fefb7a2e4de55ea69b063d66d8d5b77e695f36",
+   "bytes": 1749,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window2-iris_results.json",
+   "sha256": "f5a3bb94fdee53554fa2a0c61371f1d0dabfc4246c2150cf5aeb1caed8ad7a9d",
+   "bytes": 18115,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window2-pilot_iris.json",
+   "sha256": "b119f08f725b01c1ae2db4e618a9f1c3a4b3f6a8f3b88dee50c6cf7f293ee9d7",
+   "bytes": 231,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window2-ws-live-vitals-summary.json",
+   "sha256": "a2c1ddbff0a117ce03bde39ea134a37612155b23e7fb82221bfd804f61d13cff",
+   "bytes": 1739,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window2-ws_live_e2e_report.json",
+   "sha256": "f70c2d66d5ec6634e7f5fa91351c229344d022f0b47eba02cab17b28b10a87e2",
+   "bytes": 520,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window2-zing-ffn-vitals-summary.json",
+   "sha256": "f99e3dec1e1b46bec15f3604b864b382aa9c4aa8242af9c227dc292e26bfabdc",
+   "bytes": 1740,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window2-zing-optim-vitals-summary.json",
+   "sha256": "2f1b998778d3501aec528ee50251511fcf460457642775f89f97884556bf8562",
+   "bytes": 2900,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window2-zing_ab_comparison.json",
+   "sha256": "79afbe38d1d2f66c43efb617d94c601a96ef76b10793016ba20e1988bf7d42fc",
+   "bytes": 2095,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "window3-vitals-summary.json",
+   "sha256": "e361d3fe700cfd3f080a462ad180c3a4b34ebaefb549bd25670e8cfc43a40565",
+   "bytes": 2328,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  }
+ ],
+ "copies": [
+  {
+   "sha256": "020a532f5d52d9bdbb3de81aff15b6021cbc60d7ad13109345c7d7d22e232894",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/README.md"
+  },
+  {
+   "sha256": "3144bfc2b39b0ede2ddfc0e2186bcb9fc58c971dcfdbf93993c013b88e6add51",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/phase3b-flashworld_results.json"
+  },
+  {
+   "sha256": "29a4b410ab3d3307384a96a23bd4166fbe23be43ecf975827d37b12406d5d2d5",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/phase3b-pilot-vitals-summary.json"
+  },
+  {
+   "sha256": "8671ebc5b85d6e4f221cd842193475b0b09bf2a8b3be59148d978aa125b6d463",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/phase3b-vitals-summary.json"
+  },
+  {
+   "sha256": "675520bf7cf0026ff16d0549e80745c3e1e023434573a5b347f0eae990d6586a",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window1-cell_results.jsonl"
+  },
+  {
+   "sha256": "886139baccbfc43330b9688273aa32fef47cf6cf00eadb18440fe44fe7af795a",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window1-eval_summary.json"
+  },
+  {
+   "sha256": "18ee6120396b7d432bfedacba1e54476244e42b3239455000fe2716ec1ef2397",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window1-pilot_zing.json"
+  },
+  {
+   "sha256": "f0f5e446ec115bcf50545ce0ea8f612beb02ec0fff2835f50046291ff3594aea",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window1-vitals-summary.json"
+  },
+  {
+   "sha256": "75ffd08548d2e7e282b8a96ee24072b4c8bb1b7fa48b82e30785735c27e4cffb",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window1-zing_results.json"
+  },
+  {
+   "sha256": "ea2d226dbdcab9c2de8c1f3399fefb7a2e4de55ea69b063d66d8d5b77e695f36",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window2-iris-vitals-summary.json"
+  },
+  {
+   "sha256": "f5a3bb94fdee53554fa2a0c61371f1d0dabfc4246c2150cf5aeb1caed8ad7a9d",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window2-iris_results.json"
+  },
+  {
+   "sha256": "b119f08f725b01c1ae2db4e618a9f1c3a4b3f6a8f3b88dee50c6cf7f293ee9d7",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window2-pilot_iris.json"
+  },
+  {
+   "sha256": "a2c1ddbff0a117ce03bde39ea134a37612155b23e7fb82221bfd804f61d13cff",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window2-ws-live-vitals-summary.json"
+  },
+  {
+   "sha256": "f70c2d66d5ec6634e7f5fa91351c229344d022f0b47eba02cab17b28b10a87e2",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window2-ws_live_e2e_report.json"
+  },
+  {
+   "sha256": "f99e3dec1e1b46bec15f3604b864b382aa9c4aa8242af9c227dc292e26bfabdc",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window2-zing-ffn-vitals-summary.json"
+  },
+  {
+   "sha256": "2f1b998778d3501aec528ee50251511fcf460457642775f89f97884556bf8562",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window2-zing-optim-vitals-summary.json"
+  },
+  {
+   "sha256": "79afbe38d1d2f66c43efb617d94c601a96ef76b10793016ba20e1988bf7d42fc",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window2-zing_ab_comparison.json"
+  },
+  {
+   "sha256": "e361d3fe700cfd3f080a462ad180c3a4b34ebaefb549bd25670e8cfc43a40565",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--trackb-5090-20261209/files/window3-vitals-summary.json"
+  }
+ ],
+ "private_files": {},
+ "ingested": "2026-12-10",
+ "rnd_commit": "14f52290f82173dea2961d222acdacd1b0cb61e4"
+}

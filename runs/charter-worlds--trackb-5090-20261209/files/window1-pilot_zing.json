@@ -1,0 +1,8 @@
+{
+  "model": "zing-0.5",
+  "cellId": "zing-0.5__chapel-nave__chiaroscuro-oil-impasto",
+  "peak_vram_gib": 20.13,
+  "nvidia_smi_vram_mib": 14358.0,
+  "nvidia_smi_temp_c": 50.89,
+  "passed": true
+}

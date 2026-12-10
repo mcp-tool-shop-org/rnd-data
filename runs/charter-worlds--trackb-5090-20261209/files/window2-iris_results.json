@@ -1,0 +1,602 @@
+[
+  {
+    "cellId": "abot-world-0.5-iris-5b__chapel-nave__chiaroscuro-oil-impasto",
+    "modelId": "abot-world-0.5-iris-5b",
+    "roomId": "chapel-nave",
+    "artPresetId": "chiaroscuro-oil-impasto",
+    "metrics": {
+      "frames_evaluated": 193,
+      "return_gaze_cosine": 0.8168,
+      "return_gaze_cosine_mid": 0.806,
+      "return_gaze_cosine_end": 0.8168,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.254,
+          "mean_radial": 1.4251,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.8805,
+          "mean_radial": 0.4177,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -2.1765,
+          "mean_radial": -0.1182,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.6808,
+          "mean_radial": -1.5431,
+          "ok": true
+        }
+      },
+      "sharpness_start": 180.36,
+      "sharpness_end": 85.56,
+      "sharpness_retention_ratio": 0.4744,
+      "saturation_retention_ratio": 1.4855,
+      "steering_l1_delta": 11.342,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 77.79,
+      "ttff_ms": 28523.1,
+      "effective_fps": 2.48,
+      "peak_vram_gib": 21.27,
+      "nvidia_smi_vram_mib": 25542.0,
+      "nvidia_smi_temp_c": 59.5,
+      "setup_seconds": 0.0,
+      "model_load_seconds": 57.75,
+      "seed_image": "chapel-nave__chiaroscuro-oil-impasto.png"
+    }
+  },
+  {
+    "cellId": "abot-world-0.5-iris-5b__chapel-nave__tinted-ink-woodcut",
+    "modelId": "abot-world-0.5-iris-5b",
+    "roomId": "chapel-nave",
+    "artPresetId": "tinted-ink-woodcut",
+    "metrics": {
+      "frames_evaluated": 193,
+      "return_gaze_cosine": 0.8781,
+      "return_gaze_cosine_mid": 0.869,
+      "return_gaze_cosine_end": 0.8781,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": -0.1202,
+          "mean_radial": 0.7403,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.4442,
+          "mean_radial": -0.042,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.739,
+          "mean_radial": 0.2902,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": 0.0459,
+          "mean_radial": -1.0897,
+          "ok": true
+        }
+      },
+      "sharpness_start": 31.99,
+      "sharpness_end": 97.96,
+      "sharpness_retention_ratio": 2.0,
+      "saturation_retention_ratio": 1.0488,
+      "steering_l1_delta": 12.124,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 51.6,
+      "ttff_ms": 5355.9,
+      "effective_fps": 3.74,
+      "peak_vram_gib": 21.27,
+      "nvidia_smi_vram_mib": 26165.0,
+      "nvidia_smi_temp_c": 67.26,
+      "setup_seconds": 0.0,
+      "model_load_seconds": 57.75,
+      "seed_image": "chapel-nave__tinted-ink-woodcut.png"
+    }
+  },
+  {
+    "cellId": "abot-world-0.5-iris-5b__chapel-nave__storybook-gouache",
+    "modelId": "abot-world-0.5-iris-5b",
+    "roomId": "chapel-nave",
+    "artPresetId": "storybook-gouache",
+    "metrics": {
+      "frames_evaluated": 193,
+      "return_gaze_cosine": 0.8791,
+      "return_gaze_cosine_mid": 0.8575,
+      "return_gaze_cosine_end": 0.8791,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": -0.1397,
+          "mean_radial": 0.8144,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.2067,
+          "mean_radial": 0.0192,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.5088,
+          "mean_radial": 0.1478,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": 0.0656,
+          "mean_radial": -1.423,
+          "ok": true
+        }
+      },
+      "sharpness_start": 24.68,
+      "sharpness_end": 103.04,
+      "sharpness_retention_ratio": 2.0,
+      "saturation_retention_ratio": 1.0831,
+      "steering_l1_delta": 10.71,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 51.73,
+      "ttff_ms": 5414.8,
+      "effective_fps": 3.73,
+      "peak_vram_gib": 21.27,
+      "nvidia_smi_vram_mib": 26121.0,
+      "nvidia_smi_temp_c": 69.13,
+      "setup_seconds": 0.0,
+      "model_load_seconds": 57.75,
+      "seed_image": "chapel-nave__storybook-gouache.png"
+    }
+  },
+  {
+    "cellId": "abot-world-0.5-iris-5b__chapel-nave__weathered-fresco",
+    "modelId": "abot-world-0.5-iris-5b",
+    "roomId": "chapel-nave",
+    "artPresetId": "weathered-fresco",
+    "metrics": {
+      "frames_evaluated": 193,
+      "return_gaze_cosine": 0.8824,
+      "return_gaze_cosine_mid": 0.8148,
+      "return_gaze_cosine_end": 0.8824,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": -0.2724,
+          "mean_radial": 0.5978,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.0679,
+          "mean_radial": 0.1588,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.3259,
+          "mean_radial": 0.0246,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": 0.1858,
+          "mean_radial": -1.2293,
+          "ok": true
+        }
+      },
+      "sharpness_start": 25.55,
+      "sharpness_end": 107.86,
+      "sharpness_retention_ratio": 2.0,
+      "saturation_retention_ratio": 1.0211,
+      "steering_l1_delta": 19.477,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 51.81,
+      "ttff_ms": 5420.7,
+      "effective_fps": 3.73,
+      "peak_vram_gib": 21.27,
+      "nvidia_smi_vram_mib": 26123.0,
+      "nvidia_smi_temp_c": 67.05,
+      "setup_seconds": 0.0,
+      "model_load_seconds": 57.75,
+      "seed_image": "chapel-nave__weathered-fresco.png"
+    }
+  },
+  {
+    "cellId": "abot-world-0.5-iris-5b__crypt-chamber__chiaroscuro-oil-impasto",
+    "modelId": "abot-world-0.5-iris-5b",
+    "roomId": "crypt-chamber",
+    "artPresetId": "chiaroscuro-oil-impasto",
+    "metrics": {
+      "frames_evaluated": 193,
+      "return_gaze_cosine": 0.8458,
+      "return_gaze_cosine_mid": 0.8458,
+      "return_gaze_cosine_end": 0.8341,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.5133,
+          "mean_radial": 1.955,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 2.043,
+          "mean_radial": 0.2307,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.6515,
+          "mean_radial": 0.034,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.7451,
+          "mean_radial": -2.4333,
+          "ok": true
+        }
+      },
+      "sharpness_start": 20.02,
+      "sharpness_end": 38.69,
+      "sharpness_retention_ratio": 1.9323,
+      "saturation_retention_ratio": 1.42,
+      "steering_l1_delta": 9.805,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 54.27,
+      "ttff_ms": 4730.2,
+      "effective_fps": 3.56,
+      "peak_vram_gib": 21.27,
+      "nvidia_smi_vram_mib": 26227.0,
+      "nvidia_smi_temp_c": 68.57,
+      "setup_seconds": 0.0,
+      "model_load_seconds": 57.75,
+      "seed_image": "crypt-chamber__chiaroscuro-oil-impasto.png"
+    }
+  },
+  {
+    "cellId": "abot-world-0.5-iris-5b__crypt-chamber__tinted-ink-woodcut",
+    "modelId": "abot-world-0.5-iris-5b",
+    "roomId": "crypt-chamber",
+    "artPresetId": "tinted-ink-woodcut",
+    "metrics": {
+      "frames_evaluated": 193,
+      "return_gaze_cosine": 0.8755,
+      "return_gaze_cosine_mid": 0.8719,
+      "return_gaze_cosine_end": 0.8755,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.6051,
+          "mean_radial": 1.9154,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.9559,
+          "mean_radial": 0.3333,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.1876,
+          "mean_radial": 0.002,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.8031,
+          "mean_radial": -2.4077,
+          "ok": true
+        }
+      },
+      "sharpness_start": 28.35,
+      "sharpness_end": 55.95,
+      "sharpness_retention_ratio": 1.9735,
+      "saturation_retention_ratio": 0.7634,
+      "steering_l1_delta": 12.629,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 52.08,
+      "ttff_ms": 5498.9,
+      "effective_fps": 3.71,
+      "peak_vram_gib": 21.27,
+      "nvidia_smi_vram_mib": 26119.0,
+      "nvidia_smi_temp_c": 62.65,
+      "setup_seconds": 0.0,
+      "model_load_seconds": 57.75,
+      "seed_image": "crypt-chamber__tinted-ink-woodcut.png"
+    }
+  },
+  {
+    "cellId": "abot-world-0.5-iris-5b__crypt-chamber__storybook-gouache",
+    "modelId": "abot-world-0.5-iris-5b",
+    "roomId": "crypt-chamber",
+    "artPresetId": "storybook-gouache",
+    "metrics": {
+      "frames_evaluated": 193,
+      "return_gaze_cosine": 0.8734,
+      "return_gaze_cosine_mid": 0.8596,
+      "return_gaze_cosine_end": 0.8734,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.6353,
+          "mean_radial": 2.0238,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 2.1867,
+          "mean_radial": 0.4305,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -2.291,
+          "mean_radial": -0.019,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.4878,
+          "mean_radial": -2.2132,
+          "ok": true
+        }
+      },
+      "sharpness_start": 19.52,
+      "sharpness_end": 43.6,
+      "sharpness_retention_ratio": 2.0,
+      "saturation_retention_ratio": 1.3208,
+      "steering_l1_delta": 10.978,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 51.96,
+      "ttff_ms": 5394.1,
+      "effective_fps": 3.71,
+      "peak_vram_gib": 21.27,
+      "nvidia_smi_vram_mib": 26161.0,
+      "nvidia_smi_temp_c": 68.31,
+      "setup_seconds": 0.0,
+      "model_load_seconds": 57.75,
+      "seed_image": "crypt-chamber__storybook-gouache.png"
+    }
+  },
+  {
+    "cellId": "abot-world-0.5-iris-5b__crypt-chamber__weathered-fresco",
+    "modelId": "abot-world-0.5-iris-5b",
+    "roomId": "crypt-chamber",
+    "artPresetId": "weathered-fresco",
+    "metrics": {
+      "frames_evaluated": 193,
+      "return_gaze_cosine": 0.8762,
+      "return_gaze_cosine_mid": 0.8635,
+      "return_gaze_cosine_end": 0.8762,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.6154,
+          "mean_radial": 1.8482,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.8359,
+          "mean_radial": 0.1767,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -0.9774,
+          "mean_radial": 0.1762,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.8578,
+          "mean_radial": -2.1966,
+          "ok": true
+        }
+      },
+      "sharpness_start": 18.21,
+      "sharpness_end": 39.64,
+      "sharpness_retention_ratio": 2.0,
+      "saturation_retention_ratio": 1.4585,
+      "steering_l1_delta": 15.463,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 51.72,
+      "ttff_ms": 5314.1,
+      "effective_fps": 3.73,
+      "peak_vram_gib": 21.27,
+      "nvidia_smi_vram_mib": 26021.0,
+      "nvidia_smi_temp_c": 73.53,
+      "setup_seconds": 0.0,
+      "model_load_seconds": 57.75,
+      "seed_image": "crypt-chamber__weathered-fresco.png"
+    }
+  },
+  {
+    "cellId": "abot-world-0.5-iris-5b__market-square__chiaroscuro-oil-impasto",
+    "modelId": "abot-world-0.5-iris-5b",
+    "roomId": "market-square",
+    "artPresetId": "chiaroscuro-oil-impasto",
+    "metrics": {
+      "frames_evaluated": 193,
+      "return_gaze_cosine": 0.8916,
+      "return_gaze_cosine_mid": 0.8578,
+      "return_gaze_cosine_end": 0.8916,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.1432,
+          "mean_radial": 0.8505,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.5128,
+          "mean_radial": 0.439,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.6924,
+          "mean_radial": -0.1857,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.2981,
+          "mean_radial": -1.3664,
+          "ok": true
+        }
+      },
+      "sharpness_start": 29.81,
+      "sharpness_end": 105.67,
+      "sharpness_retention_ratio": 2.0,
+      "saturation_retention_ratio": 1.1285,
+      "steering_l1_delta": 14.014,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 58.28,
+      "ttff_ms": 8630.1,
+      "effective_fps": 3.31,
+      "peak_vram_gib": 21.27,
+      "nvidia_smi_vram_mib": 26227.0,
+      "nvidia_smi_temp_c": 62.71,
+      "setup_seconds": 0.0,
+      "model_load_seconds": 57.75,
+      "seed_image": "market-square__chiaroscuro-oil-impasto.png"
+    }
+  },
+  {
+    "cellId": "abot-world-0.5-iris-5b__market-square__tinted-ink-woodcut",
+    "modelId": "abot-world-0.5-iris-5b",
+    "roomId": "market-square",
+    "artPresetId": "tinted-ink-woodcut",
+    "metrics": {
+      "frames_evaluated": 193,
+      "return_gaze_cosine": 0.9058,
+      "return_gaze_cosine_mid": 0.859,
+      "return_gaze_cosine_end": 0.9058,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.0334,
+          "mean_radial": 0.9309,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.036,
+          "mean_radial": 0.6222,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.0522,
+          "mean_radial": -0.4576,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.0508,
+          "mean_radial": -1.378,
+          "ok": true
+        }
+      },
+      "sharpness_start": 39.52,
+      "sharpness_end": 108.8,
+      "sharpness_retention_ratio": 2.0,
+      "saturation_retention_ratio": 1.0928,
+      "steering_l1_delta": 16.124,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 53.44,
+      "ttff_ms": 6971.9,
+      "effective_fps": 3.61,
+      "peak_vram_gib": 21.27,
+      "nvidia_smi_vram_mib": 26003.0,
+      "nvidia_smi_temp_c": 63.64,
+      "setup_seconds": 0.0,
+      "model_load_seconds": 57.75,
+      "seed_image": "market-square__tinted-ink-woodcut.png"
+    }
+  },
+  {
+    "cellId": "abot-world-0.5-iris-5b__market-square__storybook-gouache",
+    "modelId": "abot-world-0.5-iris-5b",
+    "roomId": "market-square",
+    "artPresetId": "storybook-gouache",
+    "metrics": {
+      "frames_evaluated": 193,
+      "return_gaze_cosine": 0.8732,
+      "return_gaze_cosine_mid": 0.8164,
+      "return_gaze_cosine_end": 0.8732,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": -0.3456,
+          "mean_radial": 0.9822,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.4114,
+          "mean_radial": 0.1279,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.6149,
+          "mean_radial": 0.1406,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.0192,
+          "mean_radial": -1.3377,
+          "ok": true
+        }
+      },
+      "sharpness_start": 27.48,
+      "sharpness_end": 119.93,
+      "sharpness_retention_ratio": 2.0,
+      "saturation_retention_ratio": 0.911,
+      "steering_l1_delta": 16.471,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 52.07,
+      "ttff_ms": 5440.9,
+      "effective_fps": 3.71,
+      "peak_vram_gib": 21.27,
+      "nvidia_smi_vram_mib": 26375.0,
+      "nvidia_smi_temp_c": 68.92,
+      "setup_seconds": 0.0,
+      "model_load_seconds": 57.75,
+      "seed_image": "market-square__storybook-gouache.png"
+    }
+  },
+  {
+    "cellId": "abot-world-0.5-iris-5b__market-square__weathered-fresco",
+    "modelId": "abot-world-0.5-iris-5b",
+    "roomId": "market-square",
+    "artPresetId": "weathered-fresco",
+    "metrics": {
+      "frames_evaluated": 193,
+      "return_gaze_cosine": 0.9007,
+      "return_gaze_cosine_mid": 0.8696,
+      "return_gaze_cosine_end": 0.9007,
+      "action_directions_verified": 4,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.0992,
+          "mean_radial": 0.8183,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": 1.4853,
+          "mean_radial": 0.53,
+          "ok": true
+        },
+        "L_look_right": {
+          "mean_dx": -1.6557,
+          "mean_radial": -0.288,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.3179,
+          "mean_radial": -1.3125,
+          "ok": true
+        }
+      },
+      "sharpness_start": 29.94,
+      "sharpness_end": 119.02,
+      "sharpness_retention_ratio": 2.0,
+      "saturation_retention_ratio": 1.0952,
+      "steering_l1_delta": 17.826,
+      "mid_stream_steering_observed": true,
+      "generation_seconds": 51.87,
+      "ttff_ms": 5358.1,
+      "effective_fps": 3.72,
+      "peak_vram_gib": 21.27,
+      "nvidia_smi_vram_mib": 26119.0,
+      "nvidia_smi_temp_c": 63.73,
+      "setup_seconds": 0.0,
+      "model_load_seconds": 57.75,
+      "seed_image": "market-square__weathered-fresco.png"
+    }
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "bf16_optim": [
+    {
+      "cellId": "zing-0.5__chapel-nave__chiaroscuro-oil-impasto",
+      "effective_fps": 5.15,
+      "return_gaze_cosine": 0.899,
+      "action_directions_verified": 4,
+      "sharpness_retention_ratio": 0.6968,
+      "steering_l1_delta": 13.071,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 12677.0
+    },
+    {
+      "cellId": "zing-0.5__market-square__storybook-gouache",
+      "effective_fps": 7.49,
+      "return_gaze_cosine": 0.9333,
+      "action_directions_verified": 4,
+      "sharpness_retention_ratio": 0.6855,
+      "steering_l1_delta": 17.289,
+      "peak_vram_gib": 20.13,
+      "nvidia_smi_vram_mib": 12679.0
+    }
+  ],
+  "fp8_sm120_optim": [
+    {
+      "cellId": "zing-0.5__chapel-nave__chiaroscuro-oil-impasto",
+      "effective_fps": 6.48,
+      "return_gaze_cosine": 0.8808,
+      "action_directions_verified": 4,
+      "sharpness_retention_ratio": 0.7492,
+      "steering_l1_delta": 12.753,
+      "peak_vram_gib": 15.56,
+      "nvidia_smi_vram_mib": 8000.0
+    },
+    {
+      "cellId": "zing-0.5__market-square__storybook-gouache",
+      "effective_fps": 7.71,
+      "return_gaze_cosine": 0.8794,
+      "action_directions_verified": 3,
+      "sharpness_retention_ratio": 0.716,
+      "steering_l1_delta": 15.976,
+      "peak_vram_gib": 15.56,
+      "nvidia_smi_vram_mib": 8000.0
+    }
+  ],
+  "fp8_ffn_optim": [
+    {
+      "cellId": "zing-0.5__chapel-nave__chiaroscuro-oil-impasto",
+      "effective_fps": 5.96,
+      "return_gaze_cosine": 0.8799,
+      "action_directions_verified": 4,
+      "sharpness_retention_ratio": 0.7016,
+      "steering_l1_delta": 12.552,
+      "peak_vram_gib": 17.67,
+      "nvidia_smi_vram_mib": 9996.0
+    },
+    {
+      "cellId": "zing-0.5__market-square__storybook-gouache",
+      "effective_fps": 7.36,
+      "return_gaze_cosine": 0.9158,
+      "action_directions_verified": 4,
+      "sharpness_retention_ratio": 0.6941,
+      "steering_l1_delta": 17.242,
+      "peak_vram_gib": 17.67,
+      "nvidia_smi_vram_mib": 9733.0
+    }
+  ]
+}

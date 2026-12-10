@@ -47,74 +47,51 @@
   ],
   "changes": {
     "fileCounts": {
-      "added": 7,
-      "assigned": 0,
-      "changed": 8,
+      "added": 19,
+      "changed": 7,
       "moved": 0,
-      "parts": 5,
-      "removed": 0,
-      "unassigned": 0
+      "parts": 4,
+      "removed": 0
     },
     "items": [
       {
-        "kind": "import-added",
-        "sentence": "fuzz now imports src.",
+        "kind": "landing",
+        "sentence": "README.md is now also read by runs/charter-worlds--trackb-5090-20261209/manifest.json.",
         "subjects": [
-          "fuzz",
-          "src"
+          "README.md",
+          "runs/charter-worlds--trackb-5090-20261209/manifest.json"
         ]
       },
       {
-        "kind": "import-added",
-        "sentence": "tests now imports fuzz.",
+        "kind": "landing",
+        "sentence": "runs/charter-worlds--trackb-5090-20261209/files/ is now read by runs/charter-worlds--trackb-5090-20261209/manifest.json.",
         "subjects": [
-          "tests",
-          "fuzz"
+          "runs/charter-worlds--trackb-5090-20261209/files/",
+          "runs/charter-worlds--trackb-5090-20261209/manifest.json"
         ]
       },
       {
-        "kind": "door",
-        "sentence": "CI's push trigger now also names `CONTRIBUTING.md`, `fuzz/**` and `uv.lock`.",
+        "kind": "landing",
+        "sentence": "runs/charter-worlds--trackb-5090-20261209/files/README.md is now read by runs/charter-worlds--trackb-5090-20261209/manifest.json.",
         "subjects": [
-          ".github/workflows/ci.yml"
+          "runs/charter-worlds--trackb-5090-20261209/files/README.md",
+          "runs/charter-worlds--trackb-5090-20261209/manifest.json"
         ]
       },
       {
-        "kind": "door",
-        "sentence": "CI now also checks fuzz/.",
-        "subjects": [
-          ".github/workflows/ci.yml",
-          "fuzz/"
-        ]
-      },
-      {
-        "kind": "door",
-        "sentence": "Release now also starts when a tag matching `v*` is pushed.",
-        "subjects": [
-          ".github/workflows/release.yml"
-        ]
-      },
-      {
-        "kind": "door",
-        "sentence": "And 3 more changes to doors.",
+        "kind": "landing",
+        "sentence": "And 17 more new writers and readers of places.",
         "subjects": []
       },
       {
-        "kind": "part",
-        "sentence": "fuzz is a new part, drawn from `fuzz/**`.",
-        "subjects": [
-          "fuzz"
-        ]
-      },
-      {
         "kind": "counts",
-        "sentence": "7 files added and 8 changed content, across 5 parts.",
+        "sentence": "19 files added and 7 changed content, across 4 parts.",
         "subjects": []
       }
     ],
     "since": {
-      "commit": "0f7e9f1fd4a9650a2073b2e3e71bf1b9ee31aff3",
-      "generatedAt": "2026-12-05T19:23:53.482Z"
+      "commit": "bf30659da5fc6eb571d07dcb85a1fff175647d82",
+      "generatedAt": "2026-12-08T15:12:43.857Z"
     },
     "unchanged": false
   },
@@ -123,7 +100,7 @@
     "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "bf30659da5fc6eb571d07dcb85a1fff175647d82",
+  "commit": "786f05832601030b5a832a6200736f1e6f9865f4",
   "defaultBranch": "main",
   "derived": "7 parts, in shell (79 files), Python (73 files), CSS (2 files), TypeScript (2 files), Astro (1 file), JavaScript (1 file) and Rust (1 file). Work enters through 5 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.",
   "doors": [
@@ -273,7 +250,7 @@
       "runsCount": 0,
       "runsMore": 0,
       "sends": [
-        "uploads a SARIF report to code scanning"
+        "scans code with CodeQL"
       ],
       "stages": [],
       "triggers": [
@@ -329,9 +306,9 @@
       "to": "src"
     }
   ],
-  "engine": "1.28.0",
+  "engine": "1.26.0",
   "generated": [],
-  "generatedAt": "2026-12-08T15:12:43.857Z",
+  "generatedAt": "2026-12-10T09:30:35.567Z",
   "limits": [
     "14 imports could not be resolved: `runs/receipts--colab--rung-prestep-muse-20261019--try5/files/prestep_fit_tokenizer.py` imports `pin_window`, which is no module on its import path and no declared dependency; `runs/receipts--colab--rung-prestep-muse-20261019--try5/files/rung_prestep_muse.py` imports `pin_window`, which is no module on its import path and no declared dependency; `runs/receipts--colab--rung-prestep-muse-20261019/files/derive_allow.py` imports `pin_window`, which is no module on its import path and no declared dependency; and 11 more.",
     "84 writes and 143 reads use paths built at run time and are not named here.",
