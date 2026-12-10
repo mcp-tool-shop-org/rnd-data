@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "grant_id": "CW-TRACKB-W1-004",
+  "started_at_utc": "2026-12-10T02:53:06.699530+00:00",
+  "finished_at_utc": "2026-12-10T02:54:39.084460+00:00",
+  "elapsed_s": 92.38,
+  "child_returncode": 0,
+  "thresholds": {
+    "max_vram_mib": 29800.0,
+    "max_temp_c": 82.0,
+    "max_ram_pct": 85.0,
+    "breach_samples": 2,
+    "wall_s": 900.0
+  },
+  "soft_aborted": false,
+  "soft_abort_reason": null,
+  "overall": {
+    "samples": 45,
+    "vram_used_mib": {
+      "peak": 25562.0,
+      "mean": 13376.67,
+      "p95": 25123.6
+    },
+    "gpu_temp_c": {
+      "peak": 51.3,
+      "mean": 36.84,
+      "p95": 49.24
+    },
+    "power_draw_w": {
+      "peak": 479.48,
+      "mean": 124.94,
+      "p95": 374.32
+    },
+    "gpu_util_pct": {
+      "peak": 100.0,
+      "mean": 22.44,
+      "p95": 99.0
+    },
+    "ram_used_pct": {
+      "peak": 77.2,
+      "mean": 44.79,
+      "p95": 69.75
+    }
+  },
+  "by_phase": {
+    "preflight": {
+      "samples": 45,
+      "vram_used_mib": {
+        "peak": 25562.0,
+        "mean": 13376.67,
+        "p95": 25123.6
+      },
+      "gpu_temp_c": {
+        "peak": 51.3,
+        "mean": 36.84,
+        "p95": 49.24
+      },
+      "power_draw_w": {
+        "peak": 479.48,
+        "mean": 124.94,
+        "p95": 374.32
+      },
+      "gpu_util_pct": {
+        "peak": 100.0,
+        "mean": 22.44,
+        "p95": 99.0
+      },
+      "ram_used_pct": {
+        "peak": 77.2,
+        "mean": 44.79,
+        "p95": 69.75
+      }
+    }
+  },
+  "post_run_idle": {
+    "vram_used_mib": 2549.0,
+    "gpu_temp_c": 36.83,
+    "power_draw_w": 22.08,
+    "ram_used_pct": 30.95,
+    "idle_vram_le_3500_mib": true
+  }
+}

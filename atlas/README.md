@@ -1,6 +1,6 @@
 # rnd-data: how it works
 
-Mapped at 2026-12-08 from commit bf30659 by Atlas 1.28.0.
+Mapped at 2026-12-10 from commit 786f058 by Atlas 1.26.0.
 
 ## What this is
 
@@ -8,16 +8,13 @@ The raw data behind the studio's research: every run's receipts and outputs, wit
 
 7 parts, in shell (79 files), Python (73 files), CSS (2 files), TypeScript (2 files), Astro (1 file), JavaScript (1 file) and Rust (1 file). Work enters through 5 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.
 
-## What changed since 2026-12-05 (0f7e9f1)
+## What changed since 2026-12-08 (bf30659)
 
-- fuzz now imports src.
-- tests now imports fuzz.
-- CI's push trigger now also names `CONTRIBUTING.md`, `fuzz/**` and `uv.lock`.
-- CI now also checks fuzz/.
-- Release now also starts when a tag matching `v*` is pushed.
-- And 3 more changes to doors.
-- fuzz is a new part, drawn from `fuzz/**`.
-- 7 files added and 8 changed content, across 5 parts.
+- README.md is now also read by runs/charter-worlds--trackb-5090-20261209/manifest.json.
+- runs/charter-worlds--trackb-5090-20261209/files/ is now read by runs/charter-worlds--trackb-5090-20261209/manifest.json.
+- runs/charter-worlds--trackb-5090-20261209/files/README.md is now read by runs/charter-worlds--trackb-5090-20261209/manifest.json.
+- And 17 more new writers and readers of places.
+- 19 files added and 7 changed content, across 4 parts.
 
 ## What comes in
 
@@ -41,7 +38,7 @@ CI writes nothing this map can see.
 
 **Deploy site to GitHub Pages** runs site/astro.config.mjs and site/src/, and deploys the site.
 
-**OpenSSF Scorecard** runs no file this map can see and uploads a SARIF report to code scanning.
+**OpenSSF Scorecard** runs no file this map can see and scans code with CodeQL.
 
 **rnd-data** (a command people run) runs src/rnd_data/cli.py.
 
@@ -76,7 +73,7 @@ Nothing in this repository writes to a tracked place this map can see.
 
 ## Hand-authored
 
-People write .github/, the repository root and site/. The data in runs/ is written by no code this map names; 84 writes with paths built at run time may land here.
+People write .github/, the repository root, runs/ and site/; 84 writes with paths built at run time may land here.
 
 ## Where to start
 

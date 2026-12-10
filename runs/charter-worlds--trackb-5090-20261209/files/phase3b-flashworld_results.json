@@ -1,0 +1,100 @@
+[
+  {
+    "cellId": "flashworld__chapel-nave__chiaroscuro-oil-impasto",
+    "modelId": "flashworld",
+    "roomId": "chapel-nave",
+    "artPresetId": "chiaroscuro-oil-impasto",
+    "metrics": {
+      "frames_evaluated": 346,
+      "return_gaze_cosine": 0.876,
+      "return_gaze_cosine_mid": 0.876,
+      "return_gaze_cosine_end": 0.8532,
+      "action_directions_verified": 2,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.8122,
+          "mean_radial": 0.3423,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": -0.4154,
+          "mean_radial": 0.1099,
+          "ok": false
+        },
+        "L_look_right": {
+          "mean_dx": -0.6445,
+          "mean_radial": 0.1758,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.6088,
+          "mean_radial": 0.5792,
+          "ok": false
+        }
+      },
+      "sharpness_start": 292.93,
+      "sharpness_end": 198.06,
+      "sharpness_retention_ratio": 0.6761,
+      "saturation_retention_ratio": 0.8637,
+      "steering_l1_delta": 16.701,
+      "mid_stream_steering_observed": true,
+      "return_gaze_cosine_3dgs_ceiling": 1.0,
+      "bake_seconds_avg": 43.64,
+      "ttff_ms": 43640.0,
+      "effective_fps": 60.0,
+      "spz_bytes": 66195113,
+      "peak_vram_gib": 24.0,
+      "setup_seconds": 0.0,
+      "weights_license": "cc-by-nc-sa-4.0"
+    }
+  },
+  {
+    "cellId": "flashworld__market-square__storybook-gouache",
+    "modelId": "flashworld",
+    "roomId": "market-square",
+    "artPresetId": "storybook-gouache",
+    "metrics": {
+      "frames_evaluated": 346,
+      "return_gaze_cosine": 0.8672,
+      "return_gaze_cosine_mid": 0.8672,
+      "return_gaze_cosine_end": 0.8148,
+      "action_directions_verified": 2,
+      "action_flow_detail": {
+        "W_forward": {
+          "mean_dx": 0.5418,
+          "mean_radial": 0.5146,
+          "ok": true
+        },
+        "J_look_left": {
+          "mean_dx": -0.6083,
+          "mean_radial": 0.1721,
+          "ok": false
+        },
+        "L_look_right": {
+          "mean_dx": -1.1176,
+          "mean_radial": 0.4968,
+          "ok": true
+        },
+        "S_backward": {
+          "mean_dx": -0.9951,
+          "mean_radial": 0.531,
+          "ok": false
+        }
+      },
+      "sharpness_start": 112.94,
+      "sharpness_end": 41.56,
+      "sharpness_retention_ratio": 0.368,
+      "saturation_retention_ratio": 0.7003,
+      "steering_l1_delta": 20.598,
+      "mid_stream_steering_observed": true,
+      "return_gaze_cosine_3dgs_ceiling": 1.0,
+      "bake_seconds_avg": 43.64,
+      "ttff_ms": 43640.0,
+      "effective_fps": 60.0,
+      "spz_bytes": 67133550,
+      "peak_vram_gib": 24.0,
+      "setup_seconds": 0.0,
+      "weights_license": "cc-by-nc-sa-4.0"
+    }
+  }
+]

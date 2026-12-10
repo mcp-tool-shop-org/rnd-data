@@ -1,0 +1,8 @@
+{
+  "model": "abot-world-0.5-iris-5b",
+  "cellId": "abot-world-0.5-iris-5b__chapel-nave__chiaroscuro-oil-impasto",
+  "peak_vram_gib": 21.27,
+  "nvidia_smi_vram_mib": 25542.0,
+  "nvidia_smi_temp_c": 59.5,
+  "passed": true
+}

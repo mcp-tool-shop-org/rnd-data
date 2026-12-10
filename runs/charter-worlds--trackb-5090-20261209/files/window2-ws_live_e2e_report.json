@@ -1,0 +1,18 @@
+{
+    "passed":  true,
+    "modelId":  "zing-0.5",
+    "gpuName":  "NVIDIA GeForce RTX 5090",
+    "nativeWidth":  832,
+    "nativeHeight":  480,
+    "targetFps":  8,
+    "framesReceived":  21,
+    "uniqueFrameDigests":  21,
+    "anchorTtffMs":  149,
+    "firstGeneratedTtffMs":  11088,
+    "generatedFramesCount":  20,
+    "streamDurationSec":  12.71,
+    "measuredStreamingFps":  1.57,
+    "maxMeanAbsPixelDeltaVsAnchor":  23.3,
+    "receiptFramesEmitted":  21,
+    "stripPath":  "ws_live_strip.jpg"
+}
