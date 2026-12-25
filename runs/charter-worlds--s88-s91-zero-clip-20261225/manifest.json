@@ -1,0 +1,54 @@
+{
+ "schema": "rnd-data-run/v1",
+ "id": "charter-worlds--s88-s91-zero-clip-20261225",
+ "kind": "collection",
+ "source": "charter-worlds/s88-s91-zero-clip-20261225",
+ "models": [],
+ "licence_note": "sanitized public audit receipts and review-desk summary (0.00 USD cloud spend); binary GLB/MP4 assets stay outside this archive",
+ "files": [
+  {
+   "path": "README.md",
+   "sha256": "48fe41cf33d6e0066db60b8668528e10db8350052c3280e272ef499e8ac6f480",
+   "bytes": 1353,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "review_ledger_summary.json",
+   "sha256": "c27d1eb151e2c93afdf10fd19d6e713de347e5eba136f2ec0c5a2bd3f69e6d58",
+   "bytes": 13796,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "s88_s91_clipping_audit_summary.json",
+   "sha256": "9e852fe2dfb116721afa50546052bd0905ef8e8c55ad25713a6f5b08e58e2931",
+   "bytes": 5805,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  }
+ ],
+ "copies": [
+  {
+   "sha256": "48fe41cf33d6e0066db60b8668528e10db8350052c3280e272ef499e8ac6f480",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--s88-s91-zero-clip-20261225/files/README.md"
+  },
+  {
+   "sha256": "c27d1eb151e2c93afdf10fd19d6e713de347e5eba136f2ec0c5a2bd3f69e6d58",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--s88-s91-zero-clip-20261225/files/review_ledger_summary.json"
+  },
+  {
+   "sha256": "9e852fe2dfb116721afa50546052bd0905ef8e8c55ad25713a6f5b08e58e2931",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--s88-s91-zero-clip-20261225/files/s88_s91_clipping_audit_summary.json"
+  }
+ ],
+ "private_files": {},
+ "ingested": "2026-12-25",
+ "rnd_commit": "102e6124d2f6055f1b5cf81da9f227fcff8993e1"
+}

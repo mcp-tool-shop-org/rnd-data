@@ -1,0 +1,180 @@
+{
+  "schema": "charter-worlds-s88-s91-clipping-audit/v1",
+  "date": "2026-12-25",
+  "scanner": {
+    "repo": "mcp-tool-shop-org/armature",
+    "branch": "feat/collision-aware-glb",
+    "commit": "c1abd15",
+    "module": "tools/armature_core/glb_clip_scanner.py",
+    "kernel": "Moller-Trumbore exact deformed-triangle non-adjacent part intersection",
+    "unit_tests_passed": "30/30"
+  },
+  "scope": {
+    "clips_scanned": 36,
+    "glbs_scanned": 17,
+    "cloud_spend_usd": 0.0
+  },
+  "repaired_clips": [
+    {
+      "clip_id": "S91_C01_warden_guard_v12",
+      "prior_clip_id": "S91_C01_warden_guard_v11",
+      "before_tri_pairs": 171,
+      "after_tri_pairs": 3,
+      "after_external_poke_through": 0,
+      "colliding_parts": "coat_skirt <-> leg_l/r",
+      "director_verdict": "PASS",
+      "director_rating": 5,
+      "repair_summary": "Purified 3,776 buckle/pouch + 36,172 coat-crease vertices; 24-bone radial coat drape (57.6/66.2 mm flare); v11 upper body untouched."
+    },
+    {
+      "clip_id": "S91_C02_warden_zornhau_v12",
+      "prior_clip_id": "S91_C02_warden_zornhau_v7",
+      "before_tri_pairs": 185,
+      "after_tri_pairs": 0,
+      "after_external_poke_through": 0,
+      "colliding_parts": "coat_skirt <-> leg_l/r",
+      "director_verdict": "PASS",
+      "director_rating": 5,
+      "repair_summary": "Purified coat/buckles + 24-bone radial coat drape (53.1/61.0 mm flare); v7 upper body untouched."
+    },
+    {
+      "clip_id": "S91_C03_warden_parry_v12",
+      "prior_clip_id": "S91_C03_warden_parry_v11",
+      "before_tri_pairs": 182,
+      "after_tri_pairs": 0,
+      "after_external_poke_through": 0,
+      "colliding_parts": "coat_skirt <-> leg_l/r",
+      "director_verdict": "PASS",
+      "director_rating": 5,
+      "repair_summary": "Purified coat/buckles + 24-bone radial coat drape (70.8/81.4 mm flare); v11 upper body untouched."
+    },
+    {
+      "clip_id": "S91_C04_warden_stagger_v12",
+      "prior_clip_id": "S91_C04_warden_stagger_v11",
+      "before_tri_pairs": 95,
+      "after_tri_pairs": 0,
+      "after_external_poke_through": 0,
+      "colliding_parts": "coat_skirt <-> leg_l",
+      "director_verdict": "PASS",
+      "director_rating": 5,
+      "repair_summary": "Purified coat/buckles + 3D Verlet drape (0.0 mm extra flare needed); v11 upper body untouched."
+    },
+    {
+      "clip_id": "S90_WB03_gargoyle_hover_v4",
+      "prior_clip_id": "S90_WB03_gargoyle_hover_v3",
+      "before_tri_pairs": 309,
+      "after_tri_pairs": 0,
+      "after_external_poke_through": 0,
+      "colliding_parts": "wing_l/r <-> ankles",
+      "director_verdict": "PASS",
+      "director_rating": 5,
+      "repair_summary": "Widened hover downstroke dihedral outside hanging talons across all 593 frames; WB01 and WB02 untouched."
+    },
+    {
+      "clip_id": "S88_W05_warden_v6",
+      "prior_clip_id": "S88_W05_warden_v1",
+      "before_tri_pairs": 68,
+      "after_tri_pairs": 0,
+      "after_external_poke_through": 0,
+      "colliding_parts": "coat_skirt <-> leg_l",
+      "director_verdict": "PASS",
+      "director_rating": 5,
+      "repair_summary": "Upgraded onto 24-bone coat grid + purified buckles/crease + post-coat wrist clearance."
+    },
+    {
+      "clip_id": "S88_W06_warden_v6",
+      "prior_clip_id": "S88_W06_warden_v1",
+      "before_tri_pairs": 152,
+      "after_tri_pairs": 0,
+      "after_external_poke_through": 0,
+      "colliding_parts": "arm_l/r <-> coat_skirt",
+      "director_verdict": "PASS",
+      "director_rating": 5,
+      "repair_summary": "Upgraded onto 24-bone coat grid + cleared hunched arms outside front coat flaps."
+    },
+    {
+      "clip_id": "S88_R03_warden_v6",
+      "prior_clip_id": "S88_R03_warden_v1",
+      "before_tri_pairs": 124,
+      "after_tri_pairs": 0,
+      "after_external_poke_through": 0,
+      "colliding_parts": "coat_skirt <-> leg_r",
+      "director_verdict": "PASS",
+      "director_rating": 5,
+      "repair_summary": "Upgraded onto 24-bone coat grid + purified buckles/crease (10.4/12.0 mm flare)."
+    },
+    {
+      "clip_id": "S88_R02_warden_v6",
+      "prior_clip_id": "S88_R02_warden_v2",
+      "before_tri_pairs": 85,
+      "after_tri_pairs": 0,
+      "after_external_poke_through": 0,
+      "colliding_parts": "coat_skirt <-> leg_r",
+      "director_verdict": "PASS",
+      "director_rating": 5,
+      "repair_summary": "Bound rigid shoulder pauldrons to clavicle_{l,r} + outward-from-hips back-hem sprint drape (177.8/203.9 mm flare)."
+    }
+  ],
+  "retired_clips": [
+    "S91_E03_warden_scan"
+  ],
+  "verified_zero_clip_baseline": [
+    {
+      "clip_id": "S89_M01_spider_ambush_v3",
+      "peak_tri_pairs": 0
+    },
+    {
+      "clip_id": "S89_M02_spider_patrol_v3",
+      "peak_tri_pairs": 0
+    },
+    {
+      "clip_id": "S89_M03_spider_aggro_v3",
+      "peak_tri_pairs": 0
+    },
+    {
+      "clip_id": "S89_M04_spider_lumber_v3",
+      "peak_tri_pairs": 0
+    },
+    {
+      "clip_id": "S90_S01_wyrm_slither_v2",
+      "peak_tri_pairs": 0
+    },
+    {
+      "clip_id": "S90_S02_wyrm_sidewind_v2",
+      "peak_tri_pairs": 3,
+      "note": "internal neck-seam only"
+    },
+    {
+      "clip_id": "S90_S03_wyrm_strike_v2",
+      "peak_tri_pairs": 0
+    },
+    {
+      "clip_id": "S90_Q01_jackal_walk_v2",
+      "peak_tri_pairs": 5
+    },
+    {
+      "clip_id": "S90_Q02_jackal_trot_v2",
+      "peak_tri_pairs": 17,
+      "note": "armpit seam only"
+    },
+    {
+      "clip_id": "S90_WB01_gargoyle_stalk_v3",
+      "peak_tri_pairs": 9
+    },
+    {
+      "clip_id": "S91_R01_warden_jog_v11",
+      "peak_tri_pairs": 5,
+      "note": "0 external poke-through"
+    }
+  ],
+  "permanent_gates": {
+    "reloaded_glb_all_parts_scan": true,
+    "four_angle_full_body_proof": [
+      "FRONT",
+      "BACK",
+      "LEFT",
+      "RIGHT"
+    ],
+    "single_angle_or_upper_crop_retired": true
+  }
+}
