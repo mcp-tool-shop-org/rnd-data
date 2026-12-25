@@ -1,0 +1,9 @@
+# Charter Worlds v1.0.0-rc.2 (@next) & December 25 Fleet Containment Receipt (2026-12-25)
+
+Sanitized public release and cross-fleet audit containment receipt for `charter-worlds/charter-worlds` `v1.0.0-rc.2` (`@next`, commit `63bd5e65570605d0d149a15afdce63b2a34cf6a2`, PR `#57`, OIDC Release run `51858827567`), paired with `mcp-tool-shop-org/facet` `v0.13.0` (`d5e21dc`, PR `#41`, Release run `51857272807`), `mcp-tool-shop-org/world-forge` `v5.3.0` (`PR #101` `fe324a7` + `PR #102` `f3b4eb0`), and `mcp-tool-shop-org/armature` (`PR #54` `569adf9`):
+
+- **12-Wave Dogfood Swarm (`swarm-1798222617-1f6d`):** `210` findings and `28` Option A `1.x`-compatible features closed (`0` CRITICAL / `0` HIGH open); `431/431` Vitest tests (`65` suites, `13` `fast-check` fuzz suites) + `26/26` Python CPU bench tests at `91.43%` statement / `80.78%` branch V8 coverage; `10/10` CI checks green across Node 22/24, CodeQL, Chromium, Firefox `llvmpipe`, and macOS WebKit (`86` `axe-core` WCAG 2.1 AA audits, `0` CSP violations).
+- **World Forge 5.3 Handoff & 3-Way Re-Import Containment:** Real producer-serialized `ProjectBundle` v1 golden (`fixtures/chapel-threshold-v5.3.wfproject.json`), `422 WF_KIT_NOT_PROJECT`, honest `worldForgeVersion` provenance, `startingEquipment`/`entryGate`/`TransitionEntity`/`hazardDefinitions` mapping & `FidelityReport` drop accounting, Studio-room preservation, `409 WF_SOURCE_MISMATCH`, and blocking `409 WF_REIMPORT_DELETION_CONFIRM_REQUIRED`.
+- **Distribution & Budget Parity:** Published to npm `@next` (`charter-worlds@1.0.0-rc.2`, `shasum: dc45ba88962baf8639414c5974baed6e4e63ed11`, Sigstore Rekor `4587947218`, preserving `@latest` at `0.12.0`), immutable GitHub Pre-Release (`4` attested assets), and GitHub Pages + 14-page Starlight Handbook + Pagefind + `/demo/` (`HTTP 200`), keeping the core WebGL2 Web Player at `27,061 B` (`26.43 KiB` `gzip -9` <= `27.50 KiB` gate).
+
+Archived under `CC-BY-4.0`.
