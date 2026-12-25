@@ -1,0 +1,98 @@
+{
+  "schema": "charter-worlds-fleet-release-receipt/v1",
+  "recorded_at": "2026-12-25T22:45:00Z",
+  "primary_release": {
+    "repo": "charter-worlds/charter-worlds",
+    "version": "1.0.0-rc.2",
+    "tag": "v1.0.0-rc.2",
+    "npm_dist_tag": "next",
+    "npm_latest_preserved": "0.12.0",
+    "commit": "63bd5e65570605d0d149a15afdce63b2a34cf6a2",
+    "pr": 57,
+    "ci_runs": [
+      51857302548,
+      51857302686,
+      51857302572
+    ],
+    "pages_run_id": 51858710740,
+    "release_run_id": 51858827567,
+    "npm_shasum": "dc45ba88962baf8639414c5974baed6e4e63ed11",
+    "sigstore_rekor_log_index": 4587947218,
+    "github_release_tarball_sha256": "a14f0a80769ef9c83f66ed3e4dfb0fdea45c4cc6b659a8ad60a75415cedbc05c",
+    "sbom_sha256": "56c880fa4d6071d80732e7b921c07c563e81bbaef3ccd52da40023add8eebfc9",
+    "sigstore_bundle_sha256": "3759d90e3d1835c4ff6766a5a8ffc13bd9a28137aa5f8e2550ad2cbc12d76090",
+    "dogfood_swarm": {
+      "swarm_id": "swarm-1798222617-1f6d",
+      "status": "complete",
+      "waves": 12,
+      "findings_fixed": 210,
+      "features_shipped": 28,
+      "open_critical": 0,
+      "open_high": 0,
+      "vitest_passed": 431,
+      "vitest_suites": 65,
+      "python_cpu_tests_passed": 26,
+      "v8_coverage": {
+        "statements_pct": 91.43,
+        "branches_pct": 80.78,
+        "functions_pct": 93.03,
+        "lines_pct": 92.71
+      },
+      "playwright_browsers": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ],
+      "axe_wcag_aa_audits": 86,
+      "player_core_gzip9_bytes": 27061,
+      "player_core_gzip9_ceiling_bytes": 28160,
+      "atlas_boundaries": 13,
+      "polyglot_readme_languages": [
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "it",
+        "ja",
+        "pt-BR",
+        "zh"
+      ]
+    }
+  },
+  "fleet_containment_peers": [
+    {
+      "repo": "mcp-tool-shop-org/world-forge",
+      "version": "5.3.0",
+      "prs": [
+        {
+          "pr": 101,
+          "commit": "fe324a7",
+          "scope": "Wave 0 supply-chain (0 root/site CVEs), SVGO smoke gate, Dependabot, scheduled CI, coverage subprocess timeouts"
+        },
+        {
+          "pr": 102,
+          "commit": "f3b4eb0",
+          "scope": "Wave 1A AutoSaveRecoveryStatus, dirty recovery retention, monotonic revisioned FSA saves, honest anchor fallback (4,031 unit + 42 E2E tests)"
+        }
+      ]
+    },
+    {
+      "repo": "mcp-tool-shop-org/facet",
+      "version": "0.13.0",
+      "tag": "v0.13.0",
+      "pr": 41,
+      "commit": "d5e21dc",
+      "remediation_commit": "9ca2e99",
+      "release_run_id": 51857272807,
+      "scope": "_safe_filesystem_slug + _resolve_contained_path symlink/junction containment, parse_world_forge_project_doc, ZoneConnection adjacency & sealed-portal gates, 3-state readiness manifest"
+    },
+    {
+      "repo": "mcp-tool-shop-org/armature",
+      "pr": 54,
+      "commit": "569adf9",
+      "public_version_at_audit": "0.10.0",
+      "target_version": "0.11.0",
+      "scope": "Zero-clip collision-aware GLB & multi-morph PMBank merge; downstream adapters gated on published APIs + N..NW cardinal facing sidecars"
+    }
+  ]
+}

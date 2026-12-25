@@ -1,0 +1,41 @@
+{
+ "schema": "rnd-data-run/v1",
+ "id": "charter-worlds--v1-0-0-rc2-swarm-and-fleet-audit-20261225",
+ "kind": "collection",
+ "source": "charter-worlds/v1.0.0-rc.2-swarm-and-fleet-audit-20261225",
+ "models": [],
+ "licence_note": "sanitized public dogfood-swarm and cross-fleet release containment receipt (CC-BY-4.0)",
+ "files": [
+  {
+   "path": "README.md",
+   "sha256": "4d7a08a6cf352123a3443b882c8099a5b71519b6fcdefccc52de97184a891a01",
+   "bytes": 1932,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "release_receipt.json",
+   "sha256": "6720327e985299c1c885fd28c937e0edfe6c3e35647ee467fc7789653c2f596d",
+   "bytes": 3125,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  }
+ ],
+ "copies": [
+  {
+   "sha256": "4d7a08a6cf352123a3443b882c8099a5b71519b6fcdefccc52de97184a891a01",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--v1-0-0-rc2-swarm-and-fleet-audit-20261225/files/README.md"
+  },
+  {
+   "sha256": "6720327e985299c1c885fd28c937e0edfe6c3e35647ee467fc7789653c2f596d",
+   "store": "rnd-data",
+   "location": "runs/charter-worlds--v1-0-0-rc2-swarm-and-fleet-audit-20261225/files/release_receipt.json"
+  }
+ ],
+ "private_files": {},
+ "ingested": "2026-12-25",
+ "rnd_commit": "e0b89b27eacace73f1145b28e592849aa9ca0e0c"
+}
