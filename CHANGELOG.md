@@ -7,6 +7,17 @@ repository by its commit, and the `rnd-data` Python package follows Semantic Ver
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-25
+
+### Added
+
+- Run `charter-worlds--s88-s91-zero-clip-20261225`: sanitized Sprints 88-91 All-Parts Moller-Trumbore clipping audit (`36` clips / `17` GLBs) and Director MP4 Review Desk ledger summary (`96` cumulative reviews, `9/9` All-Parts Zero-Clip `5/5 PASS`, `$0.00` cloud spend).
+- Run `charter-worlds--trackb-5090-20261209`: Track B local RTX 5090 benchmark telemetry across Windows 1-3 and Phase 3B (`#20`).
+
+### Fixed
+
+- Hardened `site/` transitive npm overrides (`css-what` `^8.1.0`, `domutils` `^4.1.2`, `postcss-selector-parser` `^7.2.1`) to keep `npm audit --audit-level=high` clean (`#21`, `#23`).
+
 ## [0.1.1] - 2026-12-08
 
 ### Added

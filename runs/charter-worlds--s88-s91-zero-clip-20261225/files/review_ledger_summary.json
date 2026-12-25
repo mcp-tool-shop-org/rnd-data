@@ -1,0 +1,677 @@
+{
+  "schema": "charter-worlds-review-ledger-summary/v1",
+  "source_ledger_version": 1,
+  "updated_at": "2026-12-25T00:23:16Z",
+  "total_reviews": 96,
+  "cloud_spend_usd": 0.0,
+  "final_all_parts_zero_clip_lock": {
+    "passed": 9,
+    "total": 9,
+    "retired_clips": [
+      "S91_E03_warden_scan"
+    ],
+    "clips": [
+      {
+        "clip_id": "S91_C01_warden_guard_v12",
+        "verdict": "PASS",
+        "rating": 5
+      },
+      {
+        "clip_id": "S91_C02_warden_zornhau_v12",
+        "verdict": "PASS",
+        "rating": 5
+      },
+      {
+        "clip_id": "S91_C03_warden_parry_v12",
+        "verdict": "PASS",
+        "rating": 5
+      },
+      {
+        "clip_id": "S91_C04_warden_stagger_v12",
+        "verdict": "PASS",
+        "rating": 5
+      },
+      {
+        "clip_id": "S90_WB03_gargoyle_hover_v4",
+        "verdict": "PASS",
+        "rating": 5
+      },
+      {
+        "clip_id": "S88_W05_warden_v6",
+        "verdict": "PASS",
+        "rating": 5
+      },
+      {
+        "clip_id": "S88_W06_warden_v6",
+        "verdict": "PASS",
+        "rating": 5
+      },
+      {
+        "clip_id": "S88_R03_warden_v6",
+        "verdict": "PASS",
+        "rating": 5
+      },
+      {
+        "clip_id": "S88_R02_warden_v6",
+        "verdict": "PASS",
+        "rating": 5
+      }
+    ]
+  },
+  "sprint_summary": {
+    "S88": {
+      "total_versions_reviewed": 36,
+      "verdicts": {
+        "POLISH": 14,
+        "PASS": 18,
+        "FAIL": 2,
+        "REASSIGN": 2
+      },
+      "five_star_pass_count": 14
+    },
+    "S89": {
+      "total_versions_reviewed": 10,
+      "verdicts": {
+        "POLISH": 6,
+        "PASS": 4
+      },
+      "five_star_pass_count": 4
+    },
+    "S90": {
+      "total_versions_reviewed": 22,
+      "verdicts": {
+        "POLISH": 6,
+        "PASS": 10,
+        "FAIL": 6
+      },
+      "five_star_pass_count": 10
+    },
+    "S91": {
+      "total_versions_reviewed": 28,
+      "verdicts": {
+        "FAIL": 8,
+        "PASS": 9,
+        "POLISH": 11
+      },
+      "five_star_pass_count": 8
+    }
+  },
+  "reviews": [
+    {
+      "clip_id": "S88_R01_warden_v1",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_R02_warden_v1",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 3
+    },
+    {
+      "clip_id": "S88_R02_warden_v2",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_R02_warden_v6",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_R03_knight_v1",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 2
+    },
+    {
+      "clip_id": "S88_R03_knight_v2",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_R03_warden_v1",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 4
+    },
+    {
+      "clip_id": "S88_R03_warden_v6",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_W01_tired_v5",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_W01_warden_v1",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 4
+    },
+    {
+      "clip_id": "S88_W01_warden_v2",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S88_W01_warden_v3",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_W01_warden_v4",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S88_W01b_warden_v4",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 2
+    },
+    {
+      "clip_id": "S88_W01c_warden_v5",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_W02_composed_v4",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 0
+    },
+    {
+      "clip_id": "S88_W02_composed_v5",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 4
+    },
+    {
+      "clip_id": "S88_W02_drunk_v4",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_W02_drunk_v5",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 4
+    },
+    {
+      "clip_id": "S88_W02_warden_v1",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 3
+    },
+    {
+      "clip_id": "S88_W02_warden_v2",
+      "sprint": "S88",
+      "verdict": "FAIL",
+      "rating": 2
+    },
+    {
+      "clip_id": "S88_W02_warden_v3",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S88_W02b_warden_v4",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 3
+    },
+    {
+      "clip_id": "S88_W02c_warden_v5",
+      "sprint": "S88",
+      "verdict": "REASSIGN",
+      "rating": 4
+    },
+    {
+      "clip_id": "S88_W02d_wan22_v5",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_W03_knight_v1",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S88_W03_knight_v2",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_W03_warden_v1",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_W04_warden_v1",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S88_W04_warden_v2",
+      "sprint": "S88",
+      "verdict": "FAIL",
+      "rating": 0
+    },
+    {
+      "clip_id": "S88_W04_warden_v3",
+      "sprint": "S88",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S88_W04_warden_v4",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_W05_warden_v1",
+      "sprint": "S88",
+      "verdict": "REASSIGN",
+      "rating": 4
+    },
+    {
+      "clip_id": "S88_W05_warden_v6",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_W06_warden_v1",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S88_W06_warden_v6",
+      "sprint": "S88",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S89_M01_spider_ambush_v1",
+      "sprint": "S89",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S89_M01_spider_ambush_v2",
+      "sprint": "S89",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S89_M01_spider_ambush_v3",
+      "sprint": "S89",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S89_M02_spider_patrol_v1",
+      "sprint": "S89",
+      "verdict": "POLISH",
+      "rating": 0
+    },
+    {
+      "clip_id": "S89_M02_spider_patrol_v2",
+      "sprint": "S89",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S89_M02_spider_patrol_v3",
+      "sprint": "S89",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S89_M03_spider_aggro_v1",
+      "sprint": "S89",
+      "verdict": "POLISH",
+      "rating": 0
+    },
+    {
+      "clip_id": "S89_M03_spider_aggro_v2",
+      "sprint": "S89",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S89_M03_spider_aggro_v3",
+      "sprint": "S89",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S89_M04_spider_lumber_v3",
+      "sprint": "S89",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S90_Q01_jackal_walk_v1",
+      "sprint": "S90",
+      "verdict": "POLISH",
+      "rating": 3
+    },
+    {
+      "clip_id": "S90_Q01_jackal_walk_v2",
+      "sprint": "S90",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S90_Q02_jackal_trot_v1",
+      "sprint": "S90",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S90_Q02_jackal_trot_v2",
+      "sprint": "S90",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S90_Q03_jackal_gallop_v1",
+      "sprint": "S90",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S90_Q03_jackal_sprint_v2",
+      "sprint": "S90",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S90_S01_wyrm_slither_v1",
+      "sprint": "S90",
+      "verdict": "FAIL",
+      "rating": 1
+    },
+    {
+      "clip_id": "S90_S01_wyrm_slither_v2",
+      "sprint": "S90",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S90_S02_wyrm_sidewind_v1",
+      "sprint": "S90",
+      "verdict": "FAIL",
+      "rating": 1
+    },
+    {
+      "clip_id": "S90_S02_wyrm_sidewind_v2",
+      "sprint": "S90",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S90_S03_wyrm_strike_v1",
+      "sprint": "S90",
+      "verdict": "FAIL",
+      "rating": 1
+    },
+    {
+      "clip_id": "S90_S03_wyrm_strike_v2",
+      "sprint": "S90",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S90_WB01_gargoyle_stalk_v1",
+      "sprint": "S90",
+      "verdict": "FAIL",
+      "rating": 2
+    },
+    {
+      "clip_id": "S90_WB01_gargoyle_stalk_v2",
+      "sprint": "S90",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S90_WB01_gargoyle_stalk_v3",
+      "sprint": "S90",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S90_WB02_gargoyle_wair_v1",
+      "sprint": "S90",
+      "verdict": "FAIL",
+      "rating": 3
+    },
+    {
+      "clip_id": "S90_WB02_gargoyle_wair_v2",
+      "sprint": "S90",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S90_WB02_gargoyle_wair_v3",
+      "sprint": "S90",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S90_WB03_gargoyle_hover_v1",
+      "sprint": "S90",
+      "verdict": "FAIL",
+      "rating": 0
+    },
+    {
+      "clip_id": "S90_WB03_gargoyle_hover_v2",
+      "sprint": "S90",
+      "verdict": "POLISH",
+      "rating": 5
+    },
+    {
+      "clip_id": "S90_WB03_gargoyle_hover_v3",
+      "sprint": "S90",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S90_WB03_gargoyle_hover_v4",
+      "sprint": "S90",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S91_C01_warden_guard_v10",
+      "sprint": "S91",
+      "verdict": "FAIL",
+      "rating": 3
+    },
+    {
+      "clip_id": "S91_C01_warden_guard_v11",
+      "sprint": "S91",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S91_C01_warden_guard_v12",
+      "sprint": "S91",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S91_C01_warden_guard_v4",
+      "sprint": "S91",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S91_C01_warden_guard_v7",
+      "sprint": "S91",
+      "verdict": "POLISH",
+      "rating": 3
+    },
+    {
+      "clip_id": "S91_C02_warden_zornhau_v12",
+      "sprint": "S91",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S91_C02_warden_zornhau_v4",
+      "sprint": "S91",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S91_C02_warden_zornhau_v7",
+      "sprint": "S91",
+      "verdict": "PASS",
+      "rating": 4
+    },
+    {
+      "clip_id": "S91_C03_warden_parry_v10",
+      "sprint": "S91",
+      "verdict": "FAIL",
+      "rating": 3
+    },
+    {
+      "clip_id": "S91_C03_warden_parry_v11",
+      "sprint": "S91",
+      "verdict": "POLISH",
+      "rating": 3
+    },
+    {
+      "clip_id": "S91_C03_warden_parry_v12",
+      "sprint": "S91",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S91_C03_warden_parry_v4",
+      "sprint": "S91",
+      "verdict": "POLISH",
+      "rating": 4
+    },
+    {
+      "clip_id": "S91_C03_warden_parry_v7",
+      "sprint": "S91",
+      "verdict": "POLISH",
+      "rating": 3
+    },
+    {
+      "clip_id": "S91_C04_warden_stagger_v10",
+      "sprint": "S91",
+      "verdict": "FAIL",
+      "rating": 3
+    },
+    {
+      "clip_id": "S91_C04_warden_stagger_v11",
+      "sprint": "S91",
+      "verdict": "POLISH",
+      "rating": 3
+    },
+    {
+      "clip_id": "S91_C04_warden_stagger_v12",
+      "sprint": "S91",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S91_C04_warden_stagger_v4",
+      "sprint": "S91",
+      "verdict": "POLISH",
+      "rating": 2
+    },
+    {
+      "clip_id": "S91_C04_warden_stagger_v8",
+      "sprint": "S91",
+      "verdict": "FAIL",
+      "rating": 2
+    },
+    {
+      "clip_id": "S91_E01_warden_salute_v5",
+      "sprint": "S91",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S91_E02_warden_sigh_v4",
+      "sprint": "S91",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S91_E03_warden_scan_v10",
+      "sprint": "S91",
+      "verdict": "FAIL",
+      "rating": 3
+    },
+    {
+      "clip_id": "S91_E03_warden_scan_v11",
+      "sprint": "S91",
+      "verdict": "FAIL",
+      "rating": 3
+    },
+    {
+      "clip_id": "S91_E03_warden_scan_v4",
+      "sprint": "S91",
+      "verdict": "POLISH",
+      "rating": 3
+    },
+    {
+      "clip_id": "S91_E03_warden_scan_v9",
+      "sprint": "S91",
+      "verdict": "FAIL",
+      "rating": 2
+    },
+    {
+      "clip_id": "S91_R01_warden_jog_v10",
+      "sprint": "S91",
+      "verdict": "POLISH",
+      "rating": 3
+    },
+    {
+      "clip_id": "S91_R01_warden_jog_v11",
+      "sprint": "S91",
+      "verdict": "PASS",
+      "rating": 5
+    },
+    {
+      "clip_id": "S91_R01_warden_jog_v5",
+      "sprint": "S91",
+      "verdict": "POLISH",
+      "rating": 2
+    },
+    {
+      "clip_id": "S91_R01_warden_jog_v9",
+      "sprint": "S91",
+      "verdict": "FAIL",
+      "rating": 1
+    }
+  ]
+}
