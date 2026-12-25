@@ -1,0 +1,67 @@
+{
+  "schema": "facet-release-receipt/v1",
+  "repo": "mcp-tool-shop-org/facet",
+  "version": "0.12.3",
+  "tag": "v0.12.3",
+  "commit": "fd7b708b311be6be6676574dfedd743dbb8a5666",
+  "prs": [
+    38,
+    39
+  ],
+  "release_run_id": 51748610727,
+  "published_at": "2026-12-25T07:44:10Z",
+  "dogfood_swarm": {
+    "swarm_id": "swarm-1798158556-441f",
+    "waves": 15,
+    "findings_fixed": 121,
+    "findings_open": 0,
+    "tests_total": 1573,
+    "tests_hermetic": 1516
+  },
+  "distribution_channels": {
+    "pypi": {
+      "package": "facet-mcp",
+      "version": "0.12.3"
+    },
+    "npm": {
+      "package": "@mcptoolshop/facet",
+      "version": "0.12.3"
+    },
+    "official_mcp_registry": {
+      "version": "0.12.3"
+    },
+    "github_release": {
+      "url": "https://github.com/mcp-tool-shop-org/facet/releases/tag/v0.12.3",
+      "is_draft": false,
+      "immutable": true,
+      "asset_count": 10,
+      "cosign_signed": true
+    },
+    "github_pages": {
+      "url": "https://mcp-tool-shop-org.github.io/facet/",
+      "http_status": 200,
+      "search": "pagefind"
+    }
+  },
+  "key_artifacts": {
+    "pipeline_stack_manifest": "PIPELINE_STACK.json",
+    "hf_checkpoints_active": 5,
+    "hf_checkpoints_blocked": 1,
+    "research_repos_tracked": 8,
+    "toolchains_tracked": 6,
+    "dogfood_findings_codified": "FACET-DOGFOOD-01..07",
+    "auditor": "tools/pipeline_stack_audit.py --check-env",
+    "rig_preflight": "tools/charter_preflight.py --check-rig-deformation",
+    "cli_self_check": [
+      "facet-mcp --version",
+      "facet-mcp --self-check --json",
+      "facet-measure --version",
+      "facet-measure --self-check --json"
+    ]
+  },
+  "immutable_release_lesson": {
+    "incident_tag": "v0.12.2",
+    "http_error": "HTTP 422: tag_name was used by an immutable release",
+    "resolution": "Pure annotated tag push (v0.12.3) across all 5 synchronized version sites without pre-creating manual GitHub Release stubs."
+  }
+}
