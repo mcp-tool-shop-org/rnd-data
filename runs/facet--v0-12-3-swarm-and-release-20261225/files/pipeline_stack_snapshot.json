@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-25T03:25:00Z",
+  "owner_policy": {
+    "allowed_spdx": [
+      "MIT",
+      "Apache-2.0",
+      "BSD-2-Clause",
+      "BSD-3-Clause",
+      "CC0-1.0",
+      "ISC",
+      "CC-BY-4.0",
+      "OpenRAIL++",
+      "MIT-CMU"
+    ],
+    "conditional_tracked_spdx": [
+      "Meta-DINOv3-License",
+      "NVIDIA-Open-Model-License"
+    ],
+    "denied_spdx": [
+      "CC-BY-NC-4.0",
+      "CC-BY-NC-SA-4.0",
+      "CC-BY-NC-3.0",
+      "CC-BY-NC-2.0",
+      "AGPL-3.0-only",
+      "AGPL-3.0-or-later",
+      "GPL-3.0-only",
+      "GPL-3.0-or-later",
+      "GPL-2.0-only",
+      "LGPL-3.0-only",
+      "SLEAP-Modified-BSD3-NonCommercial",
+      "stabilityai-ai-community",
+      "tencent-hunyuan-community"
+    ],
+    "territorial_exclusions": [
+      "EU",
+      "UK",
+      "KR"
+    ],
+    "require_separate_code_and_weights_audit": true,
+    "gpl_isolation_mode": "os_subprocess_only"
+  },
+  "hf_checkpoints": [
+    {
+      "id": "birefnet_mit",
+      "stage": "facet",
+      "status": "active",
+      "isolation": "os_subprocess_only",
+      "repo_id": "ZhengPeng7/BiRefNet",
+      "upstream_repo": "https://huggingface.co/ZhengPeng7/BiRefNet",
+      "track_via": "huggingface-commit-pin",
+      "revision": "e2bf8e4460fc8fa32bba5ea4d94b3233d367b0e4",
+      "files": [
+        {
+          "path": "model.safetensors",
+          "sha256": "9ab37426bf4de0567af6b5d21b16151357149139362e6e8992021b8ce356a154"
+        }
+      ],
+      "license_code": "MIT",
+      "license_weights": "MIT",
+      "commercial_ok": true,
+      "territorial_flags": [],
+      "dependency_flags": [],
+      "re_audit_due": "2027-03-25"
+    },
+    {
+      "id": "trellis2_4b",
+      "stage": "reconstruction",
+      "status": "active",
+      "isolation": "os_subprocess_only",
+      "repo_id": "microsoft/TRELLIS.2-4B",
+      "upstream_repo": "https://huggingface.co/microsoft/TRELLIS.2-4B",
+      "track_via": "huggingface-commit-pin",
+      "revision": "af44b45f2e35a493886929c6d786e563ec68364d",
+      "files": [
+        {
+          "path": "ckpts/ss_flow_img_dit_1_3B_64_bf16.safetensors",
+          "sha256": "ca01377c485bec418076d38ee80166d32dc776d744f2553b835cba1e97a7abf6"
+        },
+        {
+          "path": "ckpts/shape_dec_next_dc_f16c32_fp16.safetensors",
+          "sha256": "e3b718d3e43e4f8780e9a24ac6fff231811a67e3b058e336e10fe654c911d581"
+        },
+        {
+          "path": "ckpts/tex_dec_next_dc_f16c32_fp16.safetensors",
+          "sha256": "97ea69addea2ecd9312910f5f548234665eef51c088386180b7cd5b258645e3c"
+        }
+      ],
+      "license_code": "MIT",
+      "license_weights": "MIT",
+      "commercial_ok": true,
+      "territorial_flags": [],
+      "dependency_flags": [],
+      "re_audit_due": "2027-03-25"
+    },
+    {
+      "id": "unirig_weights",
+      "stage": "rigging",
+      "status": "active",
+      "isolation": "os_subprocess_only",
+      "repo_id": "VAST-AI/UniRig",
+      "upstream_repo": "https://huggingface.co/VAST-AI/UniRig",
+      "track_via": "huggingface-commit-pin",
+      "revision": "36842e2b5947e9e60f89275b83208c8e74071c63",
+      "files": [
+        {
+          "path": "skeleton/articulation-xl_quantization_256/model.ckpt",
+          "sha256": "d8cf9b42d56e7bc316d293597ecf8c4c39a8631cdd44a261ecf388242fabd0f4"
+        },
+        {
+          "path": "skin/articulation-xl/model.ckpt",
+          "sha256": "9d40cf42fb9d4c10d8b373d9f4f557c6fbbc5ebacae7ae6b3dce5a0d8a18bc33"
+        }
+      ],
+      "license_code": "MIT",
+      "license_weights": "MIT",
+      "commercial_ok": true,
+      "territorial_flags": [],
+      "dependency_flags": [
+        "gpl3-subtree:michelangelo"
+      ],
+      "re_audit_due": "2027-03-25"
+    },
+    {
+      "id": "wan22_comfy_repackaged",
+      "stage": "video",
+      "status": "active",
+      "isolation": "os_subprocess_only",
+      "repo_id": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+      "upstream_repo": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+      "track_via": "huggingface-commit-pin",
+      "revision": "5df3a4a3ed0628002308022198249dbbbd045d09",
+      "files": [
+        {
+          "path": "split_files/vae/wan2.2_vae.safetensors",
+          "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156"
+        }
+      ],
+      "license_code": "Apache-2.0",
+      "license_weights": "Apache-2.0",
+      "commercial_ok": true,
+      "territorial_flags": [],
+      "dependency_flags": [],
+      "re_audit_due": "2027-03-25"
+    },
+    {
+      "id": "wan22_ti2v_5b",
+      "stage": "video",
+      "status": "active",
+      "isolation": "os_subprocess_only",
+      "repo_id": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+      "upstream_repo": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+      "track_via": "huggingface-commit-pin",
+      "revision": "b8fff7315c768468a5333511427288870b2e9635",
+      "files": [
+        {
+          "path": "vae/diffusion_pytorch_model.safetensors",
+          "sha256": "62cd18f19438e35b32ac63020e2852f566e9b02f46b6cdbd87972a356e3c6f4b"
+        }
+      ],
+      "license_code": "Apache-2.0",
+      "license_weights": "Apache-2.0",
+      "commercial_ok": true,
+      "territorial_flags": [],
+      "dependency_flags": [],
+      "re_audit_due": "2027-03-25"
+    },
+    {
+      "id": "briaai_rmbg_2_0_blocked",
+      "stage": "facet",
+      "status": "blocked",
+      "isolation": "blocked",
+      "repo_id": "briaai/RMBG-2.0",
+      "upstream_repo": "https://huggingface.co/briaai/RMBG-2.0",
+      "track_via": "blocked-policy-watch",
+      "revision": "6a88d6a65119856a743be87ec1e6bee6f08e1f93",
+      "files": [],
+      "license_code": "CC-BY-NC-4.0",
+      "license_weights": "CC-BY-NC-4.0",
+      "commercial_ok": false,
+      "territorial_flags": [],
+      "dependency_flags": [
+        "non-commercial-weights"
+      ],
+      "re_audit_due": "2027-06-25"
+    }
+  ],
+  "local_checkpoints": [],
+  "research_repos": [
+    {
+      "id": "facet",
+      "url": "https://github.com/mcp-tool-shop-org/facet",
+      "track_via": "dependabot",
+      "head_sha": "4748cac27889ed6330c5bc42b1c7b2810758d9d7",
+      "spdx": "MIT",
+      "isolation": "in_process",
+      "dependency_flags": [],
+      "re_audit_due": "2027-03-25"
+    },
+    {
+      "id": "armature",
+      "url": "https://github.com/mcp-tool-shop-org/armature",
+      "track_via": "dependabot",
+      "head_sha": "833297b54bf151a97a673f8064f0cf0205d1bb4b",
+      "spdx": "MIT",
+      "isolation": "os_subprocess_only",
+      "dependency_flags": [],
+      "re_audit_due": "2027-03-25"
+    },
+    {
+      "id": "trellis2",
+      "url": "https://github.com/microsoft/TRELLIS.2",
+      "track_via": "git-pin-audit",
+      "head_sha": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "spdx": "MIT",
+      "isolation": "os_subprocess_only",
+      "dependency_flags": [],
+      "re_audit_due": "2027-03-25"
+    },
+    {
+      "id": "pixal3d",
+      "url": "https://github.com/TencentARC/Pixal3D",
+      "track_via": "git-pin-audit",
+      "head_sha": "f7cf38429b0bd264f1995f0f8743a88b1c728b94",
+      "spdx": "MIT",
+      "isolation": "os_subprocess_only",
+      "dependency_flags": [],
+      "re_audit_due": "2027-03-25"
+    },
+    {
+      "id": "unirig",
+      "url": "https://github.com/VAST-AI-Research/UniRig",
+      "track_via": "git-pin-audit",
+      "head_sha": "6793c6640ff01c8fb389f3993434124bb43d2933",
+      "spdx": "MIT",
+      "isolation": "os_subprocess_only",
+      "dependency_flags": [
+        "gpl3-subtree:michelangelo"
+      ],
+      "re_audit_due": "2027-03-25"
+    },
+    {
+      "id": "gem_x",
+      "url": "https://github.com/NVlabs/GEM-X",
+      "track_via": "git-pin-audit",
+      "head_sha": "4aef1452e5df171deff4f293c08e643eb450981e",
+      "spdx": "Apache-2.0",
+      "isolation": "os_subprocess_only",
+      "dependency_flags": [],
+      "re_audit_due": "2027-03-25"
+    },
+    {
+      "id": "skintokens_candidate",
+      "url": "https://github.com/VAST-AI-Research/SkinTokens",
+      "track_via": "manual-license-review",
+      "head_sha": "",
+      "spdx": "MIT",
+      "isolation": "eval_candidate",
+      "dependency_flags": [
+        "gpl3-provenance:michelangelo-44pct"
+      ],
+      "re_audit_due": "2027-04-25"
+    },
+    {
+      "id": "sleap_blocked",
+      "url": "https://github.com/talmolab/sleap",
+      "track_via": "blocked-policy-watch",
+      "head_sha": "",
+      "spdx": "SLEAP-Modified-BSD3-NonCommercial",
+      "isolation": "blocked",
+      "dependency_flags": [
+        "non-commercial-clause"
+      ],
+      "re_audit_due": "2027-06-25"
+    }
+  ],
+  "toolchains": [
+    {
+      "name": "python",
+      "version_pin": ">=3.11,<3.15",
+      "upstream_repo": "https://github.com/python/cpython",
+      "track_via": "dependabot"
+    },
+    {
+      "name": "blender-lts",
+      "version_pin": "5.2.6-lts",
+      "upstream_repo": "https://projects.blender.org/blender/blender",
+      "track_via": "release-pin-audit"
+    },
+    {
+      "name": "open3d",
+      "version_pin": "0.20.0",
+      "upstream_repo": "https://github.com/isl-org/Open3D",
+      "track_via": "dependabot"
+    },
+    {
+      "name": "comfyui",
+      "version_pin": "0.49.3",
+      "upstream_repo": "https://github.com/comfyanonymous/ComfyUI",
+      "track_via": "release-pin-audit"
+    },
+    {
+      "name": "uv",
+      "version_pin": ">=0.14.0",
+      "upstream_repo": "https://github.com/astral-sh/uv",
+      "track_via": "release-pin-audit"
+    },
+    {
+      "name": "node",
+      "version_pin": ">=22.0.0",
+      "upstream_repo": "https://github.com/nodejs/node",
+      "track_via": "dependabot"
+    }
+  ],
+  "dependabot_sync": {
+    "repos": [
+      {
+        "slug": "mcp-tool-shop-org/facet",
+        "local_root": ".",
+        "config_path": ".github/dependabot.yml",
+        "track_via": "dependabot"
+      }
+    ]
+  },
+  "audit_gates": {
+    "staleness_window_days": 90,
+    "on_expired_reaudit": "warn_bridge_task",
+    "on_denied_spdx": "exit_4_andon",
+    "on_missing_sha256": "exit_4_andon"
+  },
+  "dogfood_findings": [
+    {
+      "id": "FACET-DOGFOOD-01",
+      "component": "tools/reconstruct_mesh.py",
+      "status": "mitigated",
+      "summary": "Commercial-clean rembg policy guard blocks briaai/RMBG-2.0 and defaults to pre_matted_only or ZhengPeng7/BiRefNet (MIT)."
+    },
+    {
+      "id": "FACET-DOGFOOD-02",
+      "component": "pipeline",
+      "status": "tracked_externally",
+      "summary": "Tracked in studio dogfood ledger outside facet CHANGELOG."
+    },
+    {
+      "id": "FACET-DOGFOOD-03",
+      "component": "tools/charter_preflight.py",
+      "status": "mitigated",
+      "summary": "Gate 2B XZ thin-wall probe scales by min(h_y, l_max) with max_curtain_ratio=0.095 for slender-limbed quadruped and winged_beast assets."
+    },
+    {
+      "id": "FACET-DOGFOOD-04",
+      "component": "tools/mesh_clean.py",
+      "status": "mitigated",
+      "summary": "Optional --keep-dominant-shell-only prunes 1-10% area disconnected ghost shells in Stage 1 while preserving ANDON budget gates."
+    },
+    {
+      "id": "FACET-DOGFOOD-05",
+      "component": "tools/rigid_armor_weights.py",
+      "status": "mitigated",
+      "summary": "align_coronal_foot_z_origin and verify_joint_pivots_inside_surface keep joint pivots within 0.14m of grounded surface."
+    },
+    {
+      "id": "FACET-DOGFOOD-06",
+      "component": "tools/rigid_armor_weights.py",
+      "status": "mitigated",
+      "summary": "build_dc_paired_surface_graph pairs back-to-back solid-flesh dual-contouring walls without bridging external air gaps."
+    },
+    {
+      "id": "FACET-DOGFOOD-07",
+      "component": "tools/rigid_armor_weights.py",
+      "status": "mitigated",
+      "summary": "compute_lse_geodesic_skin_weights and audit_lbs_triangle_edge_stretch cut pinhole inner-cavity curl stretch with exact float32 partition of unity."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": "rnd-data-run/v1",
+ "id": "facet--v0-12-3-swarm-and-release-20261225",
+ "kind": "collection",
+ "source": "facet/v0.12.3-swarm-and-release-20261225",
+ "models": [],
+ "licence_note": "public release receipt (CC-BY-4.0) and verbatim MIT PIPELINE_STACK.json snapshot from mcp-tool-shop-org/facet v0.12.3",
+ "files": [
+  {
+   "path": "README.md",
+   "sha256": "4d461b0589b07e5d1f0f7a6d9f2e40f63118017725e7fad27ff2989aa0d95894",
+   "bytes": 1208,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "pipeline_stack_snapshot.json",
+   "sha256": "e809e006142737b078707bf1d59bb6341bf6caaa630cd3c2c4765457a52396f3",
+   "bytes": 11818,
+   "tier": "T4",
+   "licence": "MIT",
+   "visibility": "public"
+  },
+  {
+   "path": "release_receipt.json",
+   "sha256": "7a4cb0acac35951d5546b4eaf329a056517b81c7fdebeb6a4c1a8a30e6d52a63",
+   "bytes": 1943,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  }
+ ],
+ "copies": [
+  {
+   "sha256": "4d461b0589b07e5d1f0f7a6d9f2e40f63118017725e7fad27ff2989aa0d95894",
+   "store": "rnd-data",
+   "location": "runs/facet--v0-12-3-swarm-and-release-20261225/files/README.md"
+  },
+  {
+   "sha256": "e809e006142737b078707bf1d59bb6341bf6caaa630cd3c2c4765457a52396f3",
+   "store": "rnd-data",
+   "location": "runs/facet--v0-12-3-swarm-and-release-20261225/files/pipeline_stack_snapshot.json"
+  },
+  {
+   "sha256": "7a4cb0acac35951d5546b4eaf329a056517b81c7fdebeb6a4c1a8a30e6d52a63",
+   "store": "rnd-data",
+   "location": "runs/facet--v0-12-3-swarm-and-release-20261225/files/release_receipt.json"
+  }
+ ],
+ "private_files": {},
+ "ingested": "2026-12-25",
+ "rnd_commit": "2117170f19fa12270fde9e87a33f16d65fb19e16"
+}
