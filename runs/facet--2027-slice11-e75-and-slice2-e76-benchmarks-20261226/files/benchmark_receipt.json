@@ -1,0 +1,127 @@
+{
+  "schema": "facet-2027-realism-receipt/v1",
+  "recorded_at": "2026-12-26T06:12:00Z",
+  "repo": "mcp-tool-shop-org/facet",
+  "package_version": "0.13.0",
+  "slice_1_1_e75": {
+    "experiment_id": "E75",
+    "spec_status": "REPORTED, no spec",
+    "pr": 43,
+    "commit": "c22a26e4cb368b687ff5251ca24622b1282ce58e",
+    "merged_at": "2026-12-26T04:20:34Z",
+    "ci_run_id": 51894780796,
+    "tests_total_at_e75": 1619,
+    "tests_hermetic_at_e75": 1562,
+    "warp_vs_open3d_drell_1k_parity": {
+      "warp_version": "1.20.1",
+      "open3d_version": "0.20.0",
+      "warp_seconds": 4.61,
+      "open3d_seconds": 12.41,
+      "hit_buckets_exact_integer_match": true,
+      "direct_inward": 1583449,
+      "outward_3hop_probe": 6,
+      "front_fallback": 40443,
+      "all_backfacing_rejected": 7,
+      "unresolved": 7,
+      "normal_diff_mean_deg": 0.0,
+      "normal_diff_p99_deg": 0.0,
+      "normal_diff_max_deg": 0.36065,
+      "ao_mae": 0.000037
+    },
+    "cubvh_sm120_benchmark": {
+      "commit": "da26f94bd27720a44951e66b75ae0ce93ebd4cc2",
+      "queries": 500000,
+      "triangles": 40000,
+      "elapsed_ms": 13.87,
+      "max_abs_err": 1.19e-7
+    },
+    "mikktspace_blender_c_parity": {
+      "blender_version": "5.2.0",
+      "tangent_w_sign_match_pct": 100.0,
+      "angular_p99_deg_bound": "<0.67",
+      "warden_face_rig_f5_max_dc_morph_diff_m": 0.0
+    },
+    "warden_lash_alpha_mip1_resolution": {
+      "legacy_gamma_box_psnr_db": 23.02,
+      "iec_linear_box_psnr_db": 42.74
+    },
+    "deliverable_sizes_mb": {
+      "drell_knight_ktx2": 8.52,
+      "mage_trellis2_ktx2": 10.69,
+      "warden_hero_ktx2": 120.41,
+      "warden_hero_target_mb": 25.0,
+      "warden_hero_miss_mb": 95.41,
+      "warden_hero_predicted_retopo_mb": 22.33
+    },
+    "honesty_disclosures": {
+      "godot_47_ktx2_srgb_status": "compensated/experimental",
+      "godot_upstream_ref": "godotengine/godot@5b4e0cb0f modules/ktx/texture_loader_ktx.cpp:291-364, 551-553",
+      "stock_godot_levels_from_256": 182,
+      "stock_godot_dark_buckets_0_to_31": 4,
+      "post_import_helper": "tools/godot/facet_ktx2_srgb_post_import.gd",
+      "post_import_midtone_mae_255": 1.308,
+      "irreversible_dark_quantization": "0..12 -> 0; use lossless PNG *_master.glb in Godot 4.7 for unquantized 0..15 shadow gradation"
+    }
+  },
+  "slice_2_e76": {
+    "experiment_id": "E76",
+    "pr": 44,
+    "commit": "e2334b083d3f0f8414f5f2f8da9efa76966df011",
+    "spec_commit_main": "340cee9",
+    "spec_commit_branch": "d0e16e7",
+    "merged_at": "2026-12-26T05:50:58Z",
+    "ci_run_id": 51904474513,
+    "tests_total": 1624,
+    "tests_hermetic": 1567,
+    "experiments_count": 76,
+    "predictions": {
+      "P1": {
+        "status": "CONFIRMED",
+        "gold_f0_shift_a0_de": 22.164,
+        "gold_f0_shift_a1_de": 1.9434,
+        "dielectric_ylin_std_reduction_pct": 91.37,
+        "glare_texels_repaired": 441
+      },
+      "P2": {
+        "status": "CONFIRMED",
+        "ao_r_reduced_assets": 6,
+        "corpus_assets": 7,
+        "arachnid_8leg_median_ylin": 0.007951,
+        "warden_hero_raw_d2_hotspots": 30,
+        "warden_hero_a1_d2_hotspots": 0,
+        "vacuous_subclause_disclosed": "0 of 7 corpus assets had >= 100 raw D2 hotspots once unmapped (0,0,0) UV gutters were excluded; >= 100-hotspot corpus sub-clause is vacuously satisfied on the 7-asset corpus (exercised non-vacuously on P1 441 hotspots and T135 seeded-bad control)."
+      },
+      "P3": {
+        "status": "CONFIRMED",
+        "step_seam_overshoot_a0_gaussian": 0.09004,
+        "step_seam_overshoot_a1_guided": 0.00538,
+        "reduction_factor": 16.7
+      },
+      "P4": {
+        "status": "CONFIRMED",
+        "warden_active_classes": 10,
+        "warden_unknown_det_pct": 1.095,
+        "warden_unknown_siglip2_pct": 1.278,
+        "warden_det_vs_siglip2_vertex_agreement_pct": 99.891,
+        "warden_det_seconds": 14.73,
+        "warden_siglip2_seconds": 26.48,
+        "double_wall_5mm_outer_purity_pct": 100.0,
+        "double_wall_5mm_inner_purity_pct": 100.0
+      },
+      "P5": {
+        "status": "CONFIRMED_NUMERIC",
+        "visual_acceptance_owner": "Director",
+        "cycles_blender_version": "5.2.0",
+        "openexr_renders": 43,
+        "resolution": "800x800",
+        "nan_pixels": 0,
+        "inf_pixels": 0,
+        "cross_hdri_rms_spread_a1_vs_a0": {
+          "drell_knight": [0.034239, 0.036715],
+          "mage_trellis2": [0.049712, 0.051181],
+          "warden_hero": [0.060524, 0.061908]
+        }
+      }
+    }
+  }
+}

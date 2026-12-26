@@ -276,6 +276,18 @@
       "externals": 0,
       "files": [
         {
+          "hash": "0bba2fbeb7d968347678eb48562fb58a8d25be0f99feadcb8b2cb872467f2906",
+          "path": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/files/README.md"
+        },
+        {
+          "hash": "9e38f36adcef09ce2d800cd1339b486553285c19315e15900e261f220d61a293",
+          "path": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/files/release_receipt.json"
+        },
+        {
+          "hash": "a9bdcc0d7777b95588a12e96caa620060fe7ee9f0b47d9c9b66b522b625c43e8",
+          "path": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/manifest.json"
+        },
+        {
           "hash": "48fe41cf33d6e0066db60b8668528e10db8350052c3280e272ef499e8ac6f480",
           "path": "runs/charter-worlds--s88-s91-zero-clip-20261225/files/README.md"
         },
@@ -378,6 +390,18 @@
         {
           "hash": "e09a63919c3b7f0234ba1b25622511c8d93ccbdbafd168b97b012917c8480408",
           "path": "runs/charter-worlds--v1-0-0-rc2-swarm-and-fleet-audit-20261225/manifest.json"
+        },
+        {
+          "hash": "8be9f174ec8e113f1cca0231ac884d66e4df34984eb24e84848be6466aa2e242",
+          "path": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/files/README.md"
+        },
+        {
+          "hash": "38e046305cb17fc2adf8c57755742f31c79835b8f09b1a98ce7214e3522d45fa",
+          "path": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/files/benchmark_receipt.json"
+        },
+        {
+          "hash": "f0bba561ef11348313855c0ca9053767c8d879d72193cdae9403157fa07f46e1",
+          "path": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/manifest.json"
         },
         {
           "hash": "4d461b0589b07e5d1f0f7a6d9f2e40f63118017725e7fad27ff2989aa0d95894",
@@ -10276,8 +10300,8 @@
   ],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "76c115af269ec0acd4cc24eb8ab43c2964841ec5",
-    "tracked": 1309
+    "commit": "f1336a1241bbb950c74895fc15e21fb568e77e9f",
+    "tracked": 1315
   },
   "landings": [
     {
@@ -10316,6 +10340,11 @@
           "confidence": "config"
         },
         {
+          "by": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        },
+        {
           "by": "runs/charter-worlds--s88-s91-zero-clip-20261225/manifest.json",
           "call": "configuration",
           "confidence": "config"
@@ -10327,6 +10356,11 @@
         },
         {
           "by": "runs/charter-worlds--v1-0-0-rc2-swarm-and-fleet-audit-20261225/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        },
+        {
+          "by": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/manifest.json",
           "call": "configuration",
           "confidence": "config"
         },
@@ -10424,6 +10458,39 @@
         }
       ],
       "target": "runs",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/files",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/files/README.md",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/files/release_receipt.json",
       "writers": []
     },
     {
@@ -10710,6 +10777,39 @@
         }
       ],
       "target": "runs/charter-worlds--v1-0-0-rc2-swarm-and-fleet-audit-20261225/files/release_receipt.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/files",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/files/README.md",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/files/benchmark_receipt.json",
       "writers": []
     },
     {
