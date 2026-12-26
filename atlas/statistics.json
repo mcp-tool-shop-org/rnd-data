@@ -241,8 +241,8 @@
         "path": "SHIP_GATE.md"
       },
       {
-        "commits": 14,
-        "lines": 291,
+        "commits": 15,
+        "lines": 305,
         "path": "atlas/README.md"
       },
       {
@@ -251,18 +251,18 @@
         "path": "atlas/boundaries.yaml"
       },
       {
-        "commits": 14,
-        "lines": 965,
+        "commits": 15,
+        "lines": 1015,
         "path": "atlas/page.json"
       },
       {
-        "commits": 14,
-        "lines": 8291,
+        "commits": 15,
+        "lines": 8359,
         "path": "atlas/statistics.json"
       },
       {
-        "commits": 14,
-        "lines": 30439,
+        "commits": 15,
+        "lines": 30543,
         "path": "atlas/structure.json"
       },
       {
@@ -279,6 +279,21 @@
         "commits": 3,
         "lines": 90,
         "path": "pyproject.toml"
+      },
+      {
+        "commits": 1,
+        "lines": 8,
+        "path": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/files/README.md"
+      },
+      {
+        "commits": 1,
+        "lines": 54,
+        "path": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/files/release_receipt.json"
+      },
+      {
+        "commits": 1,
+        "lines": 41,
+        "path": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/manifest.json"
       },
       {
         "commits": 1,
@@ -409,6 +424,21 @@
         "commits": 2,
         "lines": 82,
         "path": "runs/charter-worlds--v1-0-0-rc2-swarm-and-fleet-audit-20261225/manifest.json"
+      },
+      {
+        "commits": 1,
+        "lines": 8,
+        "path": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/files/README.md"
+      },
+      {
+        "commits": 1,
+        "lines": 127,
+        "path": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/files/benchmark_receipt.json"
+      },
+      {
+        "commits": 1,
+        "lines": 41,
+        "path": "runs/facet--2027-slice11-e75-and-slice2-e76-benchmarks-20261226/manifest.json"
       },
       {
         "commits": 1,
@@ -6701,9 +6731,9 @@
     "level": "low",
     "reason": "fewer than 25 source files reach 10 revisions in the window"
   },
-  "generatedAt": "2026-12-26T06:12:49.425Z",
+  "generatedAt": "2026-12-26T09:23:28.639Z",
   "generatedFrom": {
-    "commit": "f1336a1241bbb950c74895fc15e21fb568e77e9f"
+    "commit": "a35ed42f4202bca084075b36f1238174a15f70ae"
   },
   "packageImports": {
     "filesWithLeftOutImports": 0,
@@ -6724,43 +6754,43 @@
     {
       "a": "atlas/README.md",
       "b": "atlas/page.json",
-      "either": 13,
-      "shared": 13,
+      "either": 14,
+      "shared": 14,
       "strength": 1
     },
     {
       "a": "atlas/README.md",
       "b": "atlas/statistics.json",
-      "either": 13,
-      "shared": 13,
+      "either": 14,
+      "shared": 14,
       "strength": 1
     },
     {
       "a": "atlas/README.md",
       "b": "atlas/structure.json",
-      "either": 13,
-      "shared": 13,
+      "either": 14,
+      "shared": 14,
       "strength": 1
     },
     {
       "a": "atlas/page.json",
       "b": "atlas/statistics.json",
-      "either": 13,
-      "shared": 13,
+      "either": 14,
+      "shared": 14,
       "strength": 1
     },
     {
       "a": "atlas/page.json",
       "b": "atlas/structure.json",
-      "either": 13,
-      "shared": 13,
+      "either": 14,
+      "shared": 14,
       "strength": 1
     },
     {
       "a": "atlas/statistics.json",
       "b": "atlas/structure.json",
-      "either": 13,
-      "shared": 13,
+      "either": 14,
+      "shared": 14,
       "strength": 1
     }
   ],
@@ -6774,16 +6804,16 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "revision-depth",
-    "headDate": "2026-12-25T22:19:08-05:00",
-    "inScopeFiles": 1320,
+    "headDate": "2026-12-26T01:15:57-05:00",
+    "inScopeFiles": 1323,
     "pinnedStart": null,
     "priorFloor": "fallen",
-    "qualifyingCommits": 30,
+    "qualifyingCommits": 31,
     "qualifyingMinimum": 30,
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-06-29T03:19:08.000Z",
+    "since": "2026-06-29T06:15:57.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",

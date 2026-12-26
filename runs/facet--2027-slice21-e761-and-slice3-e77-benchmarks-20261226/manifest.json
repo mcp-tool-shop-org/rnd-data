@@ -1,0 +1,41 @@
+{
+ "schema": "rnd-data-run/v1",
+ "id": "facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226",
+ "kind": "collection",
+ "source": "facet/2027-slice21-e761-and-slice3-e77-benchmarks-20261226",
+ "models": [],
+ "licence_note": "sanitized public benchmark and Amendment 1 receipt for mcp-tool-shop-org/facet Slice 2.1 (E76.1) and Slice 3 (E77) (CC-BY-4.0)",
+ "files": [
+  {
+   "path": "README.md",
+   "sha256": "0dbcc734e862a8484380a80abfb3be4409e4203824682a301b9ccebf8393f226",
+   "bytes": 2422,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "benchmark_receipt.json",
+   "sha256": "fc80525094c1818ab15b287d5f5b5a83be5b481e432ae02e5beb98bf1e91f53d",
+   "bytes": 5036,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  }
+ ],
+ "copies": [
+  {
+   "sha256": "0dbcc734e862a8484380a80abfb3be4409e4203824682a301b9ccebf8393f226",
+   "store": "rnd-data",
+   "location": "runs/facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226/files/README.md"
+  },
+  {
+   "sha256": "fc80525094c1818ab15b287d5f5b5a83be5b481e432ae02e5beb98bf1e91f53d",
+   "store": "rnd-data",
+   "location": "runs/facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226/files/benchmark_receipt.json"
+  }
+ ],
+ "private_files": {},
+ "ingested": "2026-12-26",
+ "rnd_commit": "fd2fe3e7027b636f91bb782aff3074912de38b41"
+}

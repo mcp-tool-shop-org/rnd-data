@@ -1,0 +1,132 @@
+{
+  "schema": "facet-2027-realism-slice21-slice3-receipt/v1",
+  "recorded_at": "2026-12-26T09:22:00Z",
+  "repo": "mcp-tool-shop-org/facet",
+  "package_version": "0.13.0",
+  "slice_2_1_e76_1": {
+    "experiment_id": "E76.1",
+    "pr": 45,
+    "commit": "98811dc943854af41adb6763448804bc8c502496",
+    "range": "66af478..98811dc",
+    "merged_at": "2026-12-26T06:54:59Z",
+    "ci_hermetic_run_id": 51910962324,
+    "ci_codeql_run_id": 51910957495,
+    "tests_total": 1624,
+    "tests_hermetic": 1567,
+    "warden_hero_deltas_vs_e76": {
+      "d2_dielectric_texels": [25248209, 25072053],
+      "steel_cuff_texels_preserved": 176156,
+      "d4_eroded_midband_texels": [115660, 153884],
+      "active_physical_classes": [10, 11],
+      "leather_area_pct": [0.010, 1.252],
+      "mucosa_area_pct": [0.214, 0.441],
+      "siglip2_vertex_agreement_pct": [99.891, 99.733],
+      "p5_cross_hdri_rms_spread_a1": [0.060524, 0.059661]
+    }
+  },
+  "slice_3_e77": {
+    "experiment_id": "E77",
+    "pr": 46,
+    "spec_commit_main": "3d6f054",
+    "spec_commit_branch": "ce69c2e",
+    "commit": "1d55c3b37372511a154a7ea051f42d626cdb455c",
+    "commit_branch_pre_rebase": "2d61824",
+    "merged_at": "2026-12-26T09:16:01Z",
+    "ci_hermetic_run_id": 51926102749,
+    "ci_pages_run_id": 51926102692,
+    "ci_codeql_run_id": 51926100374,
+    "tests_total": 1629,
+    "tests_hermetic": 1572,
+    "experiments_count": 77,
+    "output_master_glb": {
+      "filename": "warden_hero_2027_slice3.glb",
+      "bytes": 148629384,
+      "sha256": "e62963693d45a09e994cc5a6e8dc70ea4092465255e6f33c10cf431091dbacd3",
+      "protected_accessors_sha256_intact": "145/145",
+      "ktx2_or_25mb_claim": false
+    },
+    "amendment_1_rejected_panels_sha256": {
+      "cornea_trans096_cataract_5500k": "920df1291287ea5a40054b2f4998eb546e52303633d7190ba1904c34909cae0c",
+      "open_lip_randomwalk_fringe_5500k": "7048bfce2eb1f134e71dc1605305676126fb864e62fc3f982aae5f1e934e9ad6"
+    },
+    "predictions": {
+      "P1_1": {
+        "status": "CONFIRMED",
+        "f0_stubble_pct": 40.00,
+        "f0_shadow_cut_pct": 51.94,
+        "f0_comb_rmse": 0.71499,
+        "f1_stubble_pct": 49.99,
+        "f1_shadow_cut_pct": 54.84,
+        "f1_comb_rmse": 0.56502,
+        "f2_stubble_pct": 66.73,
+        "f2_shadow_cut_pct": 30.71,
+        "f2_comb_rmse": 0.55375,
+        "f3_stubble_pct": 81.59,
+        "f3_shadow_cut_pct": 54.68,
+        "f3_comb_rmse": 0.38900,
+        "f3_glare_hotspots": 0
+      },
+      "P1_2": {
+        "status": "MIXED",
+        "warden_m_face_follicle_texels": 2325353,
+        "f3_hp_rms_lt33px_pct": 96.99,
+        "f3_full_zone_std_pct": 84.93,
+        "f3_d2_hotspots": 0,
+        "f0_hp_rms_lt33px_pct": 85.47,
+        "f0_full_zone_std_pct": 24.63,
+        "f1_full_zone_std_pct": 77.21,
+        "falsified_assumption_note": "Pre-registered F0 <55% fine-high-pass baseline assumption was FALSIFIED at 85.47%; E76 beard bleaching lived in >33 px (>4.4 mm) meso-scale envelope (F0 full-zone std 24.63% -> F1 77.21% -> F3 84.93%)."
+      },
+      "P2": {
+        "status": "CONFIRMED",
+        "open_skin_volume_omitted": true,
+        "warden_m_face_open_edges": 362,
+        "warden_m_backhead_open_edges": 280,
+        "warden_herobody_open_edges": 885,
+        "mage_skin_open_edges": 157,
+        "closed_fixture_volume_attached": true,
+        "khr_materials_subsurface_count": 0,
+        "extensions_required_count": 0,
+        "thin_vs_thick_medians": {
+          "warden_m_face": [0.93518, 0.00002],
+          "warden_m_backhead": [0.76516, 0.00002],
+          "mage_trellis2": [0.61963, 0.00002]
+        }
+      },
+      "P3": {
+        "status": "CONFIRMED",
+        "fft_4x_oob_hand_1pxmm_unclamped_vs_clamped_pct": [67.27, 0.0],
+        "fft_4x_oob_eyelid_5pxmm_unclamped_vs_clamped_pct": [42.05, 0.0],
+        "fft_4x_oob_nose_9pxmm_clamped_pct": 0.0942,
+        "warden_m_face_rnm_unit_norm_pct": 100.0
+      },
+      "P4": {
+        "status": "CONFIRMED",
+        "cornea_ior": 1.376,
+        "cornea_transmission_factor": 1.0,
+        "cornea_closed_2_manifold": true,
+        "winding_containment_exact": "799/799",
+        "aabb_inset5pct_proxy": [620, 618],
+        "anterior_chamber_depth_mm": [2.6740, 3.2308],
+        "craniofacial_eye_x_asymmetry_mm": 16.586,
+        "central_corneal_blink_hits": [0, 0],
+        "peripheral_socket_contacts_blink_vs_rest": [[37, 38], [47, 48]]
+      },
+      "P5": {
+        "status": "CONFIRMED_UNDER_AMENDMENT_1",
+        "openexr_renders": 24,
+        "nan_pixels": 0,
+        "inf_pixels": 0,
+        "stock_gltf_135mm_catchlight_contrast_5500k": 14.66,
+        "stock_gltf_135mm_catchlight_contrast_65deg_sun": 32.01,
+        "ear_pinna_180deg_rb_stock": 2.0651,
+        "ear_pinna_180deg_rb_fixed_seed_delta": 0.0,
+        "ear_pinna_180deg_rb_3seed_std": 0.002264,
+        "ear_pinna_180deg_rb_sss_hook": 2.1309,
+        "ear_pinna_180deg_rb_delta": 0.0658,
+        "ear_pinna_180deg_rb_sigma_multiple": 29.1,
+        "visual_acceptance_owner": "Director"
+      }
+    }
+  }
+}
