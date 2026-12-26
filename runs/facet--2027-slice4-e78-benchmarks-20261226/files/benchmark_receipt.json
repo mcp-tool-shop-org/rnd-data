@@ -1,0 +1,132 @@
+{
+  "schema": "facet-2027-realism-slice4-receipt/v1",
+  "recorded_at": "2026-12-26T11:45:00Z",
+  "repo": "mcp-tool-shop-org/facet",
+  "package_version": "0.13.0",
+  "experiment_id": "E78",
+  "pr": 47,
+  "baseline_commit": "1d55c3b37372511a154a7ea051f42d626cdb455c",
+  "spec_commit_branch": "6910153",
+  "spec_commit_main": "1f9b175",
+  "implementation_commit_main": "f80f024",
+  "merge_commit": "cfc65c43c2c88d220027ee21fe82757810fcb3f7",
+  "merged_at": "2026-12-26T11:39:53Z",
+  "ci_runs": {
+    "hermetic": 51941347081,
+    "codeql": 51941341109,
+    "pages": 51941347094
+  },
+  "tests_total": 1634,
+  "tests_hermetic": 1577,
+  "experiments_count": 78,
+  "amendments": ["Amendment 1", "Amendment 2"],
+  "rejected_pre_amendment_1_renders_sha256": {
+    "godot47_warden_orange_backlight_white_cornea": "f23f302f93cb029931d5dfa7fbf555c109bd7e5bae7b0e6387459f0bc51b2591",
+    "godot47_jackal_unmasked_aniso_b_channel": "c4b78e242cc15817315f9ed41a53be44f4767c7676a936e1aad378f4d0740825",
+    "cycles_jackal_paw_cards_grazing_sun": "a03ef75eaa96be16aa51300b5ed5633695ef7788560c8d75bc2d471d10983e5b"
+  },
+  "corpus_outputs": {
+    "warden_hero": {"bytes": 161811564, "sha256": "6c5135950c6fb5ecb5f9c805abee091bebe7a4dcbc77a03152efb89a3e14670f", "cards": 720, "card_tris": 4320},
+    "obsidian_jackal": {"bytes": 20841372, "sha256": "a5f3b129f952cf29823b8746aa5b34cf6ed6ebdcb276685dfe4e700a729444bc", "cards": 880, "card_tris": 5280},
+    "arachnid_8leg": {"bytes": 103814184, "sha256": "187be116ba2f73f8b50b80210100bd100314870007de689a4ff7ee6d5ead76a0", "cards": 540, "card_tris": 3240},
+    "mage_trellis2": {"bytes": 11685404, "sha256": "84b695fc5dfa0b3c1349db0380f19797f0a319e0de20e5bc9c11c1d9ed32e8af", "cards": 0, "card_tris": 0},
+    "drell_knight": {"bytes": 9635436, "sha256": "b61eea75d9506ca8010d10a8c14498863aed649502880a2efd5ba0335b3dfadb", "cards": 0, "card_tris": 0},
+    "ash_gargoyle": {"bytes": 19481360, "sha256": "a846bca02d5fdd4baf8eea412feb706013605eb591d7d0c246cf5057f5b501a4", "cards": 0, "card_tris": 0},
+    "bronze_wyrm": {"bytes": 18803156, "sha256": "d31c12664ec9e27d35ff9466b4ae0a522c8e1a55cd5c7d467817846b93a4288d", "cards": 0, "card_tris": 0}
+  },
+  "predictions": {
+    "P1_1": {
+      "status": "MIXED",
+      "parallel_transport_pre_norm": 1.0,
+      "naive_r3_pre_norm": 0.987394,
+      "max_normal_dot": 0.0,
+      "cycles_rot90_horiz_minus_vert": 0.043335,
+      "cycles_unrot_horiz_minus_vert": -0.042741,
+      "cycles_rot90_ratio": 2.2034,
+      "cycles_unrot_ratio": 0.4572,
+      "falsified_subclause": "Diffuse+specular ratio 2.2034x missed >=10.0x (unrotated 0.4572x vs <0.20x) due to ~0.036 Lambertian diffuse floor."
+    },
+    "P1_2": {
+      "status": "CONFIRMED",
+      "cards_by_asset": {"warden_hero": 720, "obsidian_jackal": 880, "arachnid_8leg": 540},
+      "card_topology": "3-segment, 8 vertices, 6 triangles",
+      "metallic_or_keepout_roots": 0,
+      "lbs_45deg_max_edge_stretch": 1.0,
+      "headskin_32facs_root_drift_mm": 0.0,
+      "headskin_synthetic_unmasked_tip_contacts": "37-40/420 (disclosed)",
+      "protected_accessors_sha256_intact": "302/302"
+    },
+    "P2_1": {
+      "status": "CONFIRMED",
+      "fft_4x_oob_1pxmm_unclamped_vs_clamped_pct": [30.12, 0.14],
+      "fft_4x_oob_10pxmm_clamped_pct": 0.28,
+      "rnm_unit_norm_pct": 100.0
+    },
+    "P2_2": {
+      "status": "CONFIRMED",
+      "warden_metal_skin_sheen_mean": 0.0,
+      "warden_velvet_wool_sheen_mean": 0.161082,
+      "sheen_roughness_rgba_alpha_std": 0.147459,
+      "arachnid_chitin_iridescence_delta": 0.641985,
+      "arachnid_non_chitin_iridescence": 0.0,
+      "shared_atlas_skin_unknown_spec_a": 255,
+      "shared_atlas_skin_unknown_u8_deltas": [0, 0, 0],
+      "extensions_required_count": 0
+    },
+    "P3": {
+      "status": "CONFIRMED",
+      "corpus_glbs_passed": 7,
+      "archetypes_covered": 6,
+      "orphaned_bufferviews": 0,
+      "cloth_pin_wind_weight_sha256_intact": "4/4"
+    },
+    "P4_1": {
+      "status": "MIXED",
+      "godot_version": "4.7-stable (5b4e0cb0f)",
+      "stock_extensions_active": 0,
+      "shader_material_b1_horiz_minus_vert": 0.134642,
+      "shader_material_b1_ratio": 1.5241,
+      "shader_material_b0_horiz_minus_vert": 0.005322,
+      "shader_material_b0_ratio": 1.0205,
+      "rejected_scalar_mean_b0_leak": 0.021563,
+      "ior140_spec100_metallic_specular": 0.347222,
+      "warden_m_face_ior140_spec088_metallic_specular": 0.305556,
+      "cornea_mapping": "non-refractive Godot transparent-cornea fallback with clearcoat highlight",
+      "bones_preserved": 79,
+      "max_blend_shapes_preserved": 42,
+      "headskin_blend_shapes_preserved": 32
+    },
+    "P4_2": {
+      "status": "CONFIRMED",
+      "schema": "facet.unreal_interchange.v1",
+      "warden_materials": 16,
+      "arachnid_materials": 2,
+      "live_unreal_editor_executed": false
+    },
+    "P5_1": {
+      "status": "CONFIRMED",
+      "cycles_blender_version": "5.2.6 LTS",
+      "openexr_renders": 31,
+      "nan_pixels": 0,
+      "inf_pixels": 0
+    },
+    "P5_2": {
+      "status": "MIXED",
+      "obsidian_jackal_180deg_delta": 0.001198,
+      "obsidian_jackal_sigma_multiple": 19.3,
+      "arachnid_8leg_iridescence_chroma_delta": 0.006039,
+      "arachnid_8leg_sigma_multiple": 123.2,
+      "arachnid_8leg_5500k_median_ylin": 0.057722,
+      "warden_hero_180deg_rim_before_after": [0.043105, 0.041290],
+      "warden_hero_180deg_delta": -0.001815,
+      "warden_hero_180deg_status": "FALSIFIED"
+    },
+    "P5_3": {
+      "status": "MIXED",
+      "separated_sheets": 3,
+      "banner_and_panel_header_px": "24-44 px",
+      "secondary_card_header_bar_subtitles_px": "20-23 px (FALSIFIED < 24 px)",
+      "visual_acceptance_owner": "Director"
+    }
+  }
+}

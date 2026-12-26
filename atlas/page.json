@@ -58,26 +58,26 @@
     "items": [
       {
         "kind": "landing",
-        "sentence": "README.md is now also read by runs/facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226/manifest.json.",
+        "sentence": "README.md is now also read by runs/facet--2027-slice4-e78-benchmarks-20261226/manifest.json.",
         "subjects": [
           "README.md",
-          "runs/facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226/manifest.json"
+          "runs/facet--2027-slice4-e78-benchmarks-20261226/manifest.json"
         ]
       },
       {
         "kind": "landing",
-        "sentence": "runs/facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226/files/ is now read by runs/facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226/manifest.json.",
+        "sentence": "runs/facet--2027-slice4-e78-benchmarks-20261226/files/ is now read by runs/facet--2027-slice4-e78-benchmarks-20261226/manifest.json.",
         "subjects": [
-          "runs/facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226/files/",
-          "runs/facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226/manifest.json"
+          "runs/facet--2027-slice4-e78-benchmarks-20261226/files/",
+          "runs/facet--2027-slice4-e78-benchmarks-20261226/manifest.json"
         ]
       },
       {
         "kind": "landing",
-        "sentence": "runs/facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226/files/README.md is now read by runs/facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226/manifest.json.",
+        "sentence": "runs/facet--2027-slice4-e78-benchmarks-20261226/files/README.md is now read by runs/facet--2027-slice4-e78-benchmarks-20261226/manifest.json.",
         "subjects": [
-          "runs/facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226/files/README.md",
-          "runs/facet--2027-slice21-e761-and-slice3-e77-benchmarks-20261226/manifest.json"
+          "runs/facet--2027-slice4-e78-benchmarks-20261226/files/README.md",
+          "runs/facet--2027-slice4-e78-benchmarks-20261226/manifest.json"
         ]
       },
       {
@@ -92,8 +92,8 @@
       }
     ],
     "since": {
-      "commit": "f1336a1241bbb950c74895fc15e21fb568e77e9f",
-      "generatedAt": "2026-12-26T06:12:49.425Z"
+      "commit": "a35ed42f4202bca084075b36f1238174a15f70ae",
+      "generatedAt": "2026-12-26T09:23:28.639Z"
     },
     "unchanged": false
   },
@@ -102,7 +102,7 @@
     "Window: 180 days; a pair counts from 3 shared commits, since 0 source files reach 10 revisions; the floor rises to 10 when 25 do."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "a35ed42f4202bca084075b36f1238174a15f70ae",
+  "commit": "cc6a20bc04aff080f287f3b302f9b45724b34319",
   "defaultBranch": "main",
   "derived": "7 parts, in shell (79 files), Python (73 files), CSS (2 files), TypeScript (2 files), Astro (1 file), JavaScript (1 file) and Rust (1 file). Work enters through 5 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.",
   "doors": [
@@ -310,7 +310,7 @@
   ],
   "engine": "1.28.0",
   "generated": [],
-  "generatedAt": "2026-12-26T09:23:28.639Z",
+  "generatedAt": "2026-12-26T11:45:03.069Z",
   "limits": [
     "14 imports could not be resolved: `runs/receipts--colab--rung-prestep-muse-20261019--try5/files/prestep_fit_tokenizer.py` imports `pin_window`, which is no module on its import path and no declared dependency; `runs/receipts--colab--rung-prestep-muse-20261019--try5/files/rung_prestep_muse.py` imports `pin_window`, which is no module on its import path and no declared dependency; `runs/receipts--colab--rung-prestep-muse-20261019/files/derive_allow.py` imports `pin_window`, which is no module on its import path and no declared dependency; and 11 more.",
     "84 writes and 143 reads use paths built at run time and are not named here.",
