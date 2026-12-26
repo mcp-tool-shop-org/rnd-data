@@ -1,0 +1,41 @@
+{
+ "schema": "rnd-data-run/v1",
+ "id": "facet--2027-slice5-e79-and-v0140-release-20261226",
+ "kind": "collection",
+ "source": "facet/2027-slice5-e79-and-v0140-release-20261226",
+ "models": [],
+ "licence_note": "sanitized public benchmark, Amendments 1-3, and v0.14.0 GA release receipt for mcp-tool-shop-org/facet Slice 5 (E79) (CC-BY-4.0)",
+ "files": [
+  {
+   "path": "README.md",
+   "sha256": "4d58701e7ea72299c8885b4baaec3bf7769a63b2fd56225711878a44d23c31f6",
+   "bytes": 3432,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "benchmark_receipt.json",
+   "sha256": "7143a0def46053b8c79ccf46e8b0e4434be55e6b6c3c0892a45fb8b9194fe441",
+   "bytes": 6866,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  }
+ ],
+ "copies": [
+  {
+   "sha256": "4d58701e7ea72299c8885b4baaec3bf7769a63b2fd56225711878a44d23c31f6",
+   "store": "rnd-data",
+   "location": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/README.md"
+  },
+  {
+   "sha256": "7143a0def46053b8c79ccf46e8b0e4434be55e6b6c3c0892a45fb8b9194fe441",
+   "store": "rnd-data",
+   "location": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/benchmark_receipt.json"
+  }
+ ],
+ "private_files": {},
+ "ingested": "2026-12-26",
+ "rnd_commit": "de23f7582682e2fdcdede879c0078e4671a4076e"
+}

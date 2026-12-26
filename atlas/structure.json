@@ -428,6 +428,18 @@
           "path": "runs/facet--2027-slice4-e78-benchmarks-20261226/manifest.json"
         },
         {
+          "hash": "4d58701e7ea72299c8885b4baaec3bf7769a63b2fd56225711878a44d23c31f6",
+          "path": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/README.md"
+        },
+        {
+          "hash": "7143a0def46053b8c79ccf46e8b0e4434be55e6b6c3c0892a45fb8b9194fe441",
+          "path": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/benchmark_receipt.json"
+        },
+        {
+          "hash": "da06a61912f9cbc5582d05a888d8f16574245d44a0d90593ed825ed2c8f5712f",
+          "path": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json"
+        },
+        {
           "hash": "4d461b0589b07e5d1f0f7a6d9f2e40f63118017725e7fad27ff2989aa0d95894",
           "path": "runs/facet--v0-12-3-swarm-and-release-20261225/files/README.md"
         },
@@ -10324,8 +10336,8 @@
   ],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "cc6a20bc04aff080f287f3b302f9b45724b34319",
-    "tracked": 1321
+    "commit": "1cc3f3dc9ebd9b7579b681365316e94a9ae5227f",
+    "tracked": 1324
   },
   "landings": [
     {
@@ -10395,6 +10407,11 @@
         },
         {
           "by": "runs/facet--2027-slice4-e78-benchmarks-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        },
+        {
+          "by": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json",
           "call": "configuration",
           "confidence": "config"
         },
@@ -10910,6 +10927,39 @@
         }
       ],
       "target": "runs/facet--2027-slice4-e78-benchmarks-20261226/files/benchmark_receipt.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/files",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/README.md",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/benchmark_receipt.json",
       "writers": []
     },
     {
