@@ -1,0 +1,187 @@
+{
+  "schema": "facet-2027-realism-slice5-and-v0140-receipt/v1",
+  "recorded_at": "2026-12-26T16:40:00Z",
+  "repo": "mcp-tool-shop-org/facet",
+  "experiment_id": "E79",
+  "slice5_pr": 48,
+  "slice5_baseline_commit": "cfc65c43c2c88d220027ee21fe82757810fcb3f7",
+  "slice5_pre_registration_commit_branch": "8738d43",
+  "slice5_pre_registration_commit_main": "a516810",
+  "slice5_evaluated_impl_commit": "2ddd9d2",
+  "slice5_merge_commit": "51fe791bcf1b11a99dc4638715c2092c16ab5ccb",
+  "slice5_merged_at": "2026-12-26T15:05:38Z",
+  "slice5_ci_runs": {
+    "pr48_hermetic": 51964251807,
+    "pr48_codeql": 51964248777,
+    "pr48_pages": 51964251726,
+    "main_hermetic": 51965527216,
+    "main_codeql": 51965525675,
+    "main_pages": 51965527270
+  },
+  "release_v0140": {
+    "version": "0.14.0",
+    "pr": 49,
+    "merge_commit": "760066059aa896bcb7ceee4fad62d6b41aec39b3",
+    "merged_at": "2026-12-26T16:24:06Z",
+    "tag": "v0.14.0",
+    "published_at": "2026-12-26T16:31:55Z",
+    "pr49_ci_runs": {
+      "hermetic": 51973490452,
+      "codeql": 51973488151,
+      "pages": 51973490522
+    },
+    "release_oidc_run": 51974895196,
+    "main_pages_run": 51974886241,
+    "pypi_package": "facet-mcp==0.14.0",
+    "pypi_uploaded_at": "2026-12-26T16:27:32.832385Z",
+    "npm_package": "@mcptoolshop/facet@0.14.0",
+    "npm_shasum": "fbad97c7940807f11020ded148d65d59d4618e7b",
+    "mcp_registry_id": "io.github.mcp-tool-shop-org/facet",
+    "tests_total": 1639,
+    "tests_hermetic": 1582,
+    "experiments_count": 79,
+    "indexed_corpus_files": 464,
+    "stale_claims": 0,
+    "localized_readme_languages": 8,
+    "localized_readme_headings_clean": "96/96",
+    "t34_pins_passing": "52/52",
+    "slice1_to_5_py_modules": [
+      "glb_compact",
+      "mikktspace_tangents",
+      "bake_high_to_low_warp",
+      "dual_glb_pack",
+      "intrinsic_svbrdf_fuse",
+      "segment_3d_materials",
+      "biophysical_skin_eyes",
+      "compile_fur_groom",
+      "microsurface_presets",
+      "runtime_lod_pack"
+    ]
+  },
+  "amendments": ["Amendment 1", "Amendment 2", "Amendment 3"],
+  "rejected_pre_amendment_renders_sha256": {
+    "rejected_pre_amend2_cycles_warden_s5_rt_5500k": "12d3722564d4af928370d10f4bf1d2ee36fab9fef6939e591b3fb591b0c657f3",
+    "rejected_pre_amend2_godot47_warden_optin_comp": "b61a1f625769f55021816ae89dbc5391f18260bb7e8be7babe7058850f26fa4b",
+    "rejected_pre_amend3_godot47_ktx2_srgb_honesty_sheet": "a242cd038957cec350e4245c46999c924ffc2fa2198611aea4b09d98bb000e9f",
+    "rejected_pre_amend3_cycles_warden_s5_rt_5500k": "78d6fa05df0dc1a6ae35ff01b5f3906410cfbf58cd514479b9daedb83856dd74"
+  },
+  "runtime_deliverables": {
+    "warden_hero": {
+      "slice4_highpoly_bytes": 161811564,
+      "runtime_master_bytes": 21034732,
+      "runtime_ktx2_bytes": 19635024,
+      "animated_ktx2_bytes": 19008084,
+      "min_uastc_psnr_db": 33.107,
+      "dfd_images_checked": "43/43",
+      "cycles_psnr_5500k_db": 47.573,
+      "cycles_psnr_180deg_rim_db": 47.461,
+      "decimated_body_hair_tris": [677316, 25598],
+      "total_runtime_tris": 82114,
+      "hero_body_raycast_hit_fraction": 0.996039,
+      "hero_body_uv_charts": 4100
+    },
+    "arachnid_8leg": {
+      "slice4_highpoly_bytes": 103814184,
+      "runtime_master_bytes": 14829400,
+      "runtime_ktx2_bytes": 16771984,
+      "animated_ktx2_bytes": 16771812,
+      "min_uastc_psnr_db": 42.19,
+      "dfd_images_checked": "12/12",
+      "cycles_psnr_5500k_db": 46.387,
+      "cycles_psnr_180deg_rim_db": 45.94,
+      "decimated_tris": [994419, 35999],
+      "raycast_hit_fraction": 0.999238,
+      "uv_charts": 6057
+    },
+    "obsidian_jackal": {
+      "slice4_highpoly_bytes": 20841372,
+      "runtime_master_bytes": 11462480,
+      "runtime_ktx2_bytes": 13566584,
+      "animated_ktx2_bytes": 14552236,
+      "min_uastc_psnr_db": 33.295,
+      "dfd_images_checked": "9/9",
+      "cycles_psnr_180deg_rim_db": 35.668,
+      "decimated_tris": [176864, 23999],
+      "raycast_hit_fraction": 0.997912,
+      "uv_charts": 4763
+    },
+    "drell_knight": {
+      "slice4_highpoly_bytes": 9635436,
+      "runtime_master_bytes": 9635464,
+      "runtime_ktx2_bytes": 9077384,
+      "animated_ktx2_bytes": 9574252,
+      "min_uastc_psnr_db": 45.49,
+      "dfd_images_checked": "4/4",
+      "cycles_psnr_grazing_sun_db": 83.922
+    }
+  },
+  "predictions": {
+    "P1_1": {
+      "status": "CONFIRMED",
+      "naive_normal_median_deg": 65.1813,
+      "naive_anisotropy_median_deg": 89.8629,
+      "reprojected_normal_median_deg": 0.2326,
+      "reprojected_anisotropy_median_deg": 0.1351,
+      "five_extension_scalar_alpha_mae": 0.0
+    },
+    "P1_2": {
+      "status": "CONFIRMED",
+      "warden_locked_primitives_sha256_intact": "14/14",
+      "eye_cornea_solid_angle_containment": "799/799",
+      "max_weights_sum_residual": 5e-8
+    },
+    "P2_1": {
+      "status": "CONFIRMED",
+      "sparsified_accessors": "345/347",
+      "raw_dense_bytes": 13466496,
+      "slice4_bin_bytes": 11205179,
+      "sparse_bytes": 1473952,
+      "reduction_vs_dense_pct": 89.05,
+      "reduction_vs_slice4_bin_pct": 86.85,
+      "max_abs_err_m": 9.969e-6,
+      "master_extensions_required": [],
+      "ktx2_extensions_required": ["KHR_texture_basisu"]
+    },
+    "P3_1": {
+      "status": "CONFIRMED",
+      "all_four_under_25mb": true,
+      "orphaned_bufferviews": 0,
+      "byte_inventories_exact": "12/12"
+    },
+    "P4_1": {
+      "status": "MIXED",
+      "godot_version": "4.7-stable (5b4e0cb0f)",
+      "godot_tracks": [68, 26, 25, 21],
+      "nan_or_inf_vertices": 0,
+      "max_groom_card_edge_stretch": 1.0,
+      "body_stretch_p95_range": [1.1737, 1.4453],
+      "body_stretch_p99_range": [1.797, 2.9291],
+      "body_worst_case_micro_edge_range": [8.0955, 18.3625],
+      "slice4_highpoly_herobody_max_stretch": 57.195,
+      "fixed_gate_max_stretch": 3.5,
+      "mixed_reason": "<0.5% topological Dual-Contouring crevice bridge micro-edges exceed fixed <=3.50 worst-case gate."
+    },
+    "P5_1": {
+      "status": "CONFIRMED",
+      "vulkan_mp4_resolution": "1600x900",
+      "vulkan_mp4_fps": 30,
+      "vulkan_mp4_frames": 120,
+      "vulkan_mp4_bytes": 3462782,
+      "vulkan_mp4_sha256": "126d0760c91cb420b36a11d38ad932c7f5c0bbf11dcebe37e5a77873a6c75d75",
+      "phase_sheet_sha256": "85ca03e4b62e64e01677efcecb9ffe221cbf974b2272cbd7139fd9f30abdd7a1",
+      "ktx2_honesty_sheet_sha256": "3aabc926398cbb5180e49fb7804565ea72b2d4f123aa1902867b9528be4d761d"
+    },
+    "P5_2": {
+      "status": "CONFIRMED",
+      "cycles_blender_version": "5.2.6 LTS",
+      "openexr_renders": 12,
+      "nan_pixels": 0,
+      "inf_pixels": 0,
+      "typography_px_range": [24, 42],
+      "typography_elements_passing": "76/76",
+      "false_color_in_pbr_sheets": 0,
+      "cycles_sheet_sha256": "87ab74b040588b9f26e4d6880feba0e833ac3041f4d0691d25b10baa80cfe035",
+      "visual_acceptance_owner": "Director"
+    }
+  }
+}
