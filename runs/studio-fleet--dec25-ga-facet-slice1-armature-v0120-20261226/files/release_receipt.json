@@ -104,7 +104,7 @@
     "repo": "mcp-tool-shop-org/armature",
     "pypi_package": "armature-studio",
     "npm_package": "@mcptoolshop/armature-studio",
-    "live_registry_version_at_record_time": "0.10.0",
+    "live_registry_version": "0.12.0",
     "v0_11_0": {
       "tag": "v0.11.0",
       "pr": 54,
@@ -125,7 +125,13 @@
       "rehearsal_run_id": 51880290702,
       "rehearsal_conclusion": "success",
       "live_release_run_id": 51884957050,
-      "live_release_status_at_record_time": "in_progress",
+      "live_release_conclusion": "success",
+      "pypi_wheel_sha256": "2d1506f79f03f2bed98d5083b2c813f4d816f7146fbfa4cde4a3534b0bd931a4",
+      "pypi_sdist_sha256": "3a6051a2b89b9f530cea9a0dd91ba36dc84e035d0d47a077258874e1b2dbf28f",
+      "pypi_uploaded_at": "2026-12-26T03:10:54Z",
+      "npm_dist_tag": "latest",
+      "npm_shasum": "e699cf6c5803409d4759bac1a43bf6aa87b7c71e",
+      "slsa_provenance": "https://slsa.dev/provenance/v1",
       "scope": "Arc 0/1 symbolic SO(3) Frechet-mean + shared-phase Fourier/Hermite/spring-damper procedural motion distillation (Gate PROCEDURAL), immutable parameter tuning, and glTF 2.0 CUBICSPLINE + 0x0086 1,584 B .pmbank compiler"
     }
   }

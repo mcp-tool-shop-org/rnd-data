@@ -1,6 +1,6 @@
 # rnd-data: how it works
 
-Mapped at 2026-12-26 from commit e06a89a by Atlas 1.28.0.
+Mapped at 2026-12-26 from commit 76c115a by Atlas 1.28.0.
 
 ## What this is
 
@@ -8,13 +8,9 @@ The raw data behind the studio's research: every run's receipts and outputs, wit
 
 7 parts, in shell (79 files), Python (73 files), CSS (2 files), TypeScript (2 files), Astro (1 file), JavaScript (1 file) and Rust (1 file). Work enters through 5 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.
 
-## What changed since 2026-12-26 (b1b277e)
+## What changed since 2026-12-26 (e06a89a)
 
-- README.md is now also read by runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/manifest.json.
-- runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/files/ is now read by runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/manifest.json.
-- runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/files/README.md is now read by runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/manifest.json.
-- And 1 more new writer or reader of a place.
-- 3 files added, across 1 part.
+Nothing structural changed since 2026-12-26; 3 files changed content.
 
 ## What comes in
 

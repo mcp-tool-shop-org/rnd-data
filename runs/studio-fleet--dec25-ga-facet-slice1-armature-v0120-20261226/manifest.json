@@ -8,16 +8,16 @@
  "files": [
   {
    "path": "README.md",
-   "sha256": "76fe44dceba28a163583fea10179de228c5f4eda0d1cb556d2a5bfb1bdf664da",
-   "bytes": 2157,
+   "sha256": "43a2207237b1783451ae578b69c8bcbefb01839ee41870d79d8028a19299714a",
+   "bytes": 2220,
    "tier": "T4",
    "licence": "CC-BY-4.0",
    "visibility": "public"
   },
   {
    "path": "release_receipt.json",
-   "sha256": "cdcb1966b4e5ce21c3b4489a78ab33476a9940f64bf50741167cd146bb66d03d",
-   "bytes": 5802,
+   "sha256": "ad479509616ac18151253f94623d0f934d0b3833102937bdbcd500c759a74700",
+   "bytes": 6167,
    "tier": "T4",
    "licence": "CC-BY-4.0",
    "visibility": "public"
@@ -25,12 +25,12 @@
  ],
  "copies": [
   {
-   "sha256": "76fe44dceba28a163583fea10179de228c5f4eda0d1cb556d2a5bfb1bdf664da",
+   "sha256": "43a2207237b1783451ae578b69c8bcbefb01839ee41870d79d8028a19299714a",
    "store": "rnd-data",
    "location": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/files/README.md"
   },
   {
-   "sha256": "cdcb1966b4e5ce21c3b4489a78ab33476a9940f64bf50741167cd146bb66d03d",
+   "sha256": "ad479509616ac18151253f94623d0f934d0b3833102937bdbcd500c759a74700",
    "store": "rnd-data",
    "location": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/files/release_receipt.json"
   }
