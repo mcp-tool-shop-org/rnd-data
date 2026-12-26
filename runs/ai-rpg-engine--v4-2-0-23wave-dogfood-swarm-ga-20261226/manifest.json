@@ -1,0 +1,41 @@
+{
+ "schema": "rnd-data-run/v1",
+ "id": "ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226",
+ "kind": "collection",
+ "source": "ai-rpg-engine/v4.2.0-23wave-dogfood-swarm-ga-20261226",
+ "models": [],
+ "licence_note": "sanitized public release and 23-wave dogfood-swarm receipt for mcp-tool-shop-org/ai-rpg-engine v4.2.0 GA (CC-BY-4.0)",
+ "files": [
+  {
+   "path": "README.md",
+   "sha256": "0bba2fbeb7d968347678eb48562fb58a8d25be0f99feadcb8b2cb872467f2906",
+   "bytes": 2088,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "release_receipt.json",
+   "sha256": "9e38f36adcef09ce2d800cd1339b486553285c19315e15900e261f220d61a293",
+   "bytes": 1816,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  }
+ ],
+ "copies": [
+  {
+   "sha256": "0bba2fbeb7d968347678eb48562fb58a8d25be0f99feadcb8b2cb872467f2906",
+   "store": "rnd-data",
+   "location": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/files/README.md"
+  },
+  {
+   "sha256": "9e38f36adcef09ce2d800cd1339b486553285c19315e15900e261f220d61a293",
+   "store": "rnd-data",
+   "location": "runs/ai-rpg-engine--v4-2-0-23wave-dogfood-swarm-ga-20261226/files/release_receipt.json"
+  }
+ ],
+ "private_files": {},
+ "ingested": "2026-12-26",
+ "rnd_commit": "3adbe6283f51356b6baf669749ac3dfc74d34385"
+}
