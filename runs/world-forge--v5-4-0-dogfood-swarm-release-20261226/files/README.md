@@ -1,0 +1,9 @@
+# World Forge v5.4.0 Dogfood Swarm & 7-Package OIDC Release Receipt (2026-12-26)
+
+Sanitized public release and verification receipt for `mcp-tool-shop-org/world-forge` **`v5.4.0`** (`PR #112`, merge commit `dd5152ed73cd92056a723b2d668ecb0734dfeed0`, merged `2026-12-26T02:35:53Z`, GitHub Release published `2026-12-26T03:03:04Z`, OIDC Release `run 51885516603` green):
+
+- **10-Phase Dogfood Swarm (`swarm-1798239279-eb2e`, `Promotion ID: 461`):** `16` waves, `168` findings closed; `4,330` Vitest unit tests + `tsc --build --force` + `typecheck:dogfood`, `50/50` Playwright Chromium E2E specs (`1280x720`), `5/5` real-engine `dogfood` suites (`multi-target`, `multi-mode`, `unreal-smoke`, `ai-rpg-smoke` incl. `Engine.deserialize()`, `godot-smoke`), `shipcheck audit` (`28/28`, `100%`), `atlas@1.29.0` (`17` boundaries, `0` unassigned/overlaps), `14` Astro/Starlight + Pagefind routes, and 8-language READMEs.
+- **7 Published `@world-forge/*` npm Packages (`5.4.0` `@latest`):** `@world-forge/schema`, `@world-forge/export-ai-rpg` (4-tier `SemanticMappingPolicy`, `@world-forge/export-ai-rpg/conformance`, `ExportResult.debug`, reconciled `docs/c0-alignment/export-table.{md,json}`), `@world-forge/export-unreal`, `@world-forge/export-godot`, `@world-forge/mcp` (7 stateless + 6 opt-in `--workspace` LRU tools + Zod v4 `outputSchema`/`structuredContent`), `@world-forge/renderer-2d`, and `@world-forge/editor` (`-65.9%` Vite entry chunk `1,333.79 kB -> 454.87 kB`, `117.52 kB` gzip).
+- **Supply Chain & Integrity:** OIDC Trusted Publishing (`run 51885516603`), `world-forge-5.4.0.sigstore.json` + all 7 `.tgz` tarballs (`1.13 MB` combined) attached to GitHub Release `v5.4.0`, and `identity-scan.py` `RESULT CLEAN` across git tree, archive, and all 7 re-fetched npm tarballs.
+
+Archived under `CC-BY-4.0`.

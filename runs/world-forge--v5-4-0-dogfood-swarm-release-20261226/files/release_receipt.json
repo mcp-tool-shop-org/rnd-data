@@ -1,0 +1,91 @@
+{
+  "schema": "world-forge-release-receipt/v1",
+  "recorded_at": "2026-12-26T03:10:00Z",
+  "repo": "mcp-tool-shop-org/world-forge",
+  "version": "5.4.0",
+  "tag": "v5.4.0",
+  "npm_dist_tag": "latest",
+  "pr": 112,
+  "commit": "dd5152ed73cd92056a723b2d668ecb0734dfeed0",
+  "merged_at": "2026-12-26T02:35:53Z",
+  "published_at": "2026-12-26T03:03:04Z",
+  "release_run_id": 51885516603,
+  "dogfood_swarm": {
+    "swarm_id": "swarm-1798239279-eb2e",
+    "promotion_id": 461,
+    "waves": 16,
+    "findings_closed": 168,
+    "vitest_passed": 4330,
+    "playwright_e2e_passed": 50,
+    "playwright_e2e_total": 50,
+    "real_engine_dogfood_passed": 5,
+    "real_engine_dogfood_total": 5,
+    "shipcheck_checked": 28,
+    "shipcheck_unchecked": 0,
+    "atlas_version": "1.29.0",
+    "atlas_boundaries": 17,
+    "vite_entry_before_kb": 1333.79,
+    "vite_entry_after_kb": 454.87,
+    "vite_entry_gzip_kb": 117.52,
+    "vite_entry_reduction_pct": 65.9,
+    "repo_knowledge": {
+      "status": "active",
+      "stage": "v5.4.0",
+      "docs": 9,
+      "notes": 15,
+      "facts": 309
+    }
+  },
+  "sigstore_bundle_sha256": "916f834c738838b73f0e03968504037452038f48cfc220444fbb91f4a162c5e1",
+  "packages": [
+    {
+      "name": "@world-forge/schema",
+      "version": "5.4.0",
+      "npm_shasum": "dac8ee8d5e606dd8cfc9f7618286e4f3d6c907c9",
+      "github_tarball_sha256": "6dd8bf18e1487dca624886843b2bcc4d801f5df4f622c870e5ae23a1adc43b58",
+      "tarball_bytes": 168325
+    },
+    {
+      "name": "@world-forge/export-ai-rpg",
+      "version": "5.4.0",
+      "npm_shasum": "3af40d02d24ed14eeb157837e513b610b76c6640",
+      "github_tarball_sha256": "ad3406d020f1970d6144622c0243f6ff2373ea031cdedd83813a344e0842be17",
+      "tarball_bytes": 177301
+    },
+    {
+      "name": "@world-forge/export-unreal",
+      "version": "5.4.0",
+      "npm_shasum": "b6bd7ae729455a93f3ef9a0b3377a4aa61332f16",
+      "github_tarball_sha256": "6fd072932d8535b93599fc86dd58bd8bb00c23bf54704532e55df3c8cc3c3b3e",
+      "tarball_bytes": 127178
+    },
+    {
+      "name": "@world-forge/export-godot",
+      "version": "5.4.0",
+      "npm_shasum": "f92d05ee078354a6cc78442838bca7d341979bc7",
+      "github_tarball_sha256": "6ddbe5ff2ced1971ac5d87de8aeaabb60c831b88b45f3d245d6b47b47f824e86",
+      "tarball_bytes": 129577
+    },
+    {
+      "name": "@world-forge/mcp",
+      "version": "5.4.0",
+      "npm_shasum": "824a3022d517d1e73b63fd2bf66bfab979911b5d",
+      "github_tarball_sha256": "53970c8a89968137e686bb70a9a1615a7af39a67d8a5943f37f7be0302694576",
+      "tarball_bytes": 75226
+    },
+    {
+      "name": "@world-forge/renderer-2d",
+      "version": "5.4.0",
+      "npm_shasum": "d35a2b7801fc06ca3950655e10d92d85570e1637",
+      "github_tarball_sha256": "ac6d536247af7c7dd49a52e264cbc7245d93fca0db51cbb06dcda88270fe9093",
+      "tarball_bytes": 38136
+    },
+    {
+      "name": "@world-forge/editor",
+      "version": "5.4.0",
+      "npm_shasum": "2b1e13ea2950d41e13e3b7767c73d6ce357479e1",
+      "github_tarball_sha256": "f0afed699aeb54a6cc8b0226ae47e2e165c265a7ef5be645e795a3ee3237176b",
+      "tarball_bytes": 415094
+    }
+  ]
+}
