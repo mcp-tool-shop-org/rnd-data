@@ -7076,6 +7076,18 @@
           "path": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/manifest.json"
         },
         {
+          "hash": "4762076a2292cb9cbf4666c6c616b5a6cbaeac7e923d0a73c6c3ba88c8cab716",
+          "path": "runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/files/README.md"
+        },
+        {
+          "hash": "861358eab504247db8f6e34c2a9e7b73337c6e179f7721bc5d8b5e714f077792",
+          "path": "runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/files/release_receipt.json"
+        },
+        {
+          "hash": "13c4bc7907f36cefaab111c0c8eedfa97f9a1fea405709c02d86c0d6ba2968b9",
+          "path": "runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/manifest.json"
+        },
+        {
           "hash": "9d160c32e734dea4b88ff5822b68791c9151bd1b358e53f801ed020a84849dd7",
           "path": "runs/xrpl-lab-runs--_harness/files/README.md"
         },
@@ -10264,8 +10276,8 @@
   ],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "b1b277e461781fe0d1d06d4cab23340fd378133b",
-    "tracked": 1306
+    "commit": "e06a89a0d8d8c1e2d222e5d63e19f5b3298c0450",
+    "tracked": 1309
   },
   "landings": [
     {
@@ -10370,6 +10382,11 @@
         },
         {
           "by": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        },
+        {
+          "by": "runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/manifest.json",
           "call": "configuration",
           "confidence": "config"
         },
@@ -19515,6 +19532,39 @@
         }
       ],
       "target": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/files/release_receipt.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/files",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/files/README.md",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/files/release_receipt.json",
       "writers": []
     },
     {

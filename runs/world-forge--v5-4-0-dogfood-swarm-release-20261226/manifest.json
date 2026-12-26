@@ -1,0 +1,41 @@
+{
+ "schema": "rnd-data-run/v1",
+ "id": "world-forge--v5-4-0-dogfood-swarm-release-20261226",
+ "kind": "collection",
+ "source": "world-forge/v5.4.0-dogfood-swarm-release-20261226",
+ "models": [],
+ "licence_note": "sanitized public release and 16-wave dogfood-swarm receipt for mcp-tool-shop-org/world-forge v5.4.0 (CC-BY-4.0)",
+ "files": [
+  {
+   "path": "README.md",
+   "sha256": "4762076a2292cb9cbf4666c6c616b5a6cbaeac7e923d0a73c6c3ba88c8cab716",
+   "bytes": 1805,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "release_receipt.json",
+   "sha256": "861358eab504247db8f6e34c2a9e7b73337c6e179f7721bc5d8b5e714f077792",
+   "bytes": 3104,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  }
+ ],
+ "copies": [
+  {
+   "sha256": "4762076a2292cb9cbf4666c6c616b5a6cbaeac7e923d0a73c6c3ba88c8cab716",
+   "store": "rnd-data",
+   "location": "runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/files/README.md"
+  },
+  {
+   "sha256": "861358eab504247db8f6e34c2a9e7b73337c6e179f7721bc5d8b5e714f077792",
+   "store": "rnd-data",
+   "location": "runs/world-forge--v5-4-0-dogfood-swarm-release-20261226/files/release_receipt.json"
+  }
+ ],
+ "private_files": {},
+ "ingested": "2026-12-26",
+ "rnd_commit": "7022e4cd11dc1459a5e3287ac5e3bdb581a09aab"
+}

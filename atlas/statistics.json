@@ -241,8 +241,8 @@
         "path": "SHIP_GATE.md"
       },
       {
-        "commits": 11,
-        "lines": 253,
+        "commits": 12,
+        "lines": 271,
         "path": "atlas/README.md"
       },
       {
@@ -251,18 +251,18 @@
         "path": "atlas/boundaries.yaml"
       },
       {
-        "commits": 11,
-        "lines": 850,
+        "commits": 12,
+        "lines": 896,
         "path": "atlas/page.json"
       },
       {
-        "commits": 11,
-        "lines": 8056,
+        "commits": 12,
+        "lines": 8159,
         "path": "atlas/statistics.json"
       },
       {
-        "commits": 11,
-        "lines": 30058,
+        "commits": 12,
+        "lines": 30377,
         "path": "atlas/structure.json"
       },
       {
@@ -4447,6 +4447,21 @@
       },
       {
         "commits": 1,
+        "lines": 9,
+        "path": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/files/README.md"
+      },
+      {
+        "commits": 1,
+        "lines": 132,
+        "path": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/files/release_receipt.json"
+      },
+      {
+        "commits": 1,
+        "lines": 41,
+        "path": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/manifest.json"
+      },
+      {
+        "commits": 1,
         "lines": 27,
         "path": "runs/xrpl-lab-runs--_harness/files/README.md"
       },
@@ -6671,9 +6686,9 @@
     "level": "low",
     "reason": "fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions"
   },
-  "generatedAt": "2026-12-26T02:45:40.113Z",
+  "generatedAt": "2026-12-26T03:10:54.619Z",
   "generatedFrom": {
-    "commit": "b1b277e461781fe0d1d06d4cab23340fd378133b"
+    "commit": "e06a89a0d8d8c1e2d222e5d63e19f5b3298c0450"
   },
   "packageImports": {
     "filesWithLeftOutImports": 0,
@@ -6694,43 +6709,43 @@
     {
       "a": "atlas/README.md",
       "b": "atlas/page.json",
-      "either": 10,
-      "shared": 10,
+      "either": 11,
+      "shared": 11,
       "strength": 1
     },
     {
       "a": "atlas/README.md",
       "b": "atlas/statistics.json",
-      "either": 10,
-      "shared": 10,
+      "either": 11,
+      "shared": 11,
       "strength": 1
     },
     {
       "a": "atlas/README.md",
       "b": "atlas/structure.json",
-      "either": 10,
-      "shared": 10,
+      "either": 11,
+      "shared": 11,
       "strength": 1
     },
     {
       "a": "atlas/page.json",
       "b": "atlas/statistics.json",
-      "either": 10,
-      "shared": 10,
+      "either": 11,
+      "shared": 11,
       "strength": 1
     },
     {
       "a": "atlas/page.json",
       "b": "atlas/structure.json",
-      "either": 10,
-      "shared": 10,
+      "either": 11,
+      "shared": 11,
       "strength": 1
     },
     {
       "a": "atlas/statistics.json",
       "b": "atlas/structure.json",
-      "either": 10,
-      "shared": 10,
+      "either": 11,
+      "shared": 11,
       "strength": 1
     }
   ],
@@ -6744,16 +6759,16 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "both",
-    "headDate": "2026-12-25T17:53:45-05:00",
-    "inScopeFiles": 1311,
+    "headDate": "2026-12-25T21:47:26-05:00",
+    "inScopeFiles": 1314,
     "pinnedStart": null,
     "priorFloor": "fallen",
-    "qualifyingCommits": 27,
+    "qualifyingCommits": 28,
     "qualifyingMinimum": 30,
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-06-28T22:53:45.000Z",
+    "since": "2026-06-29T02:47:26.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",
