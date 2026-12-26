@@ -47,53 +47,53 @@
   ],
   "changes": {
     "fileCounts": {
-      "added": 11,
-      "changed": 5,
+      "added": 3,
+      "assigned": 0,
+      "changed": 0,
       "moved": 0,
-      "parts": 5,
-      "removed": 0
+      "parts": 1,
+      "removed": 0,
+      "unassigned": 0
     },
     "items": [
       {
         "kind": "landing",
-        "sentence": ".github/dependabot.yml is now read by runs/facet--v0-12-3-swarm-and-release-20261225/files/pipeline_stack_snapshot.json.",
-        "subjects": [
-          ".github/dependabot.yml",
-          "runs/facet--v0-12-3-swarm-and-release-20261225/files/pipeline_stack_snapshot.json"
-        ]
-      },
-      {
-        "kind": "landing",
-        "sentence": "README.md is now also read by runs/charter-worlds--s88-s91-zero-clip-20261225/manifest.json, runs/charter-worlds--v1-0-0-rc2-swarm-and-fleet-audit-20261225/manifest.json and runs/facet--v0-12-3-swarm-and-release-20261225/manifest.json.",
+        "sentence": "README.md is now also read by runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/manifest.json.",
         "subjects": [
           "README.md",
-          "runs/charter-worlds--s88-s91-zero-clip-20261225/manifest.json",
-          "runs/charter-worlds--v1-0-0-rc2-swarm-and-fleet-audit-20261225/manifest.json",
-          "runs/facet--v0-12-3-swarm-and-release-20261225/manifest.json"
+          "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/manifest.json"
         ]
       },
       {
         "kind": "landing",
-        "sentence": "runs/charter-worlds--s88-s91-zero-clip-20261225/files/ is now read by runs/charter-worlds--s88-s91-zero-clip-20261225/manifest.json.",
+        "sentence": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/files/ is now read by runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/manifest.json.",
         "subjects": [
-          "runs/charter-worlds--s88-s91-zero-clip-20261225/files/",
-          "runs/charter-worlds--s88-s91-zero-clip-20261225/manifest.json"
+          "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/files/",
+          "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/manifest.json"
         ]
       },
       {
         "kind": "landing",
-        "sentence": "And 10 more new writers and readers of places.",
+        "sentence": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/files/README.md is now read by runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/manifest.json.",
+        "subjects": [
+          "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/files/README.md",
+          "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/manifest.json"
+        ]
+      },
+      {
+        "kind": "landing",
+        "sentence": "And 1 more new writer or reader of a place.",
         "subjects": []
       },
       {
         "kind": "counts",
-        "sentence": "11 files added and 5 changed content, across 5 parts.",
+        "sentence": "3 files added, across 1 part.",
         "subjects": []
       }
     ],
     "since": {
-      "commit": "786f05832601030b5a832a6200736f1e6f9865f4",
-      "generatedAt": "2026-12-10T09:30:35.567Z"
+      "commit": "2050850856671087cafa8ed891b313c2c674bcfc",
+      "generatedAt": "2026-12-25T22:51:54.107Z"
     },
     "unchanged": false
   },
@@ -102,7 +102,7 @@
     "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "2050850856671087cafa8ed891b313c2c674bcfc",
+  "commit": "b1b277e461781fe0d1d06d4cab23340fd378133b",
   "defaultBranch": "main",
   "derived": "7 parts, in shell (79 files), Python (73 files), CSS (2 files), TypeScript (2 files), Astro (1 file), JavaScript (1 file) and Rust (1 file). Work enters through 5 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.",
   "doors": [
@@ -252,7 +252,7 @@
       "runsCount": 0,
       "runsMore": 0,
       "sends": [
-        "scans code with CodeQL"
+        "uploads a SARIF report to code scanning"
       ],
       "stages": [],
       "triggers": [
@@ -308,9 +308,9 @@
       "to": "src"
     }
   ],
-  "engine": "1.26.0",
+  "engine": "1.28.0",
   "generated": [],
-  "generatedAt": "2026-12-25T22:51:54.107Z",
+  "generatedAt": "2026-12-26T02:45:40.113Z",
   "limits": [
     "14 imports could not be resolved: `runs/receipts--colab--rung-prestep-muse-20261019--try5/files/prestep_fit_tokenizer.py` imports `pin_window`, which is no module on its import path and no declared dependency; `runs/receipts--colab--rung-prestep-muse-20261019--try5/files/rung_prestep_muse.py` imports `pin_window`, which is no module on its import path and no declared dependency; `runs/receipts--colab--rung-prestep-muse-20261019/files/derive_allow.py` imports `pin_window`, which is no module on its import path and no declared dependency; and 11 more.",
     "84 writes and 143 reads use paths built at run time and are not named here.",

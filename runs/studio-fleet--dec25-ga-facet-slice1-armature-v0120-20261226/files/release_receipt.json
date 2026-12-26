@@ -1,0 +1,132 @@
+{
+  "schema": "studio-fleet-milestones-receipt/v1",
+  "recorded_at": "2026-12-26T02:45:00Z",
+  "charter_worlds_ga": {
+    "repo": "charter-worlds/charter-worlds",
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "npm_dist_tag": "latest",
+    "commit": "9317cf827fcafa5196e9c7e1fff7c376ca861e67",
+    "pr": 58,
+    "merged_at": "2026-12-26T00:55:24Z",
+    "published_at": "2026-12-26T00:58:31Z",
+    "ci_checks_passed": 10,
+    "ci_checks_total": 10,
+    "release_run_id": 51873944725,
+    "npm_shasum": "8c18bc774965e7175dc315d3a13b7f6b385b30e6",
+    "npm_unpacked_bytes": 6027498,
+    "npm_file_count": 263,
+    "slsa_provenance": "https://slsa.dev/provenance/v1",
+    "github_release_assets": {
+      "tarball_sha256": "fe0b79c422fe6509eba6ba5a214db34f6301bc31a27515915e24936ea2f31701",
+      "sbom_sha256": "44c3dbc4dcdd9d6a95707c7da0962690373d2f52c5bd19ceab1a1aaaa3c2812d",
+      "sigstore_bundle_sha256": "416487920157a4b698ce2dd3e17fd041cf0dc9003a006554fe69f960f3d8defc",
+      "sha256sums_sha256": "81df5efc25e4d7cd19ca1df722eb80febcbb5d867c052a251b348f90cb78d21e"
+    },
+    "fixes": [
+      "Deterministic #boot-enter-btn disabled-until-ready startup gating (src/player/index.html, src/player/main.ts)",
+      "Playwright bringToFront() focus stabilization across secondary contexts (test/e2e/studio-smoke.pw.ts)"
+    ]
+  },
+  "hesperia_section_4_3": {
+    "repo": "charter-worlds/hesperia",
+    "pr": 1,
+    "commit": "76cfdc2481854bc342c3f3d1243675ee15581b74",
+    "merged_at": "2026-12-25T22:50:41Z",
+    "ci_run_id": 51859934080,
+    "records_validated": 115,
+    "pytest_passed": 8,
+    "scope": "Fail-closed canon/schemas/validate.py exit codes, canon_refs in-repo + provenance allowlist, and per-layer MIT/CC-BY-4.0 SPDX parity"
+  },
+  "facet": {
+    "repo": "mcp-tool-shop-org/facet",
+    "releases": {
+      "v0_12_4": {
+        "tag": "v0.12.4",
+        "published_at": "2026-12-25T18:40:31Z",
+        "scope": "5-stage semantic_binding_v1, direct ai-edge-litert 478-pt FaceMesh V2, Tier 1-3 FACS/oral pocket, non-human adapters, 60 Hz JALI FACE_PMBANK_v1 (E74, T128-T131)"
+      },
+      "v0_13_0": {
+        "tag": "v0.13.0",
+        "pr": 41,
+        "commit": "d5e21dc9afaecb3e463a3fd8e9e36eb95d865a8c",
+        "published_at": "2026-12-25T22:31:30Z",
+        "pypi_package": "facet-mcp",
+        "pypi_live_version": "0.13.0",
+        "npm_package": "@mcptoolshop/facet",
+        "npm_live_version": "0.13.0",
+        "wheel_sha256": "af44bb0e74a6ec507930bebe15fbf1a6d05dadebb1b29773d61093e8ff14b795",
+        "sdist_sha256": "ac76202a048adf05321788f50cc5d2435c26e9e2554fc62f5d2436c35328c302",
+        "scope": "Two-room parametric vertical slice, aperture-preserving compound colliders, Charter Worlds dual-collision co-registration (28.3-53.0 mm p90 wall drift), Section 4.1 path/slug/portal containment (T132)"
+      }
+    },
+    "slice_1_2027_glb_realism": {
+      "pr": 42,
+      "commit": "b546e87d5b5904264239a27f3ccbacede4d34967",
+      "merged_at": "2026-12-26T02:35:07Z",
+      "ci_checks_passed": 6,
+      "tests_total": 1610,
+      "tests_hermetic": 1553,
+      "pytest_hermetic_passed": 1548,
+      "pytest_hermetic_skipped": 5,
+      "t133_tests": 9,
+      "cubvh_pin": "da26f94bd27720a44951e66b75ae0ce93ebd4cc2",
+      "gpu_vram_cut_pct": 75.0,
+      "ktx2_min_psnr_db": {
+        "drell_knight": 46.38,
+        "mage_1024_cascade": 39.28,
+        "warden_hero": 36.96
+      },
+      "mage_1024_cascade_bake": {
+        "highpoly_tris": 966229,
+        "lowpoly_tris": 27998,
+        "outer_wall_hit_rate_pct": 99.41
+      },
+      "external_engine_gates": {
+        "gltf_validator_errors": 0,
+        "godot_version": "4.7.stable",
+        "godot_ktx2_import_err": 0,
+        "blender_version": "5.2.0",
+        "blender_cycles_exr_nan_inf": 0
+      },
+      "gates": [
+        "Gate S1: OpenGL +Y Sobel normal polarity across 4 emitters",
+        "Gate S2: Final-UV OpenGL +Y MikkTSpace TANGENT + tools/mikktspace_tangents.py",
+        "Gate S3: Closed-manifold KHR_materials_volume guard + pre-split neck-seam morph lock",
+        "Gate S4: Reachable bufferView/object compaction (tools/glb_compact.py)",
+        "Gate S5: IEC 61966-2-1 sRGB linearization before Rec.709 luminance",
+        "tools/bake_high_to_low_warp.py (Warp CUDA BVH + Open3D Embree fallback)",
+        "tools/dual_glb_pack.py (*_master.glb + Khronos ktx UASTC+RDO+Zstd-18 *_ktx2.glb)"
+      ]
+    }
+  },
+  "armature": {
+    "repo": "mcp-tool-shop-org/armature",
+    "pypi_package": "armature-studio",
+    "npm_package": "@mcptoolshop/armature-studio",
+    "live_registry_version_at_record_time": "0.10.0",
+    "v0_11_0": {
+      "tag": "v0.11.0",
+      "pr": 54,
+      "commit": "569adf9",
+      "github_release_published_at": "2026-12-25T23:11:28Z",
+      "rehearsal_run_id": 51855405439,
+      "rehearsal_conclusion": "success",
+      "live_release_run_id": 51862387989,
+      "live_release_conclusion": "cancelled",
+      "scope": "Sprint 88-91 Zero-Clip GLB collision scanner (Gate CLIP_SCAN), 24-bone Verlet coat drape, coupled SO(3)xR^3 wrist-cone IK, unified 7-format .pmbank verifier (Gate PMBANK), 10-phase dogfood swarm"
+    },
+    "v0_12_0": {
+      "tag": "v0.12.0",
+      "pr": 55,
+      "commit": "81deff7342e964f1347aace1d50fa2d7dc335bd9",
+      "merged_at": "2026-12-26T01:52:48Z",
+      "github_release_published_at": "2026-12-26T02:36:46Z",
+      "rehearsal_run_id": 51880290702,
+      "rehearsal_conclusion": "success",
+      "live_release_run_id": 51884957050,
+      "live_release_status_at_record_time": "in_progress",
+      "scope": "Arc 0/1 symbolic SO(3) Frechet-mean + shared-phase Fourier/Hermite/spring-damper procedural motion distillation (Gate PROCEDURAL), immutable parameter tuning, and glTF 2.0 CUBICSPLINE + 0x0086 1,584 B .pmbank compiler"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "rnd-data-run/v1",
+ "id": "studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226",
+ "kind": "collection",
+ "source": "studio-fleet/dec25-ga-facet-slice1-armature-v0120-20261226",
+ "models": [],
+ "licence_note": "sanitized public release and verification receipt for charter-worlds v1.0.0 GA, hesperia PR #1, facet v0.13.0 + Slice 1, and armature v0.11.0/v0.12.0 (CC-BY-4.0)",
+ "files": [
+  {
+   "path": "README.md",
+   "sha256": "76fe44dceba28a163583fea10179de228c5f4eda0d1cb556d2a5bfb1bdf664da",
+   "bytes": 2157,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "release_receipt.json",
+   "sha256": "cdcb1966b4e5ce21c3b4489a78ab33476a9940f64bf50741167cd146bb66d03d",
+   "bytes": 5802,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  }
+ ],
+ "copies": [
+  {
+   "sha256": "76fe44dceba28a163583fea10179de228c5f4eda0d1cb556d2a5bfb1bdf664da",
+   "store": "rnd-data",
+   "location": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/files/README.md"
+  },
+  {
+   "sha256": "cdcb1966b4e5ce21c3b4489a78ab33476a9940f64bf50741167cd146bb66d03d",
+   "store": "rnd-data",
+   "location": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/files/release_receipt.json"
+  }
+ ],
+ "private_files": {},
+ "ingested": "2026-12-26",
+ "rnd_commit": "bb98c2427325805b86e072a806c30b519c496d7f"
+}
