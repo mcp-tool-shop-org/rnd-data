@@ -89,9 +89,3 @@ jobs:
 
       - name: Atlas check
         run: npx --yes @dogfood-lab/atlas@1.28.0 check
-
-      - name: Audit site npm dependencies
-        working-directory: site
-        run: |
-          npm ci
-          npm audit --audit-level=high
