@@ -3,8 +3,9 @@
 from __future__ import annotations
 
 import json
+import os
 import re
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 from typing import Any
 
 RUN_SCHEMA = "rnd-data-run/v1"
@@ -37,14 +38,23 @@ def is_legacy_rnd_watch_id(run_id: object) -> bool:
 
 
 def is_safe_rel_posix_path(path: object) -> bool:
-    """True when `path` is a safe relative POSIX path (no leading '/', '..', backslash or drive)."""
+    """True when `path` is a safe relative POSIX path.
+
+    Rejects empty strings, leading '/', '..', '.', empty segments, ':', backslashes, drives, and control chars.
+    """
     if not isinstance(path, str) or not path:
         return False
-    if path.startswith("/") or "\\" in path or _DRIVE_RE.match(path):
+    if any(ch in path for ch in ("\n", "\r", "\x00", "\\", ":")):
         return False
-    if any(ch in path for ch in ("\n", "\r", "\x00")):
+    if (
+        _DRIVE_RE.match(path)
+        or os.path.splitdrive(path)[0]
+        or PureWindowsPath(path).drive
+        or PureWindowsPath(path).is_absolute()
+        or path.startswith("/")
+    ):
         return False
-    if ".." in path.split("/"):
+    if any(part in ("", ".", "..") for part in path.split("/")):
         return False
     return bool(_SAFE_REL_POSIX_RE.match(path))
 
