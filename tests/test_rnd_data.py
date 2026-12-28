@@ -603,6 +603,72 @@ def test_seeded_path_and_copy_location_rules(tmp_path: Path) -> None:
     probs_out = validate_document(m_outside_run)
     assert any("store 'rnd-data' copy location must be runs/<id>/files/<path>" in p for p in probs_out)
 
+    # Refused: unknown/other blob store with an undeclared sha256 (must not echo sha256 or location)
+    secret_sha = "cafebabe" * 8
+    secret_loc = f"blobs/{secret_sha[:2]}/{secret_sha}"
+    m_other_undeclared = make_run_manifest(
+        "run-other-undeclared",
+        copies=[{"sha256": secret_sha, "store": "hf-blobs", "location": secret_loc}],
+    )
+    probs_other_sha = validate_document(m_other_undeclared)
+    assert any("copy sha256 is not declared on any public file entry" in p for p in probs_other_sha)
+    assert secret_sha not in " ".join(probs_other_sha)
+    assert secret_loc not in " ".join(probs_other_sha)
+
+    bad_other_sha_file = tmp_path / "bad_other_undeclared.json"
+    bad_other_sha_file.write_text(json.dumps(m_other_undeclared), encoding="utf-8")
+    code, out, err = run_cli("schema", "--check", str(bad_other_sha_file))
+    assert code == 1
+    assert secret_sha not in out
+    assert secret_sha not in err
+    assert secret_loc not in out
+    assert secret_loc not in err
+    assert "error: SCHEMA_INVALID:" in err
+
+    # Refused: unknown/other blob store with a declared sha256 but non-blob location (must not echo sha256 or location)
+    bad_other_loc = "custom/secret/path.bin"
+    m_other_bad_loc = make_run_manifest(
+        "run-other-bad-loc",
+        copies=[{"sha256": SHA_A, "store": "store-blobs", "location": bad_other_loc}],
+    )
+    probs_other_loc = validate_document(m_other_bad_loc)
+    assert any("blob store copy location must be blobs/<sha256[0:2]>/<sha256>" in p for p in probs_other_loc)
+    assert SHA_A not in " ".join(probs_other_loc)
+    assert bad_other_loc not in " ".join(probs_other_loc)
+
+    bad_other_loc_file = tmp_path / "bad_other_loc.json"
+    bad_other_loc_file.write_text(json.dumps(m_other_bad_loc), encoding="utf-8")
+    code, out, err = run_cli("schema", "--check", str(bad_other_loc_file))
+    assert code == 1
+    assert SHA_A not in out
+    assert SHA_A not in err
+    assert bad_other_loc not in out
+    assert bad_other_loc not in err
+    assert "error: SCHEMA_INVALID:" in err
+
+    # Accepted: another public blob store with a declared sha256 and valid content-addressed blob location
+    m_other_ok = make_run_manifest(
+        "run-other-ok",
+        copies=[{"sha256": SHA_A, "store": "store-blobs", "location": blob_rel(SHA_A)}],
+    )
+    assert validate_document(m_other_ok) == []
+
+    # Refused: private store variants (case/whitespace) and whitespace-only store names
+    for priv_variant in ("RND-DATA-PRIVATE", " rnd-data-private ", "Rnd-Data-Private"):
+        m_priv_var = make_run_manifest(
+            "run-priv-variant",
+            copies=[{"sha256": SHA_A, "store": priv_variant, "location": blob_rel(SHA_A)}],
+        )
+        probs_priv_var = validate_document(m_priv_var)
+        assert any("private store" in p for p in probs_priv_var), f"expected refusal for {priv_variant!r}"
+
+    m_ws_store = make_run_manifest(
+        "run-ws-store",
+        copies=[{"sha256": SHA_A, "store": "   ", "location": blob_rel(SHA_A)}],
+    )
+    probs_ws = validate_document(m_ws_store)
+    assert any("copies[0].store: must be a non-empty string" in p for p in probs_ws)
+
     # Accepted: one run holding two identical files (same sha256, two different paths and two copies)
     m_dup = make_run_manifest(
         "run-dup-files",
@@ -934,6 +1000,151 @@ def test_root_resolution_and_error_shape(tmp_path: Path) -> None:
     with pytest.raises(RndDataError) as exc_info:
         Store(bad_store_copy)
     assert exc_info.value.code == "STORE_INVALID"
+
+
+# ----------------------------------------------------------------------
+# 5b. Symlink confinement and single-read store loading
+# ----------------------------------------------------------------------
+
+
+def test_store_rejects_symlinks_escaping_root(tmp_path: Path) -> None:
+    """Symlinked store.json, runs/, runs/<id>, and runs/<id>/manifest.json are rejected without reading targets."""
+    secret_token = "SECRET-OUTSIDE-SCHEMA-VALUE"
+    outside_dir = tmp_path / "outside"
+    outside_dir.mkdir()
+    outside_secret = outside_dir / "secret.json"
+    outside_secret.write_text(json.dumps({"schema": secret_token}), encoding="utf-8")
+
+    # 1. Symlinked store.json pointing outside the store root
+    store_link_json = write_fixture_store(tmp_path / "case-store-json")
+    (store_link_json / "store.json").unlink()
+    (store_link_json / "store.json").symlink_to(outside_secret)
+
+    with pytest.raises(RndDataError) as exc_info:
+        resolve_root(store_link_json)
+    assert exc_info.value.code == "SYMLINK_NOT_ALLOWED"
+    assert exc_info.value.exit_code == 1
+    assert secret_token not in exc_info.value.message
+
+    with pytest.raises(RndDataError) as exc_info:
+        resolve_root(None, env={}, cwd=store_link_json)
+    assert exc_info.value.code == "SYMLINK_NOT_ALLOWED"
+
+    code, out, err = run_cli("--root", str(store_link_json), "ls")
+    assert code == 1
+    assert out == ""
+    assert "error: SYMLINK_NOT_ALLOWED:" in err
+    assert secret_token not in err
+
+    # 2. Symlinked runs/ directory pointing outside the store root
+    outside_runs = outside_dir / "runs"
+    (outside_runs / "escaped-run").mkdir(parents=True)
+    (outside_runs / "escaped-run" / "manifest.json").write_text(
+        json.dumps(make_run_manifest("escaped-run")), encoding="utf-8"
+    )
+    store_link_runs = write_fixture_store(tmp_path / "case-runs-dir")
+    shutil.rmtree(store_link_runs / "runs")
+    (store_link_runs / "runs").symlink_to(outside_runs, target_is_directory=True)
+
+    store = Store(store_link_runs)
+    with pytest.raises(RndDataError) as exc_info:
+        store.manifest_ids()
+    assert exc_info.value.code == "SYMLINK_NOT_ALLOWED"
+    with pytest.raises(RndDataError) as exc_info:
+        store.manifest("escaped-run")
+    assert exc_info.value.code == "SYMLINK_NOT_ALLOWED"
+
+    code, out, err = run_cli("--root", str(store_link_runs), "where", SHA_A)
+    assert code == 1
+    assert "error: SYMLINK_NOT_ALLOWED:" in err
+
+    # 3. Symlinked runs/<id> directory pointing outside the store root
+    outside_run_dir = outside_dir / "escaped-single-run"
+    outside_run_dir.mkdir()
+    (outside_run_dir / "manifest.json").write_text(
+        json.dumps({"schema": secret_token}), encoding="utf-8"
+    )
+    store_link_run_dir = write_fixture_store(tmp_path / "case-run-id-dir")
+    (store_link_run_dir / "runs" / "escaped-id").symlink_to(outside_run_dir, target_is_directory=True)
+
+    store = Store(store_link_run_dir)
+    with pytest.raises(RndDataError) as exc_info:
+        store.manifest_ids()
+    assert exc_info.value.code == "SYMLINK_NOT_ALLOWED"
+    with pytest.raises(RndDataError) as exc_info:
+        store.manifest("escaped-id")
+    assert exc_info.value.code == "SYMLINK_NOT_ALLOWED"
+    assert secret_token not in exc_info.value.message
+
+    code, out, err = run_cli("--root", str(store_link_run_dir), "show", "escaped-id")
+    assert code == 1
+    assert "error: SYMLINK_NOT_ALLOWED:" in err
+    assert secret_token not in err
+
+    # 4. Symlinked runs/<id>/manifest.json pointing outside the store root
+    store_link_manifest = write_fixture_store(tmp_path / "case-manifest-file")
+    evil_run_dir = store_link_manifest / "runs" / "evil-manifest"
+    evil_run_dir.mkdir()
+    (evil_run_dir / "manifest.json").symlink_to(outside_secret)
+
+    store = Store(store_link_manifest)
+    with pytest.raises(RndDataError) as exc_info:
+        store.manifest_ids()
+    assert exc_info.value.code == "SYMLINK_NOT_ALLOWED"
+    with pytest.raises(RndDataError) as exc_info:
+        store.manifest("evil-manifest")
+    assert exc_info.value.code == "SYMLINK_NOT_ALLOWED"
+    assert secret_token not in exc_info.value.message
+
+    code, out, err = run_cli("--root", str(store_link_manifest), "show", "evil-manifest")
+    assert code == 1
+    assert "error: SYMLINK_NOT_ALLOWED:" in err
+    assert secret_token not in err
+
+
+def test_store_allows_symlinked_parent_root_and_ignores_non_manifest_entries(tmp_path: Path) -> None:
+    """A store root under a symlinked parent directory works normally; non-manifest entries in runs/ are ignored."""
+    real_parent = tmp_path / "real-parent"
+    store_dir = write_fixture_store(real_parent)
+    (store_dir / "runs" / "README.txt").write_text("not a run dir\n", encoding="utf-8")
+    (store_dir / "runs" / "empty-dir").mkdir()
+
+    link_parent = tmp_path / "link-parent"
+    link_parent.symlink_to(real_parent, target_is_directory=True)
+    linked_store_dir = link_parent / "store"
+
+    assert resolve_root(linked_store_dir) == linked_store_dir
+    store = Store(linked_store_dir)
+    ids = store.manifest_ids()
+    assert "run-mixed" in ids
+    assert "README.txt" not in ids
+    assert "empty-dir" not in ids
+    assert store.manifest("run-mixed")["id"] == "run-mixed"
+
+    code, out, err = run_cli("--root", str(linked_store_dir), "ls")
+    assert code == 0
+    assert err == ""
+    assert "run-mixed" in out
+
+
+def test_store_reads_validated_json_files_once(tmp_path: Path) -> None:
+    """_load_store_json and manifest do not read the underlying JSON file twice."""
+    store_dir = write_fixture_store(tmp_path)
+    read_counts: dict[Path, int] = {}
+    real_read_text = Path.read_text
+
+    def counting_read_text(self: Path, *args: Any, **kwargs: Any) -> str:
+        resolved = self.resolve()
+        read_counts[resolved] = read_counts.get(resolved, 0) + 1
+        return real_read_text(self, *args, **kwargs)
+
+    with mock.patch.object(Path, "read_text", autospec=True, side_effect=counting_read_text):
+        store = Store(store_dir)
+        manifest = store.manifest("run-mixed")
+
+    assert manifest["id"] == "run-mixed"
+    assert read_counts[(store_dir / "store.json").resolve()] == 1
+    assert read_counts[(store_dir / "runs" / "run-mixed" / "manifest.json").resolve()] == 1
 
 
 # ----------------------------------------------------------------------
