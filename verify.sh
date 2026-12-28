@@ -14,7 +14,7 @@ case "${1:-}" in
     RND_DATA="$PWD" rnd raw verify --public-only --public "$PWD"
     ;;
   --full)
-    RND_DATA="$PWD" rnd raw verify --public "$PWD"
+    RND_DATA="$PWD" rnd raw verify --require-private --public "$PWD"
     ;;
   *)
     echo "usage: bash verify.sh [--full]" >&2
