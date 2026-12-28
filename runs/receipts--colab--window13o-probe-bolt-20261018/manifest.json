@@ -47,30 +47,6 @@
    "visibility": "public"
   },
   {
-   "path": "job.log",
-   "sha256": "1c6e6a80d336cc6fef39e0a3bc0117310bfffdcb332a10b300bc3ec83f58e90e",
-   "bytes": 1063,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
-   "path": "launch.out",
-   "sha256": "6d58191f7a0ee80b9b981f441e4127fbc4f999b455f8a9e0aaa6f9db92010d0b",
-   "bytes": 1349,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
-   "path": "launch.sh",
-   "sha256": "a7f287355e35a233fa52957fc7ec187b17b1b8530c24264c52d4b99d20d3ad0e",
-   "bytes": 1941,
-   "tier": "T4",
-   "licence": "MIT",
-   "visibility": "public"
-  },
-  {
    "path": "mock_job.py",
    "sha256": "98f73e3c69a72014afcf11017d9b0db14cc81a2e83723f4912caeeb13142eaa8",
    "bytes": 7378,
@@ -90,38 +66,6 @@
    "path": "outcome.json",
    "sha256": "af17c9872c6a117d2aaa25ec8a343f47162bc645e67f6a4b49800360f06ec663",
    "bytes": 486,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
-   "path": "pin-result.json",
-   "sha256": "818b531e90be2092af2a17b4594d823795012865cb03083144dbd0ba920824ca",
-   "bytes": 654,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
-   "path": "probe_bolt_fetch.py",
-   "sha256": "4111035aed304bf13a39ba8e72ebb49d0b9f1c11de4056cfce0f857869a9ed1e",
-   "bytes": 3322,
-   "tier": "T4",
-   "licence": "MIT",
-   "visibility": "public"
-  },
-  {
-   "path": "rig.log",
-   "sha256": "6d58191f7a0ee80b9b981f441e4127fbc4f999b455f8a9e0aaa6f9db92010d0b",
-   "bytes": 1349,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
-   "path": "smoke-window.log",
-   "sha256": "b75449d04f1b0399c219a834a47ae102f8bb27045118ae013efee4d094dc8f54",
-   "bytes": 1273,
    "tier": "T4",
    "licence": "CC-BY-4.0",
    "visibility": "public"
@@ -178,21 +122,6 @@
    "location": "runs/receipts--colab--window13o-probe-bolt-20261018/files/gate.jsonl"
   },
   {
-   "sha256": "1c6e6a80d336cc6fef39e0a3bc0117310bfffdcb332a10b300bc3ec83f58e90e",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13o-probe-bolt-20261018/files/job.log"
-  },
-  {
-   "sha256": "6d58191f7a0ee80b9b981f441e4127fbc4f999b455f8a9e0aaa6f9db92010d0b",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13o-probe-bolt-20261018/files/launch.out"
-  },
-  {
-   "sha256": "a7f287355e35a233fa52957fc7ec187b17b1b8530c24264c52d4b99d20d3ad0e",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13o-probe-bolt-20261018/files/launch.sh"
-  },
-  {
    "sha256": "98f73e3c69a72014afcf11017d9b0db14cc81a2e83723f4912caeeb13142eaa8",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13o-probe-bolt-20261018/files/mock_job.py"
@@ -206,26 +135,6 @@
    "sha256": "af17c9872c6a117d2aaa25ec8a343f47162bc645e67f6a4b49800360f06ec663",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13o-probe-bolt-20261018/files/outcome.json"
-  },
-  {
-   "sha256": "818b531e90be2092af2a17b4594d823795012865cb03083144dbd0ba920824ca",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13o-probe-bolt-20261018/files/pin-result.json"
-  },
-  {
-   "sha256": "4111035aed304bf13a39ba8e72ebb49d0b9f1c11de4056cfce0f857869a9ed1e",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13o-probe-bolt-20261018/files/probe_bolt_fetch.py"
-  },
-  {
-   "sha256": "6d58191f7a0ee80b9b981f441e4127fbc4f999b455f8a9e0aaa6f9db92010d0b",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13o-probe-bolt-20261018/files/rig.log"
-  },
-  {
-   "sha256": "b75449d04f1b0399c219a834a47ae102f8bb27045118ae013efee4d094dc8f54",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13o-probe-bolt-20261018/files/smoke-window.log"
   },
   {
    "sha256": "fcb5aeffda24a20b0074600ad03fed32475d57dd1e51ecda1f4e92fe3545a991",
@@ -244,7 +153,7 @@
   }
  ],
  "private_files": {
-  "item-text": 1
+  "item-text": 8
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

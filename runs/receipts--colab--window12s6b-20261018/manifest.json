@@ -39,14 +39,6 @@
    "visibility": "public"
   },
   {
-   "path": "pin-result.json",
-   "sha256": "b3c952c2e599828a8fd5828c7c56b44efe2fd99eb0d34c1ef2b2285e431c3a44",
-   "bytes": 13696,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
    "path": "rig.log",
    "sha256": "f66c966033c8922d4ac0c3aeb4f3555d88d38f500495ee3456a857e6c7d21fb6",
    "bytes": 953,
@@ -85,11 +77,6 @@
    "location": "runs/receipts--colab--window12s6b-20261018/files/outcome.json"
   },
   {
-   "sha256": "b3c952c2e599828a8fd5828c7c56b44efe2fd99eb0d34c1ef2b2285e431c3a44",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window12s6b-20261018/files/pin-result.json"
-  },
-  {
    "sha256": "f66c966033c8922d4ac0c3aeb4f3555d88d38f500495ee3456a857e6c7d21fb6",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window12s6b-20261018/files/rig.log"
@@ -101,7 +88,7 @@
   }
  ],
  "private_files": {
-  "item-text": 7
+  "item-text": 8
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

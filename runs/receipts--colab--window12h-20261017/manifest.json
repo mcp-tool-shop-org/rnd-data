@@ -55,22 +55,6 @@
    "visibility": "public"
   },
   {
-   "path": "resume/pilot-w0/muse-glimmer-30b.jsonl.sha256",
-   "sha256": "c0cd4a29c9687c0bc78a700ccb7bca397daa8a6790a8deeac735ec38f535ad98",
-   "bytes": 89,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
-   "path": "resume/pilot-w0/nemotron-3.5-lightning-30b-a3b.jsonl.sha256",
-   "sha256": "635259c1f05cc3a09de02b6878798e6554f17777ddfecde1432b4e3bebfd47fc",
-   "bytes": 103,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
    "path": "rig.log",
    "sha256": "f6e619de42047cd06c5b556c15d938b6c282929ea3d51829cdcfd9bb09b132fc",
    "bytes": 1641,
@@ -167,16 +151,6 @@
    "location": "runs/receipts--colab--window12h-20261017/files/pin-result.json"
   },
   {
-   "sha256": "c0cd4a29c9687c0bc78a700ccb7bca397daa8a6790a8deeac735ec38f535ad98",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window12h-20261017/files/resume/pilot-w0/muse-glimmer-30b.jsonl.sha256"
-  },
-  {
-   "sha256": "635259c1f05cc3a09de02b6878798e6554f17777ddfecde1432b4e3bebfd47fc",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window12h-20261017/files/resume/pilot-w0/nemotron-3.5-lightning-30b-a3b.jsonl.sha256"
-  },
-  {
    "sha256": "f6e619de42047cd06c5b556c15d938b6c282929ea3d51829cdcfd9bb09b132fc",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window12h-20261017/files/rig.log"
@@ -219,7 +193,7 @@
  ],
  "private_files": {
   "item-text": 6,
-  "unapproved": 2
+  "unapproved": 4
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

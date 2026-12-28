@@ -104,14 +104,6 @@
    "visibility": "public"
   },
   {
-   "path": "probe_xet_signal.py",
-   "sha256": "0526043b092cb892a18ddef1eb5ce12c28e3c80a5ef619b1065f98a0f1fd69d4",
-   "bytes": 5196,
-   "tier": "T4",
-   "licence": "MIT",
-   "visibility": "public"
-  },
-  {
    "path": "rig.log",
    "sha256": "368fa8a68703ce245f94820d50a93f63e852845d456a106b7a2f9b445989c19f",
    "bytes": 1398,
@@ -210,11 +202,6 @@
    "location": "runs/receipts--colab--window13u-probe-xet-20261019/files/pin-result.json"
   },
   {
-   "sha256": "0526043b092cb892a18ddef1eb5ce12c28e3c80a5ef619b1065f98a0f1fd69d4",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13u-probe-xet-20261019/files/probe_xet_signal.py"
-  },
-  {
    "sha256": "368fa8a68703ce245f94820d50a93f63e852845d456a106b7a2f9b445989c19f",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13u-probe-xet-20261019/files/rig.log"
@@ -236,7 +223,7 @@
   }
  ],
  "private_files": {
-  "item-text": 1
+  "item-text": 2
  },
  "ingested": "2026-10-19",
  "rnd_commit": "03a98506c612182221d1813e0ceb9d7d44b1d6a6"

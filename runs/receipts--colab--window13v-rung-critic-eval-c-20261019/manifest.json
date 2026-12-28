@@ -31,6 +31,14 @@
    "visibility": "public"
   },
   {
+   "path": "card-values.json",
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "bytes": 11011,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
    "path": "job.log",
    "sha256": null,
    "bytes": 104273,
@@ -55,30 +63,6 @@
    "licence": null,
    "visibility": "private",
    "private_why": "identity"
-  },
-  {
-   "path": "out/critic-eval/s0/critic-eval.log",
-   "sha256": "c9ac0a6c0394b5fba86fa8728bd1cc1220ab01ea5862331cb0024a266ab3ee10",
-   "bytes": 6233,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
-   "path": "out/critic-eval/s1/critic-eval.log",
-   "sha256": "dae020cf2a9c382ab50914c5d224bec87a8ffba7deec2c654c8c2f4db64e5dc2",
-   "bytes": 6233,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
-   "path": "out/critic-eval/s2/critic-eval.log",
-   "sha256": "43b6c572761a57e355b3869825fb4d0adafdf106ce552639dee80cdeb2b15d17",
-   "bytes": 6234,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
   },
   {
    "path": "pin-result.json",
@@ -148,24 +132,14 @@
    "location": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/.fetch.out"
   },
   {
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "store": "rnd-data",
+   "location": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/card-values.json"
+  },
+  {
    "sha256": "213d456cd685a56034c8646713a37c951cfa361dfc05351e9cf4b6a4689add12",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/launch.out"
-  },
-  {
-   "sha256": "c9ac0a6c0394b5fba86fa8728bd1cc1220ab01ea5862331cb0024a266ab3ee10",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/out/critic-eval/s0/critic-eval.log"
-  },
-  {
-   "sha256": "dae020cf2a9c382ab50914c5d224bec87a8ffba7deec2c654c8c2f4db64e5dc2",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/out/critic-eval/s1/critic-eval.log"
-  },
-  {
-   "sha256": "43b6c572761a57e355b3869825fb4d0adafdf106ce552639dee80cdeb2b15d17",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/out/critic-eval/s2/critic-eval.log"
   },
   {
    "sha256": "a7ec94ec818122f5d0f75fc31703e0661b4755fe44ea874f87f5548a15e226f6",
@@ -189,7 +163,7 @@
   }
  ],
  "private_files": {
-  "item-text": 21
+  "item-text": 23
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

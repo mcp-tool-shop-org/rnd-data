@@ -5,10 +5,51 @@
  "source": "receipts/colab/window13s-rung-rescore-20261018",
  "models": [],
  "licence_note": "generating models not yet recorded for this run",
- "files": [],
- "copies": [],
+ "files": [
+  {
+   "path": "card-values.json",
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "bytes": 11011,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
+   "path": "smoke_window.sh",
+   "sha256": "fabc476066a13bf5d5102d0763f8083ccc8d01e1bb1d085653ca32a0d8b24b43",
+   "bytes": 20146,
+   "tier": "T4",
+   "licence": "MIT",
+   "visibility": "public"
+  },
+  {
+   "path": "vm_gate.py",
+   "sha256": "2c5a02b7de78929de12312d2dcb10ef11505a06a1bc38c5f29f699a5622858c0",
+   "bytes": 6116,
+   "tier": "T4",
+   "licence": "MIT",
+   "visibility": "public"
+  }
+ ],
+ "copies": [
+  {
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "store": "rnd-data",
+   "location": "runs/receipts--colab--window13s-rung-rescore-20261018/files/card-values.json"
+  },
+  {
+   "sha256": "fabc476066a13bf5d5102d0763f8083ccc8d01e1bb1d085653ca32a0d8b24b43",
+   "store": "rnd-data",
+   "location": "runs/receipts--colab--window13s-rung-rescore-20261018/files/smoke_window.sh"
+  },
+  {
+   "sha256": "2c5a02b7de78929de12312d2dcb10ef11505a06a1bc38c5f29f699a5622858c0",
+   "store": "rnd-data",
+   "location": "runs/receipts--colab--window13s-rung-rescore-20261018/files/vm_gate.py"
+  }
+ ],
  "private_files": {
-  "item-text": 27
+  "item-text": 24
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

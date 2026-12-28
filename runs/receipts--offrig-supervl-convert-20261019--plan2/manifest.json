@@ -23,14 +23,6 @@
    "visibility": "public"
   },
   {
-   "path": "outcome.json",
-   "sha256": "3c470d5d0c65c93a3cbde351f0606c6c2a9c9383a8bb9454e581ab130baa0889",
-   "bytes": 2298,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
    "path": "pin-result.json",
    "sha256": "a9f332428629a68cd357dd5c078efe85aa0849df9cb9402d107a33c7128e334c",
    "bytes": 943,
@@ -59,11 +51,6 @@
    "location": "runs/receipts--offrig-supervl-convert-20261019--plan2/files/job.log"
   },
   {
-   "sha256": "3c470d5d0c65c93a3cbde351f0606c6c2a9c9383a8bb9454e581ab130baa0889",
-   "store": "rnd-data",
-   "location": "runs/receipts--offrig-supervl-convert-20261019--plan2/files/outcome.json"
-  },
-  {
    "sha256": "a9f332428629a68cd357dd5c078efe85aa0849df9cb9402d107a33c7128e334c",
    "store": "rnd-data",
    "location": "runs/receipts--offrig-supervl-convert-20261019--plan2/files/pin-result.json"
@@ -75,7 +62,7 @@
   }
  ],
  "private_files": {
-  "unapproved": 1
+  "unapproved": 2
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

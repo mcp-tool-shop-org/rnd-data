@@ -39,14 +39,6 @@
    "visibility": "public"
   },
   {
-   "path": "job.log",
-   "sha256": "cc4da9111e1f593eb1d583766819f5049937d626247321e8018971067e0e3849",
-   "bytes": 8268,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
    "path": "launch.sh",
    "sha256": null,
    "bytes": 1132,
@@ -72,35 +64,11 @@
    "visibility": "public"
   },
   {
-   "path": "pin-result.json",
-   "sha256": "940c79005555c45556677d59739ccb2646b7688ea37e399ebd079e460da1509c",
-   "bytes": 7737,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
-   "path": "prestep_fit_tokenizer.py",
-   "sha256": "a250464ab9f11b0f2ba6b1d3679523bffbb4bdcb5af0944a41e314dedde18f24",
-   "bytes": 5895,
-   "tier": "T4",
-   "licence": "MIT",
-   "visibility": "public"
-  },
-  {
    "path": "rung_prestep_muse.py",
    "sha256": "229748a229fa8ad9c4724ba1b812e753c14405886db071775a52fc4f00ce202e",
    "bytes": 5126,
    "tier": "T4",
    "licence": "MIT",
-   "visibility": "public"
-  },
-  {
-   "path": "smoke-window.log",
-   "sha256": "9c50ab808fef5f9c2c1803b725c5ff7e4363620c3a98127b3a2aeb564d1e2cc6",
-   "bytes": 8627,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
    "visibility": "public"
   },
   {
@@ -144,11 +112,6 @@
    "location": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/gate.jsonl"
   },
   {
-   "sha256": "cc4da9111e1f593eb1d583766819f5049937d626247321e8018971067e0e3849",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/job.log"
-  },
-  {
    "sha256": "72736f7bb4dedf0dd3eec234e779d4b630c1a73c6f8baf891af19034c4dc33a0",
    "store": "rnd-data",
    "location": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/outcome.draft.json"
@@ -159,28 +122,13 @@
    "location": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/outcome.json"
   },
   {
-   "sha256": "940c79005555c45556677d59739ccb2646b7688ea37e399ebd079e460da1509c",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/pin-result.json"
-  },
-  {
-   "sha256": "a250464ab9f11b0f2ba6b1d3679523bffbb4bdcb5af0944a41e314dedde18f24",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/prestep_fit_tokenizer.py"
-  },
-  {
    "sha256": "229748a229fa8ad9c4724ba1b812e753c14405886db071775a52fc4f00ce202e",
    "store": "rnd-data",
    "location": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/rung_prestep_muse.py"
-  },
-  {
-   "sha256": "9c50ab808fef5f9c2c1803b725c5ff7e4363620c3a98127b3a2aeb564d1e2cc6",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/smoke-window.log"
   }
  ],
  "private_files": {
-  "unapproved": 1
+  "unapproved": 5
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

@@ -39,6 +39,14 @@
    "visibility": "public"
   },
   {
+   "path": "card-values.json",
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "bytes": 11011,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
    "path": "job.log",
    "sha256": null,
    "bytes": 70509,
@@ -63,22 +71,6 @@
    "licence": null,
    "visibility": "private",
    "private_why": "identity"
-  },
-  {
-   "path": "out/critic-eval/s0/critic-eval.log",
-   "sha256": "e50dfae15061a4e4290d2f51a4fa989d0826fa46ebc00f805bd471236ebbc3e7",
-   "bytes": 6233,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
-   "path": "out/critic-eval/s1/critic-eval.log",
-   "sha256": "8374425e32b76e659b7c72f6b932d0a1a2a07d31b03dd4effada18843593f20a",
-   "bytes": 6233,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
   },
   {
    "path": "pin-result.json",
@@ -153,19 +145,14 @@
    "location": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/README.md"
   },
   {
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "store": "rnd-data",
+   "location": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/card-values.json"
+  },
+  {
    "sha256": "150253d18f5bf90f73418548e5d93cebf4ab440c28df611744f97d29d29dda70",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/launch.out"
-  },
-  {
-   "sha256": "e50dfae15061a4e4290d2f51a4fa989d0826fa46ebc00f805bd471236ebbc3e7",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/out/critic-eval/s0/critic-eval.log"
-  },
-  {
-   "sha256": "8374425e32b76e659b7c72f6b932d0a1a2a07d31b03dd4effada18843593f20a",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/out/critic-eval/s1/critic-eval.log"
   },
   {
    "sha256": "2eb7b19bb1bad99015311dd575829fa3775718601d6765dbf2da6ae1005f2768",
@@ -189,7 +176,7 @@
   }
  ],
  "private_files": {
-  "item-text": 52
+  "item-text": 53
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

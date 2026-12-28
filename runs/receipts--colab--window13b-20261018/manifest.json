@@ -39,14 +39,6 @@
    "visibility": "public"
   },
   {
-   "path": "launch.sh",
-   "sha256": "079989cb1e4fc343444f40cc8f64f3706967efdcbadcc201dbf487feb22a8e2d",
-   "bytes": 2022,
-   "tier": "T4",
-   "licence": "MIT",
-   "visibility": "public"
-  },
-  {
    "path": "outcome.json",
    "sha256": "9c222bbaff109fd9c4c9726abe15b773da7cc3e799cab15dd0b7f25b72796a53",
    "bytes": 280,
@@ -149,11 +141,6 @@
    "location": "runs/receipts--colab--window13b-20261018/files/card-values.json"
   },
   {
-   "sha256": "079989cb1e4fc343444f40cc8f64f3706967efdcbadcc201dbf487feb22a8e2d",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13b-20261018/files/launch.sh"
-  },
-  {
    "sha256": "9c222bbaff109fd9c4c9726abe15b773da7cc3e799cab15dd0b7f25b72796a53",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13b-20261018/files/outcome.json"
@@ -205,7 +192,7 @@
   }
  ],
  "private_files": {
-  "item-text": 8
+  "item-text": 9
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

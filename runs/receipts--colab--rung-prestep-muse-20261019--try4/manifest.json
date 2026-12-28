@@ -39,14 +39,6 @@
    "visibility": "public"
   },
   {
-   "path": "job.log",
-   "sha256": "df45b7818d272a5d5eebc574b029a9d7e972c9d20071da348f97f218877aaf0f",
-   "bytes": 8171,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
    "path": "outcome.draft.json",
    "sha256": "3012653163b87bd745eebe4528e858ee4f1651d1c7f3d57fd49a225d44ab6cff",
    "bytes": 174,
@@ -58,22 +50,6 @@
    "path": "outcome.json",
    "sha256": "cab5291a4593d6bf6eed9ad04de5f00e8ea10ac418a0a943cb30b79ee60c51ea",
    "bytes": 400,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
-   "path": "pin-result.json",
-   "sha256": "84893771794ba007c16f6dba2ac29e47ab92f4f6bd9730598bd9ae0591459eb0",
-   "bytes": 7639,
-   "tier": "T4",
-   "licence": "CC-BY-4.0",
-   "visibility": "public"
-  },
-  {
-   "path": "smoke-window.log",
-   "sha256": "c11ad4534b508a73f7a5a05ad241707602120dd8952880863aeb7c498640447e",
-   "bytes": 8530,
    "tier": "T4",
    "licence": "CC-BY-4.0",
    "visibility": "public"
@@ -119,11 +95,6 @@
    "location": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/gate.jsonl"
   },
   {
-   "sha256": "df45b7818d272a5d5eebc574b029a9d7e972c9d20071da348f97f218877aaf0f",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/job.log"
-  },
-  {
    "sha256": "3012653163b87bd745eebe4528e858ee4f1651d1c7f3d57fd49a225d44ab6cff",
    "store": "rnd-data",
    "location": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/outcome.draft.json"
@@ -132,20 +103,10 @@
    "sha256": "cab5291a4593d6bf6eed9ad04de5f00e8ea10ac418a0a943cb30b79ee60c51ea",
    "store": "rnd-data",
    "location": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/outcome.json"
-  },
-  {
-   "sha256": "84893771794ba007c16f6dba2ac29e47ab92f4f6bd9730598bd9ae0591459eb0",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/pin-result.json"
-  },
-  {
-   "sha256": "c11ad4534b508a73f7a5a05ad241707602120dd8952880863aeb7c498640447e",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/smoke-window.log"
   }
  ],
  "private_files": {
-  "unapproved": 1
+  "unapproved": 4
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

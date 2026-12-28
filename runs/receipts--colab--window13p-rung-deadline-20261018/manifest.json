@@ -55,14 +55,6 @@
    "visibility": "public"
   },
   {
-   "path": "launch.sh",
-   "sha256": "0caa9cf14824357477e85538b27be873dc005f3bfefb7065baf64c7af5b88d91",
-   "bytes": 2608,
-   "tier": "T4",
-   "licence": "MIT",
-   "visibility": "public"
-  },
-  {
    "path": "mock_job.py",
    "sha256": "98f73e3c69a72014afcf11017d9b0db14cc81a2e83723f4912caeeb13142eaa8",
    "bytes": 7378,
@@ -159,11 +151,6 @@
    "location": "runs/receipts--colab--window13p-rung-deadline-20261018/files/launch.out"
   },
   {
-   "sha256": "0caa9cf14824357477e85538b27be873dc005f3bfefb7065baf64c7af5b88d91",
-   "store": "rnd-data",
-   "location": "runs/receipts--colab--window13p-rung-deadline-20261018/files/launch.sh"
-  },
-  {
    "sha256": "98f73e3c69a72014afcf11017d9b0db14cc81a2e83723f4912caeeb13142eaa8",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13p-rung-deadline-20261018/files/mock_job.py"
@@ -205,7 +192,7 @@
   }
  ],
  "private_files": {
-  "item-text": 7
+  "item-text": 8
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"
