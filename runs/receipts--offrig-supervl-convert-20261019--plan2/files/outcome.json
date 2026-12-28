@@ -49,7 +49,7 @@
  },
  "tokenizer_hf": {
   "file": "tokenizer_hf-super-vl.json",
-  "sha256": "578793a973ac163baa30e6b96eba5a7e3b60c839eb8f39c8f5a668e3f5242138",
+  "sha256": "<redacted-private-sha256>",
   "strings": 50,
   "transformers": "5.20.1",
   "note": "recorded after the run; the conversion's tokenizer_check never ran"

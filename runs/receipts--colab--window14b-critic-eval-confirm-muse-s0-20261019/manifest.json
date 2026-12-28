@@ -31,6 +31,14 @@
    "visibility": "public"
   },
   {
+   "path": "card-values.json",
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "bytes": 11011,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
    "path": "job.log",
    "sha256": null,
    "bytes": 75585,
@@ -66,8 +74,8 @@
   },
   {
    "path": "out/critic-eval/s0/critic-eval.log",
-   "sha256": "09fa4d7c934e77ea9f83c0d444ef0b2c47207f49d8a96fbf0a3cd5d0747b5038",
-   "bytes": 1705,
+   "sha256": "423712803c1a0308524439b359a816eb40a826820c3c433536b109e8d56e1c31",
+   "bytes": 1666,
    "tier": "T4",
    "licence": "CC-BY-4.0",
    "visibility": "public"
@@ -165,6 +173,36 @@
  ],
  "copies": [
   {
+   "sha256": "0746213cc44db5388bae3827fee0fab0defcb5ceb2983d8614c9ddf3b364a2b2",
+   "store": "d",
+   "location": "blobs/07/0746213cc44db5388bae3827fee0fab0defcb5ceb2983d8614c9ddf3b364a2b2"
+  },
+  {
+   "sha256": "1325ab9fb19e58aaf882c9be839e11c7e05d4f9bb6fa3d69fe7e552e26d59ca8",
+   "store": "d",
+   "location": "blobs/13/1325ab9fb19e58aaf882c9be839e11c7e05d4f9bb6fa3d69fe7e552e26d59ca8"
+  },
+  {
+   "sha256": "57797381332d24aee754d1cf6e34316ba673b0e276fffe11e372cda6fd271036",
+   "store": "d",
+   "location": "blobs/57/57797381332d24aee754d1cf6e34316ba673b0e276fffe11e372cda6fd271036"
+  },
+  {
+   "sha256": "6ed55a51749cd0874721972695f1a48858b028113b8572236c335179d90dd439",
+   "store": "d",
+   "location": "blobs/6e/6ed55a51749cd0874721972695f1a48858b028113b8572236c335179d90dd439"
+  },
+  {
+   "sha256": "78b51dbe9cb1dd574cffbbb8f4d3582624a96d3d0a06a6a5b462c0c20d8e4ece",
+   "store": "d",
+   "location": "blobs/78/78b51dbe9cb1dd574cffbbb8f4d3582624a96d3d0a06a6a5b462c0c20d8e4ece"
+  },
+  {
+   "sha256": "b35cb0bb3d0a5c28d31d5b4cd88c1068e72d8ad0571d8d87b3fdcf3adf4a0729",
+   "store": "d",
+   "location": "blobs/b3/b35cb0bb3d0a5c28d31d5b4cd88c1068e72d8ad0571d8d87b3fdcf3adf4a0729"
+  },
+  {
    "sha256": "bac650d34a7638bb0aeb5342646d24e3b9ad6b44c9b383621faa482b990a367d",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/.end"
@@ -180,17 +218,17 @@
    "location": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/.fetch.out"
   },
   {
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "store": "rnd-data",
+   "location": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/card-values.json"
+  },
+  {
    "sha256": "4e01bb8412c367ff14e8bf8c0dd4032d2c45c6559597f6e9f8a730ab8686ebaf",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/launch.out"
   },
   {
-   "sha256": "6ed55a51749cd0874721972695f1a48858b028113b8572236c335179d90dd439",
-   "store": "d",
-   "location": "blobs/6e/6ed55a51749cd0874721972695f1a48858b028113b8572236c335179d90dd439"
-  },
-  {
-   "sha256": "09fa4d7c934e77ea9f83c0d444ef0b2c47207f49d8a96fbf0a3cd5d0747b5038",
+   "sha256": "423712803c1a0308524439b359a816eb40a826820c3c433536b109e8d56e1c31",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/out/critic-eval/s0/critic-eval.log"
   },
@@ -210,38 +248,13 @@
    "location": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/status.log"
   },
   {
-   "sha256": "b35cb0bb3d0a5c28d31d5b4cd88c1068e72d8ad0571d8d87b3fdcf3adf4a0729",
-   "store": "d",
-   "location": "blobs/b3/b35cb0bb3d0a5c28d31d5b4cd88c1068e72d8ad0571d8d87b3fdcf3adf4a0729"
-  },
-  {
-   "sha256": "0746213cc44db5388bae3827fee0fab0defcb5ceb2983d8614c9ddf3b364a2b2",
-   "store": "d",
-   "location": "blobs/07/0746213cc44db5388bae3827fee0fab0defcb5ceb2983d8614c9ddf3b364a2b2"
-  },
-  {
-   "sha256": "78b51dbe9cb1dd574cffbbb8f4d3582624a96d3d0a06a6a5b462c0c20d8e4ece",
-   "store": "d",
-   "location": "blobs/78/78b51dbe9cb1dd574cffbbb8f4d3582624a96d3d0a06a6a5b462c0c20d8e4ece"
-  },
-  {
-   "sha256": "57797381332d24aee754d1cf6e34316ba673b0e276fffe11e372cda6fd271036",
-   "store": "d",
-   "location": "blobs/57/57797381332d24aee754d1cf6e34316ba673b0e276fffe11e372cda6fd271036"
-  },
-  {
-   "sha256": "1325ab9fb19e58aaf882c9be839e11c7e05d4f9bb6fa3d69fe7e552e26d59ca8",
-   "store": "d",
-   "location": "blobs/13/1325ab9fb19e58aaf882c9be839e11c7e05d4f9bb6fa3d69fe7e552e26d59ca8"
-  },
-  {
    "sha256": "2c5a02b7de78929de12312d2dcb10ef11505a06a1bc38c5f29f699a5622858c0",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/vm_gate.py"
   }
  ],
  "private_files": {
-  "item-text": 12
+  "item-text": 11
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

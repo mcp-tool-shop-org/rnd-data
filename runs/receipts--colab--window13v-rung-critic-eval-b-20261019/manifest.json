@@ -31,6 +31,14 @@
    "visibility": "public"
   },
   {
+   "path": "card-values.json",
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "bytes": 11011,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
    "path": "job.log",
    "sha256": null,
    "bytes": 96537,
@@ -58,16 +66,16 @@
   },
   {
    "path": "out/critic-eval/s0/critic-eval.log",
-   "sha256": "c9ac0a6c0394b5fba86fa8728bd1cc1220ab01ea5862331cb0024a266ab3ee10",
-   "bytes": 6233,
+   "sha256": "03e038116fc39b9041c225d4acae275c02314b334c634cc37dff4f69c75354ed",
+   "bytes": 6194,
    "tier": "T4",
    "licence": "CC-BY-4.0",
    "visibility": "public"
   },
   {
    "path": "out/critic-eval/s1/critic-eval.log",
-   "sha256": "dae020cf2a9c382ab50914c5d224bec87a8ffba7deec2c654c8c2f4db64e5dc2",
-   "bytes": 6233,
+   "sha256": "2b0808cae8d9531ed9b2f1cc8814f54f2b8de9c91ec1f40cf61500d16be518c4",
+   "bytes": 6194,
    "tier": "T4",
    "licence": "CC-BY-4.0",
    "visibility": "public"
@@ -140,17 +148,22 @@
    "location": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/.fetch.out"
   },
   {
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "store": "rnd-data",
+   "location": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/card-values.json"
+  },
+  {
    "sha256": "9ce4c42a6cef3e6b3a9c03efb76ea31b0e2af0639ecd7fe03c943cd3167742b6",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/launch.out"
   },
   {
-   "sha256": "c9ac0a6c0394b5fba86fa8728bd1cc1220ab01ea5862331cb0024a266ab3ee10",
+   "sha256": "03e038116fc39b9041c225d4acae275c02314b334c634cc37dff4f69c75354ed",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/out/critic-eval/s0/critic-eval.log"
   },
   {
-   "sha256": "dae020cf2a9c382ab50914c5d224bec87a8ffba7deec2c654c8c2f4db64e5dc2",
+   "sha256": "2b0808cae8d9531ed9b2f1cc8814f54f2b8de9c91ec1f40cf61500d16be518c4",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/out/critic-eval/s1/critic-eval.log"
   },
@@ -176,7 +189,7 @@
   }
  ],
  "private_files": {
-  "item-text": 20
+  "item-text": 19
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

@@ -1,20 +1,20 @@
 # rnd-data: how it works
 
-Mapped at 2026-12-26 from commit 1cc3f3d by Atlas 1.28.0.
+Mapped at 2026-12-28 from commit 956624b by Atlas 1.28.0.
 
 ## What this is
 
 The raw data behind the studio's research: every run's receipts and outputs, with a manifest per run (rnd-data-run/v1) that pins each file by SHA-256, plus its MIT read-only Python package under src/. (written by a person)
 
-7 parts, in shell (79 files), Python (73 files), CSS (2 files), TypeScript (2 files), Astro (1 file), JavaScript (1 file) and Rust (1 file). Work enters through 5 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.
+7 parts, in shell (81 files), Python (75 files), CSS (2 files), TypeScript (2 files), Astro (1 file), JavaScript (1 file) and Rust (1 file). Work enters through 5 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.
 
-## What changed since 2026-12-26 (cc6a20b)
+## What changed since 2026-12-26 (1cc3f3d)
 
-- README.md is now also read by runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json.
-- runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/ is now read by runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json.
-- runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/README.md is now read by runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json.
-- And 1 more new writer or reader of a place.
-- 3 files added, across 1 part.
+- runs/receipts--colab--window13s-rung-rescore-20261018/files/ is now read by runs/receipts--colab--window13s-rung-rescore-20261018/manifest.json.
+- runs/receipts--colab--window13s-rung-rescore-20261018/files/card-values.json is now read by runs/receipts--colab--window13s-rung-rescore-20261018/manifest.json.
+- runs/receipts--colab--window13s-rung-rescore-20261018/files/smoke_window.sh is now read by runs/receipts--colab--window13s-rung-rescore-20261018/manifest.json.
+- And 12 more new writers and readers of places.
+- 13 files added, 6 removed and 71 changed content, across 1 part.
 
 ## What comes in
 

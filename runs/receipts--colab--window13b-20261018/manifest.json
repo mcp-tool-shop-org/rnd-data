@@ -40,8 +40,8 @@
   },
   {
    "path": "launch.sh",
-   "sha256": "079989cb1e4fc343444f40cc8f64f3706967efdcbadcc201dbf487feb22a8e2d",
-   "bytes": 2022,
+   "sha256": "47cebffa53b8134ff8bdb0b5d031d9e8ef2ff5129050f2fe39d8bcf5db8deaa7",
+   "bytes": 1905,
    "tier": "T4",
    "licence": "MIT",
    "visibility": "public"
@@ -149,7 +149,7 @@
    "location": "runs/receipts--colab--window13b-20261018/files/card-values.json"
   },
   {
-   "sha256": "079989cb1e4fc343444f40cc8f64f3706967efdcbadcc201dbf487feb22a8e2d",
+   "sha256": "47cebffa53b8134ff8bdb0b5d031d9e8ef2ff5129050f2fe39d8bcf5db8deaa7",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13b-20261018/files/launch.sh"
   },

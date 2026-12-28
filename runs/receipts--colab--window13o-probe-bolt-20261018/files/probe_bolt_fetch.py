@@ -13,7 +13,7 @@ import sys
 import time
 from pathlib import Path
 
-EXPECT_PIN_WINDOW_SHA256 = "dc204e1922afd9cb11ec7e437348b478c0e90f3b1c79de47f341c7c96e8f091b"
+EXPECT_PIN_WINDOW_SHA256 = "<redacted-private-sha256>"
 CONTENT = Path("/content")
 WORK = CONTENT / "pin"
 WORK.mkdir(parents=True, exist_ok=True)

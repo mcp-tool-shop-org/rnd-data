@@ -26,7 +26,7 @@ import pin_window as pw  # noqa: E402
 
 NAME = os.environ.get("PRESTEP_NAME", "nemotron-3.5-super-vl-120b-a12b")
 IDS = Path(os.environ.get("PRESTEP_IDS", "/workspace/job/content/tokenizer_hf-super-vl.json"))
-IDS_SHA = os.environ.get("PRESTEP_IDS_SHA", "578793a973ac163baa30e6b96eba5a7e3b60c839eb8f39c8f5a668e3f5242138")
+IDS_SHA = os.environ.get("PRESTEP_IDS_SHA", "<redacted-private-sha256>")
 WANT_CTX = int(os.environ.get("PRESTEP_WANT_CTX") or pw.CRITIC_CTX)
 out: dict = {"name": NAME, "want_ctx": WANT_CTX, "tamper": os.environ.get("PRESTEP_TAMPER") == "1"}
 proc = log_fh = None
