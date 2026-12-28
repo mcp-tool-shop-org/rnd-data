@@ -233,6 +233,7 @@ def validate_document(data: Any) -> list[str]:
                     continue
                 cloc = copy.get("location")
                 where_loc = f"copies[{idx}].location"
+                loc_safe = True
                 if isinstance(cloc, str) and not is_safe_rel_posix_path(cloc):
                     msg = (
                         f"{where_loc}: unsafe path "
@@ -240,24 +241,34 @@ def validate_document(data: Any) -> list[str]:
                     )
                     if msg not in problems:
                         problems.append(msg)
-                    continue
+                    loc_safe = False
 
                 cstore = copy.get("store")
                 csha = copy.get("sha256")
-                if cstore == "rnd-data-private":
+                if isinstance(csha, str) and len(csha) == 64 and csha not in paths_by_sha:
+                    problems.append(
+                        f"copies[{idx}].sha256: copy sha256 is not declared on any "
+                        "public file entry in this manifest"
+                    )
+
+                if not isinstance(cstore, str):
+                    continue
+
+                norm_store = cstore.strip().lower()
+                if not norm_store:
+                    msg = f"copies[{idx}].store: must be a non-empty string"
+                    if msg not in problems:
+                        problems.append(msg)
+                elif norm_store == "rnd-data-private":
                     problems.append(f"copies[{idx}].store: public manifest must not name private store")
+                elif not loc_safe:
+                    continue
                 elif cstore == "d":
-                    if isinstance(csha, str) and len(csha) == 64:
-                        if cloc != f"blobs/{csha[:2]}/{csha}":
-                            problems.append(
-                                f"{where_loc}: store 'd' copy location must be "
-                                "blobs/<sha256[0:2]>/<sha256> for its sha256"
-                            )
-                        if csha not in paths_by_sha:
-                            problems.append(
-                                f"copies[{idx}].sha256: copy sha256 is not declared on any "
-                                "public file entry in this manifest"
-                            )
+                    if isinstance(csha, str) and len(csha) == 64 and cloc != f"blobs/{csha[:2]}/{csha}":
+                        problems.append(
+                            f"{where_loc}: store 'd' copy location must be "
+                            "blobs/<sha256[0:2]>/<sha256> for its sha256"
+                        )
                 elif cstore == "rnd-data":
                     allowed_locs = (
                         {f"runs/{run_id}/files/{p}" for p in paths_by_sha.get(csha, set())}
@@ -268,6 +279,12 @@ def validate_document(data: Any) -> list[str]:
                         problems.append(
                             f"{where_loc}: store 'rnd-data' copy location must be "
                             "runs/<id>/files/<path> for a public entry with this sha256"
+                        )
+                else:
+                    if isinstance(csha, str) and len(csha) == 64 and cloc != f"blobs/{csha[:2]}/{csha}":
+                        problems.append(
+                            f"{where_loc}: blob store copy location must be "
+                            "blobs/<sha256[0:2]>/<sha256> for its sha256"
                         )
 
     return problems
