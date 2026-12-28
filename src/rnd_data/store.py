@@ -2,16 +2,17 @@
 
 from __future__ import annotations
 
-import json
 import os
 import re
 from collections.abc import Mapping
+from copy import deepcopy
 from pathlib import Path
 from typing import Any
 
 from .schema import (
     RUN_SCHEMA,
     STORE_SCHEMA,
+    load_and_validate_file,
     load_schemas,
     validate_document,
     validate_file,
@@ -97,10 +98,12 @@ class Store:
     ) -> None:
         self.root = resolve_root(root, env=env, cwd=cwd)
         self._store_data = self._load_store_json()
+        self._manifest_cache: dict[str, dict[str, Any]] = {}
+        self._manifest_ids_cache: tuple[str, ...] | None = None
 
     def _load_store_json(self) -> dict[str, Any]:
         store_path = self.root / "store.json"
-        schema_id, problems = validate_file(store_path)
+        schema_id, problems, data = load_and_validate_file(store_path)
         if problems or schema_id != STORE_SCHEMA:
             detail = "; ".join(problems) if problems else f"expected schema {STORE_SCHEMA!r}"
             raise RndDataError(
@@ -109,21 +112,28 @@ class Store:
                 "run `rnd-data schema --check store.json` to inspect every problem",
                 exit_code=1,
             )
-        return json.loads(store_path.read_text(encoding="utf-8"))
+        return data
 
     def store_manifest(self) -> dict[str, Any]:
         """Return a copy of the validated `store.json` document."""
-        return dict(self._store_data)
+        return deepcopy(self._store_data)
+
+    def _manifest_ids(self) -> tuple[str, ...]:
+        if self._manifest_ids_cache is None:
+            runs_dir = self.root / "runs"
+            if not runs_dir.is_dir():
+                self._manifest_ids_cache = ()
+            else:
+                self._manifest_ids_cache = tuple(
+                    sorted(p.parent.name for p in runs_dir.glob("*/manifest.json") if p.is_file())
+                )
+        return self._manifest_ids_cache
 
     def manifest_ids(self) -> list[str]:
         """Return the sorted list of manifest directory names under `runs/`."""
-        runs_dir = self.root / "runs"
-        if not runs_dir.is_dir():
-            return []
-        return sorted(p.parent.name for p in runs_dir.glob("*/manifest.json") if p.is_file())
+        return list(self._manifest_ids())
 
-    def manifest(self, run_id: str) -> dict[str, Any]:
-        """Load and validate one run or collection manifest (`runs/<id>/manifest.json`)."""
+    def _load_manifest(self, run_id: str) -> dict[str, Any]:
         if not isinstance(run_id, str) or not _SAFE_RUN_ID_RE.match(run_id) or ".." in run_id:
             raise RndDataError(
                 "BAD_RUN_ID",
@@ -131,6 +141,9 @@ class Store:
                 "run `rnd-data ls` to see valid run and collection ids",
                 exit_code=2,
             )
+        cached = self._manifest_cache.get(run_id)
+        if cached is not None:
+            return cached
         mpath = self.root / "runs" / run_id / "manifest.json"
         if not mpath.is_file():
             raise RndDataError(
@@ -139,7 +152,7 @@ class Store:
                 "run `rnd-data ls` to list available run and collection ids",
                 exit_code=1,
             )
-        schema_id, problems = validate_file(mpath)
+        schema_id, problems, data = load_and_validate_file(mpath)
         if problems or schema_id != RUN_SCHEMA:
             detail = "; ".join(problems) if problems else f"expected schema {RUN_SCHEMA!r}"
             raise RndDataError(
@@ -148,7 +161,6 @@ class Store:
                 f"run `rnd-data schema --check runs/{run_id}/manifest.json` to inspect every problem",
                 exit_code=1,
             )
-        data = json.loads(mpath.read_text(encoding="utf-8"))
         if data.get("id") != run_id:
             raise RndDataError(
                 "MANIFEST_ID_MISMATCH",
@@ -156,13 +168,18 @@ class Store:
                 "the manifest's id must match its directory under runs/",
                 exit_code=1,
             )
+        self._manifest_cache[run_id] = data
         return data
+
+    def manifest(self, run_id: str) -> dict[str, Any]:
+        """Load and validate one run or collection manifest (`runs/<id>/manifest.json`)."""
+        return deepcopy(self._load_manifest(run_id))
 
     def licence_identifiers(self) -> list[str]:
         """Return sorted unique leading licence identifiers present across all public entries."""
         ids: set[str] = set()
-        for rid in self.manifest_ids():
-            m = self.manifest(rid)
+        for rid in self._manifest_ids():
+            m = self._load_manifest(rid)
             for entry in m.get("files", ()):
                 if entry.get("visibility") == "public" and entry.get("licence"):
                     ids.add(leading_licence_id(entry["licence"]))
@@ -185,8 +202,8 @@ class Store:
             )
 
         rows: list[dict[str, Any]] = []
-        for rid in self.manifest_ids():
-            m = self.manifest(rid)
+        for rid in self._manifest_ids():
+            m = self._load_manifest(rid)
             mkind = m.get("kind")
             msource = m.get("source", "")
             files = m.get("files", ())
@@ -247,8 +264,8 @@ class Store:
         by_sha: dict[str, dict[str, Any]] = {}
         matched_shas: set[str] = set()
 
-        for rid in self.manifest_ids():
-            m = self.manifest(rid)
+        for rid in self._manifest_ids():
+            m = self._load_manifest(rid)
             public_shas_in_manifest: set[str] = set()
             for entry in m.get("files", ()):
                 if entry.get("visibility") != "public":
