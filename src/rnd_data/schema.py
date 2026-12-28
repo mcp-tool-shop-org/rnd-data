@@ -244,7 +244,10 @@ def validate_document(data: Any) -> list[str]:
 
                 cstore = copy.get("store")
                 csha = copy.get("sha256")
+                enum_msg = f"copies[{idx}].store: must be one of 'rnd-data', 'd'"
                 if cstore == "rnd-data-private":
+                    if enum_msg in problems:
+                        problems.remove(enum_msg)
                     problems.append(f"copies[{idx}].store: public manifest must not name private store")
                 elif cstore == "d":
                     if isinstance(csha, str) and len(csha) == 64:
@@ -269,6 +272,9 @@ def validate_document(data: Any) -> list[str]:
                             f"{where_loc}: store 'rnd-data' copy location must be "
                             "runs/<id>/files/<path> for a public entry with this sha256"
                         )
+                else:
+                    if isinstance(cstore, str) and enum_msg not in problems:
+                        problems.append(enum_msg)
 
     return problems
 

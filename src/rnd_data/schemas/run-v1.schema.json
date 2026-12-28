@@ -254,7 +254,11 @@
     },
     "store": {
      "type": "string",
-     "minLength": 1
+     "minLength": 1,
+     "enum": [
+      "rnd-data",
+      "d"
+     ]
     },
     "location": {
      "type": "string",
