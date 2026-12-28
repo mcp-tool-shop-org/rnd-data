@@ -603,6 +603,72 @@ def test_seeded_path_and_copy_location_rules(tmp_path: Path) -> None:
     probs_out = validate_document(m_outside_run)
     assert any("store 'rnd-data' copy location must be runs/<id>/files/<path>" in p for p in probs_out)
 
+    # Refused: unknown/other blob store with an undeclared sha256 (must not echo sha256 or location)
+    secret_sha = "cafebabe" * 8
+    secret_loc = f"blobs/{secret_sha[:2]}/{secret_sha}"
+    m_other_undeclared = make_run_manifest(
+        "run-other-undeclared",
+        copies=[{"sha256": secret_sha, "store": "hf-blobs", "location": secret_loc}],
+    )
+    probs_other_sha = validate_document(m_other_undeclared)
+    assert any("copy sha256 is not declared on any public file entry" in p for p in probs_other_sha)
+    assert secret_sha not in " ".join(probs_other_sha)
+    assert secret_loc not in " ".join(probs_other_sha)
+
+    bad_other_sha_file = tmp_path / "bad_other_undeclared.json"
+    bad_other_sha_file.write_text(json.dumps(m_other_undeclared), encoding="utf-8")
+    code, out, err = run_cli("schema", "--check", str(bad_other_sha_file))
+    assert code == 1
+    assert secret_sha not in out
+    assert secret_sha not in err
+    assert secret_loc not in out
+    assert secret_loc not in err
+    assert "error: SCHEMA_INVALID:" in err
+
+    # Refused: unknown/other blob store with a declared sha256 but non-blob location (must not echo sha256 or location)
+    bad_other_loc = "custom/secret/path.bin"
+    m_other_bad_loc = make_run_manifest(
+        "run-other-bad-loc",
+        copies=[{"sha256": SHA_A, "store": "store-blobs", "location": bad_other_loc}],
+    )
+    probs_other_loc = validate_document(m_other_bad_loc)
+    assert any("blob store copy location must be blobs/<sha256[0:2]>/<sha256>" in p for p in probs_other_loc)
+    assert SHA_A not in " ".join(probs_other_loc)
+    assert bad_other_loc not in " ".join(probs_other_loc)
+
+    bad_other_loc_file = tmp_path / "bad_other_loc.json"
+    bad_other_loc_file.write_text(json.dumps(m_other_bad_loc), encoding="utf-8")
+    code, out, err = run_cli("schema", "--check", str(bad_other_loc_file))
+    assert code == 1
+    assert SHA_A not in out
+    assert SHA_A not in err
+    assert bad_other_loc not in out
+    assert bad_other_loc not in err
+    assert "error: SCHEMA_INVALID:" in err
+
+    # Accepted: another public blob store with a declared sha256 and valid content-addressed blob location
+    m_other_ok = make_run_manifest(
+        "run-other-ok",
+        copies=[{"sha256": SHA_A, "store": "store-blobs", "location": blob_rel(SHA_A)}],
+    )
+    assert validate_document(m_other_ok) == []
+
+    # Refused: private store variants (case/whitespace) and whitespace-only store names
+    for priv_variant in ("RND-DATA-PRIVATE", " rnd-data-private ", "Rnd-Data-Private"):
+        m_priv_var = make_run_manifest(
+            "run-priv-variant",
+            copies=[{"sha256": SHA_A, "store": priv_variant, "location": blob_rel(SHA_A)}],
+        )
+        probs_priv_var = validate_document(m_priv_var)
+        assert any("private store" in p for p in probs_priv_var), f"expected refusal for {priv_variant!r}"
+
+    m_ws_store = make_run_manifest(
+        "run-ws-store",
+        copies=[{"sha256": SHA_A, "store": "   ", "location": blob_rel(SHA_A)}],
+    )
+    probs_ws = validate_document(m_ws_store)
+    assert any("copies[0].store: must be a non-empty string" in p for p in probs_ws)
+
     # Accepted: one run holding two identical files (same sha256, two different paths and two copies)
     m_dup = make_run_manifest(
         "run-dup-files",
