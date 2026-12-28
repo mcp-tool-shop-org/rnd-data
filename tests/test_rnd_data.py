@@ -7,6 +7,7 @@ import copy
 import io
 import json
 import os
+import runpy
 import shutil
 import subprocess
 import sys
@@ -517,12 +518,50 @@ def test_seeded_bad_manifests_are_refused(tmp_path: Path) -> None:
     }
     assert validate_document(s_attr) == []
 
-    # 10. Copy naming private store is refused
+    # 10. Copy naming private store is refused with a single private-store error
     m_priv_copy = make_run_manifest(
         "run-priv-copy",
         copies=[{"sha256": SHA_A, "store": "rnd-data-private", "location": "runs/run-priv-copy/files/outcome.json"}],
     )
-    assert any("private store" in p for p in validate_document(m_priv_copy))
+    probs_priv_copy = validate_document(m_priv_copy)
+    assert any("private store" in p for p in probs_priv_copy)
+    assert len([p for p in probs_priv_copy if p.startswith("copies[0].store:")]) == 1
+
+    # 11. Private entry with a non-null licence is refused
+    m_priv_lic = make_run_manifest(
+        "run-priv-lic",
+        files=[
+            {
+                "path": "window.log",
+                "sha256": None,
+                "bytes": 10,
+                "tier": "T4",
+                "licence": LIC_CC,
+                "visibility": "private",
+                "private_why": "identity",
+            }
+        ],
+        copies=[],
+    )
+    probs_priv_lic = validate_document(m_priv_lic)
+    assert any("private entry must have null licence" in p for p in probs_priv_lic)
+
+    # 12. Strings below minLength are refused
+    m_empty_source = make_run_manifest("run-empty-source", source="")
+    probs_min_len = validate_document(m_empty_source)
+    assert any("source: must be a non-empty string" in p for p in probs_min_len)
+
+    # 13. Arrays below minItems are refused
+    s_empty_root_from = make_store_json()
+    s_empty_root_from["stores"]["store-blobs"]["root_from"] = []
+    probs_min_items = validate_document(s_empty_root_from)
+    assert any("must contain at least 1 item(s)" in p for p in probs_min_items)
+
+    # 14. Unknown keys under additionalProperties: false are refused
+    m_extra_key = make_run_manifest("run-extra-key")
+    m_extra_key["unexpected_field"] = "value"
+    probs_extra_key = validate_document(m_extra_key)
+    assert any("unknown key 'unexpected_field'" in p for p in probs_extra_key)
 
 
 def test_seeded_path_and_copy_location_rules(tmp_path: Path) -> None:
@@ -594,6 +633,14 @@ def test_seeded_path_and_copy_location_rules(tmp_path: Path) -> None:
     )
     probs_d = validate_document(m_bad_d_copy)
     assert any("store 'd' copy location must be blobs/<sha256[0:2]>/<sha256>" in p for p in probs_d)
+
+    # Refused: a `d` copy whose sha256 is not declared on any public file entry
+    m_undeclared_d_copy = make_run_manifest(
+        "run-undeclared-d-copy",
+        copies=[{"sha256": SHA_B, "store": "d", "location": blob_rel(SHA_B)}],
+    )
+    probs_d_undeclared = validate_document(m_undeclared_d_copy)
+    assert any("not declared on any public file entry" in p for p in probs_d_undeclared)
 
     # Refused: an `rnd-data` copy outside its own run (or pointing to a path not holding that sha256)
     m_outside_run = make_run_manifest(
@@ -1206,6 +1253,36 @@ def test_wheel_and_sdist_ship_no_data(tmp_path: Path) -> None:
     assert "rnd-data 0.1.2" in ver_res.stdout
 
 
+def test_module_entrypoint() -> None:
+    """Exercise `python -m rnd_data` via subprocess and in-process runpy."""
+    sub_res = subprocess.run(
+        [sys.executable, "-m", "rnd_data", "schema"],
+        cwd=REPO_ROOT / "src",
+        capture_output=True,
+        text=True,
+        check=False,
+        timeout=30,
+    )
+    assert sub_res.returncode == 0
+    assert json.loads(sub_res.stdout)[RUN_SCHEMA]["title"] == "rnd-data run manifest (v1)"
+
+    # Also execute __main__ in-process so coverage tracks src/rnd_data/__main__.py
+    runpy.run_module("rnd_data.__main__", run_name="rnd_data._not_main")
+
+    out_buf = io.StringIO()
+    err_buf = io.StringIO()
+    with (
+        mock.patch.object(sys, "argv", ["rnd-data", "--version"]),
+        redirect_stdout(out_buf),
+        redirect_stderr(err_buf),
+        pytest.raises(SystemExit) as exc_info,
+    ):
+        runpy.run_module("rnd_data", run_name="__main__")
+    assert exc_info.value.code == 0
+    assert f"rnd-data {rnd_data.__version__}" in out_buf.getvalue()
+    assert err_buf.getvalue() == ""
+
+
 # ----------------------------------------------------------------------
 # 7. Schema & manifest caching, mutation isolation, and read-count guards
 # ----------------------------------------------------------------------
@@ -1309,4 +1386,3 @@ def test_store_reads_schemas_and_manifests_once() -> None:
     assert len(set(read_paths)) == reads_after_runs
     # Repeated reads via licence_identifiers() trigger zero extra disk reads
     assert reads_after_lics == reads_after_runs
-
