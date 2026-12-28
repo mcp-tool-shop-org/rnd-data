@@ -616,10 +616,6 @@
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/gate.jsonl"
         },
         {
-          "hash": "a8ba6b1dac90f5439a2a7084c8f7f0f93056874bda13eca742ffbc1cf4fb01dd",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/job.log"
-        },
-        {
           "hash": "f65e570ada97834535007d1a0f7c6445f660641c78fa988bacc4c80fba63bce5",
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/outcome.draft.json"
         },
@@ -628,15 +624,7 @@
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/outcome.json"
         },
         {
-          "hash": "a1944d59ef86c7d91d07a9adbc81b6df430d2a93edd7fd902f89500dfdb19eac",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/pin-result.json"
-        },
-        {
-          "hash": "051a1dbb637ac44e0e036c252f3d33e738c59e7c4d395ea7991b9030712633b6",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/smoke-window.log"
-        },
-        {
-          "hash": "446cc659d5033639531dd272df81a8ae0402440be8c69bae075677801afb1e51",
+          "hash": "983a10f02f0cc7b2adac6a71a01dc9ec65dc290fa3ecf321ccf0cc5932aab1c7",
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/manifest.json"
         },
         {
@@ -664,10 +652,6 @@
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/gate.jsonl"
         },
         {
-          "hash": "df45b7818d272a5d5eebc574b029a9d7e972c9d20071da348f97f218877aaf0f",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/job.log"
-        },
-        {
           "hash": "3012653163b87bd745eebe4528e858ee4f1651d1c7f3d57fd49a225d44ab6cff",
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/outcome.draft.json"
         },
@@ -676,15 +660,7 @@
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/outcome.json"
         },
         {
-          "hash": "84893771794ba007c16f6dba2ac29e47ab92f4f6bd9730598bd9ae0591459eb0",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/pin-result.json"
-        },
-        {
-          "hash": "c11ad4534b508a73f7a5a05ad241707602120dd8952880863aeb7c498640447e",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/smoke-window.log"
-        },
-        {
-          "hash": "c636e970a444eb8e1eebc52aa8b4e4f893c87f2f1f9449ca83df10bdb5aeade7",
+          "hash": "0da540c516615aa2f7dd4872db2f5cbbd08851aa4609693b1a317afb46aec1be",
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/manifest.json"
         },
         {
@@ -704,54 +680,12 @@
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/gate.jsonl"
         },
         {
-          "hash": "cc4da9111e1f593eb1d583766819f5049937d626247321e8018971067e0e3849",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/job.log"
-        },
-        {
           "hash": "72736f7bb4dedf0dd3eec234e779d4b630c1a73c6f8baf891af19034c4dc33a0",
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/outcome.draft.json"
         },
         {
           "hash": "cdcf1714778aa61ca57ede6fb0041e4fbfba39ec3ebc180580f7bf2c9fe600f5",
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/outcome.json"
-        },
-        {
-          "hash": "940c79005555c45556677d59739ccb2646b7688ea37e399ebd079e460da1509c",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/pin-result.json"
-        },
-        {
-          "failurePaths": [
-            {
-              "kind": "raise",
-              "line": 46
-            },
-            {
-              "kind": "raise",
-              "line": 61
-            },
-            {
-              "kind": "raise",
-              "line": 71
-            },
-            {
-              "kind": "raise",
-              "line": 73
-            },
-            {
-              "kind": "raise",
-              "line": 85
-            },
-            {
-              "kind": "raise",
-              "line": 87
-            },
-            {
-              "kind": "except",
-              "line": 89
-            }
-          ],
-          "hash": "a250464ab9f11b0f2ba6b1d3679523bffbb4bdcb5af0944a41e314dedde18f24",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/prestep_fit_tokenizer.py"
         },
         {
           "failurePaths": [
@@ -764,11 +698,7 @@
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/rung_prestep_muse.py"
         },
         {
-          "hash": "9c50ab808fef5f9c2c1803b725c5ff7e4363620c3a98127b3a2aeb564d1e2cc6",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/smoke-window.log"
-        },
-        {
-          "hash": "2dcd87a0354f92cf02fc67f15b3d4c228a2007241bb62d12c7873739473d95b0",
+          "hash": "e5d4eec08d4b437a3bd6770662e6e310056c8400b3bf65d8505f58fc673930c1",
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/manifest.json"
         },
         {
@@ -792,50 +722,8 @@
           "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/gate.jsonl"
         },
         {
-          "hash": "df45b7818d272a5d5eebc574b029a9d7e972c9d20071da348f97f218877aaf0f",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/job.log"
-        },
-        {
           "hash": "3012653163b87bd745eebe4528e858ee4f1651d1c7f3d57fd49a225d44ab6cff",
           "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/outcome.draft.json"
-        },
-        {
-          "hash": "84893771794ba007c16f6dba2ac29e47ab92f4f6bd9730598bd9ae0591459eb0",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/pin-result.json"
-        },
-        {
-          "hash": "c11ad4534b508a73f7a5a05ad241707602120dd8952880863aeb7c498640447e",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/smoke-window.log"
-        },
-        {
-          "failurePaths": [
-            {
-              "kind": "raise",
-              "line": 45
-            },
-            {
-              "kind": "raise",
-              "line": 60
-            },
-            {
-              "kind": "raise",
-              "line": 70
-            },
-            {
-              "kind": "raise",
-              "line": 72
-            },
-            {
-              "kind": "raise",
-              "line": 78
-            },
-            {
-              "kind": "except",
-              "line": 80
-            }
-          ],
-          "hash": "d0c14f1a783679df18c0e716ac1b981e5d73c98ac07e57aac3516bba703266e4",
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/prestep_fit_tokenizer.py"
         },
         {
           "failurePaths": [
@@ -848,7 +736,7 @@
           "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/rung_prestep_muse.py"
         },
         {
-          "hash": "e2393454330106326dfe88f4a9198a51b13a49109ef58bc7cea2d0accc2cf9cb",
+          "hash": "57011aa5c500f7c903850a8c5cd32806f0747c784b3a79885ab9b9aecd5863d2",
           "path": "runs/receipts--colab--rung-prestep-muse-20261019/manifest.json"
         },
         {
@@ -2985,10 +2873,6 @@
           "path": "runs/receipts--colab--window12b-20261017/files/outcome.json"
         },
         {
-          "hash": "149b82d2735e4ed4fe070a3f0c9347848c425a4313941104bd1cb336bfdcc463",
-          "path": "runs/receipts--colab--window12b-20261017/files/pin-result.json"
-        },
-        {
           "hash": "386f2d7ea6bd66b4506700894a9c45ed32e2ae88ab08ed00efea80a90e2fc920",
           "path": "runs/receipts--colab--window12b-20261017/files/rig.log"
         },
@@ -3001,7 +2885,7 @@
           "path": "runs/receipts--colab--window12b-20261017/files/status.log"
         },
         {
-          "hash": "3166959532e260ebddd21d6569732f43a80b743a509cdcb0d833ebd131a8e8c2",
+          "hash": "ef794074c66b06de319831e9cd6789d4ea2dfbfabe892d835d1a6785bc090a2f",
           "path": "runs/receipts--colab--window12b-20261017/manifest.json"
         },
         {
@@ -3025,10 +2909,6 @@
           "path": "runs/receipts--colab--window12c-20261017/files/outcome.json"
         },
         {
-          "hash": "379d25ab51b07114a4e1cf34edb64997bc712e47ac815ec1b04fa6448cf9a6f3",
-          "path": "runs/receipts--colab--window12c-20261017/files/pin-result.json"
-        },
-        {
           "hash": "e6b0cedbe4ce1a41e9285af10e9f34a49895c983c2a10de0375c2eb0e423e2f6",
           "path": "runs/receipts--colab--window12c-20261017/files/rig.log"
         },
@@ -3041,7 +2921,7 @@
           "path": "runs/receipts--colab--window12c-20261017/files/status.log"
         },
         {
-          "hash": "c021632a032b9827bc9ba3563929aea0508bc791390b5a091819a62e51252485",
+          "hash": "901f944563819771ef4d12b61826e9a9cdf06f80025b16a2e94452d6fe7e1f52",
           "path": "runs/receipts--colab--window12c-20261017/manifest.json"
         },
         {
@@ -3065,10 +2945,6 @@
           "path": "runs/receipts--colab--window12d-20261017/files/outcome.json"
         },
         {
-          "hash": "43a86000509facc786890c1ba7a84b40b915e06785e8ba21c37b80270d1fce87",
-          "path": "runs/receipts--colab--window12d-20261017/files/pin-result.json"
-        },
-        {
           "hash": "805f8d28b8461ee0cbbc2545ce69e35f556cfa9d8de97ff9f672e8a9d20972f1",
           "path": "runs/receipts--colab--window12d-20261017/files/rig.log"
         },
@@ -3081,7 +2957,7 @@
           "path": "runs/receipts--colab--window12d-20261017/files/status.log"
         },
         {
-          "hash": "4e8f3e08a3dc922a156478a8afa1091ddd74cc9a575d168463e3c0c1ba83b5b6",
+          "hash": "bbec05faf7226b04b5f020e84cd243003db38264444a959094c2824cd6fc6042",
           "path": "runs/receipts--colab--window12d-20261017/manifest.json"
         },
         {
@@ -3141,10 +3017,6 @@
           "path": "runs/receipts--colab--window12f-20261017/files/outcome.json"
         },
         {
-          "hash": "5845acb5034b4cb1403354aba11734ce1ecf7d878f304d63deda2b57c90fde0c",
-          "path": "runs/receipts--colab--window12f-20261017/files/pin-result.json"
-        },
-        {
           "hash": "0819e97b390415a84d8cb36813289cddc545585e9ac560efcb4b8e51f0cc3e40",
           "path": "runs/receipts--colab--window12f-20261017/files/rig.log"
         },
@@ -3157,7 +3029,7 @@
           "path": "runs/receipts--colab--window12f-20261017/files/status.log"
         },
         {
-          "hash": "871524eef516e125a1fab2a7a7b70b94dcb1b360f3bf68a0c60d6506ea990bfc",
+          "hash": "f76d6e6ab32e018805ff83bafc78c16ffea5e53f05168098a394ec63ad19da0d",
           "path": "runs/receipts--colab--window12f-20261017/manifest.json"
         },
         {
@@ -3181,22 +3053,6 @@
           "path": "runs/receipts--colab--window12g-20261017/files/outcome.json"
         },
         {
-          "hash": "0443eee9f314d78713ce00cecf33c470de630d0405b936e513b1f70a98af9eba",
-          "path": "runs/receipts--colab--window12g-20261017/files/resume/pilot-w0/granite-4.2-30b.jsonl.sha256"
-        },
-        {
-          "hash": "c0cd4a29c9687c0bc78a700ccb7bca397daa8a6790a8deeac735ec38f535ad98",
-          "path": "runs/receipts--colab--window12g-20261017/files/resume/pilot-w0/muse-glimmer-30b.jsonl.sha256"
-        },
-        {
-          "hash": "c9d874d673de2a18d80a87557e69e9761b450611a34ea59968c7a89c101bafbe",
-          "path": "runs/receipts--colab--window12g-20261017/files/resume/pilot-w0/nemotron-3.5-bolt-74b-a9b.jsonl.sha256"
-        },
-        {
-          "hash": "635259c1f05cc3a09de02b6878798e6554f17777ddfecde1432b4e3bebfd47fc",
-          "path": "runs/receipts--colab--window12g-20261017/files/resume/pilot-w0/nemotron-3.5-lightning-30b-a3b.jsonl.sha256"
-        },
-        {
           "hash": "bad44e4fd0e52a030a70af925f271b3eb2869838d2e566116ed84fc037bc6048",
           "path": "runs/receipts--colab--window12g-20261017/files/rig.log"
         },
@@ -3209,7 +3065,7 @@
           "path": "runs/receipts--colab--window12g-20261017/files/status.log"
         },
         {
-          "hash": "22286e4d59965c0f040838b5086ab7cabbbb26a08cbc137af29ba1bd1a867397",
+          "hash": "0c42da796ac5d47d492e4f392a8f7ab56035be0cf717e21861e630f4975659de",
           "path": "runs/receipts--colab--window12g-20261017/manifest.json"
         },
         {
@@ -3237,14 +3093,6 @@
           "path": "runs/receipts--colab--window12h-20261017/files/pin-result.json"
         },
         {
-          "hash": "c0cd4a29c9687c0bc78a700ccb7bca397daa8a6790a8deeac735ec38f535ad98",
-          "path": "runs/receipts--colab--window12h-20261017/files/resume/pilot-w0/muse-glimmer-30b.jsonl.sha256"
-        },
-        {
-          "hash": "635259c1f05cc3a09de02b6878798e6554f17777ddfecde1432b4e3bebfd47fc",
-          "path": "runs/receipts--colab--window12h-20261017/files/resume/pilot-w0/nemotron-3.5-lightning-30b-a3b.jsonl.sha256"
-        },
-        {
           "hash": "f6e619de42047cd06c5b556c15d938b6c282929ea3d51829cdcfd9bb09b132fc",
           "path": "runs/receipts--colab--window12h-20261017/files/rig.log"
         },
@@ -3257,7 +3105,7 @@
           "path": "runs/receipts--colab--window12h-20261017/files/status.log"
         },
         {
-          "hash": "40004b3834426c9038fe4451b166ce816de91be1816ebd12d64de271928e3d3d",
+          "hash": "0140f1ff33bb96c3831a85f18ac13666a65c754fdf08e582fc3949bf60362874",
           "path": "runs/receipts--colab--window12h-20261017/manifest.json"
         },
         {
@@ -3579,10 +3427,6 @@
           "path": "runs/receipts--colab--window12s6a-20261018/files/outcome.json"
         },
         {
-          "hash": "9c7c1dede6364e195a5f595088c88c18d318b41b2ddeceedda432535415bee9f",
-          "path": "runs/receipts--colab--window12s6a-20261018/files/pin-result.json"
-        },
-        {
           "hash": "3c59e30397066257fb950b2941c7bb12e2cfe323958f5f5d493aaa59ca8a9491",
           "path": "runs/receipts--colab--window12s6a-20261018/files/rig.log"
         },
@@ -3591,7 +3435,7 @@
           "path": "runs/receipts--colab--window12s6a-20261018/files/stub_rung.sh"
         },
         {
-          "hash": "4b66aee387206b3b2881ee3f1cc386984fdf0f38d008caef99fd230116c3d508",
+          "hash": "2c66708fdc2cbc6e6998a381332d37677445b4cfb693752b3620ef4fd0b837d0",
           "path": "runs/receipts--colab--window12s6a-20261018/manifest.json"
         },
         {
@@ -3611,10 +3455,6 @@
           "path": "runs/receipts--colab--window12s6b-20261018/files/outcome.json"
         },
         {
-          "hash": "b3c952c2e599828a8fd5828c7c56b44efe2fd99eb0d34c1ef2b2285e431c3a44",
-          "path": "runs/receipts--colab--window12s6b-20261018/files/pin-result.json"
-        },
-        {
           "hash": "f66c966033c8922d4ac0c3aeb4f3555d88d38f500495ee3456a857e6c7d21fb6",
           "path": "runs/receipts--colab--window12s6b-20261018/files/rig.log"
         },
@@ -3623,7 +3463,7 @@
           "path": "runs/receipts--colab--window12s6b-20261018/files/stub_rung.sh"
         },
         {
-          "hash": "de9c3589b8359682e6d7f0688c9eb665defced29be585d1c48a1eaa93d3f6287",
+          "hash": "f4c60ab6706667149d688c0cd4a3ab40213736365a9a7ab44f57b39cff19f6f5",
           "path": "runs/receipts--colab--window12s6b-20261018/manifest.json"
         },
         {
@@ -3641,10 +3481,6 @@
         {
           "hash": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
           "path": "runs/receipts--colab--window13b-20261018/files/card-values.json"
-        },
-        {
-          "hash": "079989cb1e4fc343444f40cc8f64f3706967efdcbadcc201dbf487feb22a8e2d",
-          "path": "runs/receipts--colab--window13b-20261018/files/launch.sh"
         },
         {
           "hash": "9c222bbaff109fd9c4c9726abe15b773da7cc3e799cab15dd0b7f25b72796a53",
@@ -3667,7 +3503,7 @@
           "path": "runs/receipts--colab--window13b-20261018/files/status.log"
         },
         {
-          "hash": "995822a7f411c8b731a611d99d76475ca0310b6ec9b5a9c87311a3d292f5ec14",
+          "hash": "ddcf530d8f4dbe5403ec758392ad599e1e2116f905bbf3059a29b32ec24595b8",
           "path": "runs/receipts--colab--window13b-20261018/manifest.json"
         },
         {
@@ -4377,18 +4213,6 @@
           "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/gate.jsonl"
         },
         {
-          "hash": "1c6e6a80d336cc6fef39e0a3bc0117310bfffdcb332a10b300bc3ec83f58e90e",
-          "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/job.log"
-        },
-        {
-          "hash": "6d58191f7a0ee80b9b981f441e4127fbc4f999b455f8a9e0aaa6f9db92010d0b",
-          "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/launch.out"
-        },
-        {
-          "hash": "a7f287355e35a233fa52957fc7ec187b17b1b8530c24264c52d4b99d20d3ad0e",
-          "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/launch.sh"
-        },
-        {
           "exports": [
             "main",
             "take_job_lock",
@@ -4428,32 +4252,6 @@
           "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/outcome.json"
         },
         {
-          "hash": "818b531e90be2092af2a17b4594d823795012865cb03083144dbd0ba920824ca",
-          "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/pin-result.json"
-        },
-        {
-          "failurePaths": [
-            {
-              "kind": "raise",
-              "line": 30
-            },
-            {
-              "kind": "except",
-              "line": 53
-            }
-          ],
-          "hash": "4111035aed304bf13a39ba8e72ebb49d0b9f1c11de4056cfce0f857869a9ed1e",
-          "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/probe_bolt_fetch.py"
-        },
-        {
-          "hash": "6d58191f7a0ee80b9b981f441e4127fbc4f999b455f8a9e0aaa6f9db92010d0b",
-          "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/rig.log"
-        },
-        {
-          "hash": "b75449d04f1b0399c219a834a47ae102f8bb27045118ae013efee4d094dc8f54",
-          "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/smoke-window.log"
-        },
-        {
           "hash": "fcb5aeffda24a20b0074600ad03fed32475d57dd1e51ecda1f4e92fe3545a991",
           "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/smoke_window.sh"
         },
@@ -4481,7 +4279,7 @@
           "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/vm_gate.py"
         },
         {
-          "hash": "16a91163de2d0088e32f911427070c63b2114a3620021fdb519e2655bc92b119",
+          "hash": "2abb652555614680c71f5e4976b0509c4ee940afc97ff6f7d25bb8b757d159e9",
           "path": "runs/receipts--colab--window13o-probe-bolt-20261018/manifest.json"
         },
         {
@@ -4507,10 +4305,6 @@
         {
           "hash": "83fd5453d25a394283413aa0b94f46111a177864e53463a8bf60c0155e0c7989",
           "path": "runs/receipts--colab--window13p-rung-deadline-20261018/files/launch.out"
-        },
-        {
-          "hash": "0caa9cf14824357477e85538b27be873dc005f3bfefb7065baf64c7af5b88d91",
-          "path": "runs/receipts--colab--window13p-rung-deadline-20261018/files/launch.sh"
         },
         {
           "exports": [
@@ -4587,7 +4381,7 @@
           "path": "runs/receipts--colab--window13p-rung-deadline-20261018/files/vm_gate.py"
         },
         {
-          "hash": "3927a2b56661f954629f7a854ed83c182f493a70f82c43ab6427bf3dccdb6324",
+          "hash": "e63181cbb27794a945d78fee50162f952131c2a856013493167d3c26aef588ca",
           "path": "runs/receipts--colab--window13p-rung-deadline-20261018/manifest.json"
         },
         {
@@ -4811,11 +4605,65 @@
           "path": "runs/receipts--colab--window13r-dead-kernel-stall600-20261018/manifest.json"
         },
         {
-          "hash": "5f2c803470f36c07b665b6057de1cfc32a23e4880b028384e7585df0c7316532",
+          "hash": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+          "path": "runs/receipts--colab--window13s-rung-rescore-20261018/files/card-values.json"
+        },
+        {
+          "hash": "fabc476066a13bf5d5102d0763f8083ccc8d01e1bb1d085653ca32a0d8b24b43",
+          "path": "runs/receipts--colab--window13s-rung-rescore-20261018/files/smoke_window.sh"
+        },
+        {
+          "exports": [
+            "gpu_readings",
+            "hf_read",
+            "host_readings",
+            "limits",
+            "main",
+            "verdict"
+          ],
+          "failurePaths": [
+            {
+              "in": "main",
+              "kind": "except",
+              "line": 112
+            }
+          ],
+          "hash": "2c5a02b7de78929de12312d2dcb10ef11505a06a1bc38c5f29f699a5622858c0",
+          "path": "runs/receipts--colab--window13s-rung-rescore-20261018/files/vm_gate.py"
+        },
+        {
+          "hash": "5fe4fb3fcc82ce140a0be2c97d7c6fa667fc8369d5df05f894503deb54835ac6",
           "path": "runs/receipts--colab--window13s-rung-rescore-20261018/manifest.json"
         },
         {
-          "hash": "d2e7e950cef4c6f248544b37bada21e059268ecabbd1d764601fb49936a65b9e",
+          "hash": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+          "path": "runs/receipts--colab--window13t-rescore-20261018/files/card-values.json"
+        },
+        {
+          "hash": "fabc476066a13bf5d5102d0763f8083ccc8d01e1bb1d085653ca32a0d8b24b43",
+          "path": "runs/receipts--colab--window13t-rescore-20261018/files/smoke_window.sh"
+        },
+        {
+          "exports": [
+            "gpu_readings",
+            "hf_read",
+            "host_readings",
+            "limits",
+            "main",
+            "verdict"
+          ],
+          "failurePaths": [
+            {
+              "in": "main",
+              "kind": "except",
+              "line": 112
+            }
+          ],
+          "hash": "2c5a02b7de78929de12312d2dcb10ef11505a06a1bc38c5f29f699a5622858c0",
+          "path": "runs/receipts--colab--window13t-rescore-20261018/files/vm_gate.py"
+        },
+        {
+          "hash": "b5ce72a00e84ce02c5f76b71ef674d9dfa78d77663377a88b4b25cce4185a448",
           "path": "runs/receipts--colab--window13t-rescore-20261018/manifest.json"
         },
         {
@@ -4863,46 +4711,6 @@
           "path": "runs/receipts--colab--window13u-probe-xet-20261019/files/pin-result.json"
         },
         {
-          "exports": [
-            "line",
-            "tree"
-          ],
-          "failurePaths": [
-            {
-              "in": "tree",
-              "kind": "except",
-              "line": 45
-            },
-            {
-              "kind": "raise",
-              "line": 57
-            },
-            {
-              "kind": "raise",
-              "line": 65
-            },
-            {
-              "kind": "except",
-              "line": 72
-            },
-            {
-              "in": "run",
-              "kind": "except",
-              "line": 88
-            },
-            {
-              "kind": "raise",
-              "line": 105
-            },
-            {
-              "kind": "except",
-              "line": 111
-            }
-          ],
-          "hash": "0526043b092cb892a18ddef1eb5ce12c28e3c80a5ef619b1065f98a0f1fd69d4",
-          "path": "runs/receipts--colab--window13u-probe-xet-20261019/files/probe_xet_signal.py"
-        },
-        {
           "hash": "368fa8a68703ce245f94820d50a93f63e852845d456a106b7a2f9b445989c19f",
           "path": "runs/receipts--colab--window13u-probe-xet-20261019/files/rig.log"
         },
@@ -4934,7 +4742,7 @@
           "path": "runs/receipts--colab--window13u-probe-xet-20261019/files/vm_gate.py"
         },
         {
-          "hash": "c8b8eb3151a72e747a3b643515b9b1418b6836de24a084a200bc9d83ec315f24",
+          "hash": "07a6874a168a1e17873203cc93dd60d03338d1558e005e716899e3a590876abd",
           "path": "runs/receipts--colab--window13u-probe-xet-20261019/manifest.json"
         },
         {
@@ -4954,16 +4762,12 @@
           "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/README.md"
         },
         {
+          "hash": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+          "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/card-values.json"
+        },
+        {
           "hash": "150253d18f5bf90f73418548e5d93cebf4ab440c28df611744f97d29d29dda70",
           "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/launch.out"
-        },
-        {
-          "hash": "e50dfae15061a4e4290d2f51a4fa989d0826fa46ebc00f805bd471236ebbc3e7",
-          "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/out/critic-eval/s0/critic-eval.log"
-        },
-        {
-          "hash": "8374425e32b76e659b7c72f6b932d0a1a2a07d31b03dd4effada18843593f20a",
-          "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/out/critic-eval/s1/critic-eval.log"
         },
         {
           "hash": "2eb7b19bb1bad99015311dd575829fa3775718601d6765dbf2da6ae1005f2768",
@@ -4997,7 +4801,7 @@
           "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/vm_gate.py"
         },
         {
-          "hash": "4d200a5659818b770772ef38209fa80db05d95901018c07855d6c0767af5573e",
+          "hash": "83d21da3f823ea1d37dbc281888040b518e16fd15fa68e0ae5162acafb113a35",
           "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/manifest.json"
         },
         {
@@ -5013,16 +4817,12 @@
           "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/.fetch.out"
         },
         {
+          "hash": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+          "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/card-values.json"
+        },
+        {
           "hash": "9ce4c42a6cef3e6b3a9c03efb76ea31b0e2af0639ecd7fe03c943cd3167742b6",
           "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/launch.out"
-        },
-        {
-          "hash": "c9ac0a6c0394b5fba86fa8728bd1cc1220ab01ea5862331cb0024a266ab3ee10",
-          "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/out/critic-eval/s0/critic-eval.log"
-        },
-        {
-          "hash": "dae020cf2a9c382ab50914c5d224bec87a8ffba7deec2c654c8c2f4db64e5dc2",
-          "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/out/critic-eval/s1/critic-eval.log"
         },
         {
           "hash": "4643f14d5ab5a92d8888435507e77fd47d27fb2dd45d51c49197e217dc6f1e76",
@@ -5056,7 +4856,7 @@
           "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/vm_gate.py"
         },
         {
-          "hash": "ab34c74f79f7008d73fee20f58a1cdccaaccae2e82ee586f73ec4a1c1cac35db",
+          "hash": "8fa8d41ce04ed31ebccbce3f8f8e8965c0ad6b63d704cbbd4fe736e770c9519f",
           "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/manifest.json"
         },
         {
@@ -5072,20 +4872,12 @@
           "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/.fetch.out"
         },
         {
+          "hash": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+          "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/card-values.json"
+        },
+        {
           "hash": "213d456cd685a56034c8646713a37c951cfa361dfc05351e9cf4b6a4689add12",
           "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/launch.out"
-        },
-        {
-          "hash": "c9ac0a6c0394b5fba86fa8728bd1cc1220ab01ea5862331cb0024a266ab3ee10",
-          "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/out/critic-eval/s0/critic-eval.log"
-        },
-        {
-          "hash": "dae020cf2a9c382ab50914c5d224bec87a8ffba7deec2c654c8c2f4db64e5dc2",
-          "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/out/critic-eval/s1/critic-eval.log"
-        },
-        {
-          "hash": "43b6c572761a57e355b3869825fb4d0adafdf106ce552639dee80cdeb2b15d17",
-          "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/out/critic-eval/s2/critic-eval.log"
         },
         {
           "hash": "a7ec94ec818122f5d0f75fc31703e0661b4755fe44ea874f87f5548a15e226f6",
@@ -5119,7 +4911,7 @@
           "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/vm_gate.py"
         },
         {
-          "hash": "a7026b37d0546f96eafd1c360242324475f8172a3af38cf9e2aefd105690df49",
+          "hash": "fbd0aaa0cde85a818a963ed5ca720dbfef59d8713dd8c8700caee0fec76e21da",
           "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/manifest.json"
         },
         {
@@ -5155,12 +4947,12 @@
           "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/.fetch.out"
         },
         {
-          "hash": "bad53f87c5e653d46ad71bd092637f714590cca73bd4d9b67b4d1109213745bf",
-          "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/launch.out"
+          "hash": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+          "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/card-values.json"
         },
         {
-          "hash": "2012a0c5afe5aca7b0705172acaead8fd559a55badbada8994a8ccba0e138370",
-          "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/out/critic-eval/s0/critic-eval.log"
+          "hash": "bad53f87c5e653d46ad71bd092637f714590cca73bd4d9b67b4d1109213745bf",
+          "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/launch.out"
         },
         {
           "hash": "b4e5226702a890194bba5b619ea53223081d76748386aa11727c7592f5931695",
@@ -5194,7 +4986,7 @@
           "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/vm_gate.py"
         },
         {
-          "hash": "c59ce35c4b2fbb1e3173e20f95c543667a13b370570edf5a4af520fbc699d786",
+          "hash": "099eee8e0a574d8fc661e645578b3acb3cd92c869ee4fdaa4893a810459e233e",
           "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/manifest.json"
         },
         {
@@ -5210,12 +5002,12 @@
           "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/.fetch.out"
         },
         {
-          "hash": "902358de95ed47232985f236da21ec9ce6625aac02c05de84e98f22db97cfebd",
-          "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/launch.out"
+          "hash": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+          "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/card-values.json"
         },
         {
-          "hash": "4c22c6bb2c2d74559539b4c0a57b83970f59dbfd3dffd27fb0257dd6e6008a34",
-          "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/out/critic-eval/s1/critic-eval.log"
+          "hash": "902358de95ed47232985f236da21ec9ce6625aac02c05de84e98f22db97cfebd",
+          "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/launch.out"
         },
         {
           "hash": "c1b9027a7e4561aa8280b1de111281daea1dd48f17a2f0dc087e106a91d6e08d",
@@ -5249,7 +5041,7 @@
           "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/vm_gate.py"
         },
         {
-          "hash": "4e497d92a88d2002533cbcd872d8f155b3828661854fbd8d5cbe3d61c5114b21",
+          "hash": "4506d7f2b4e60ce2c7a65e8dcc48c3642429de5b8dcc6444b63b5e8e1d41bdfe",
           "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/manifest.json"
         },
         {
@@ -5265,16 +5057,12 @@
           "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/.fetch.out"
         },
         {
+          "hash": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+          "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/card-values.json"
+        },
+        {
           "hash": "2c510bc5b46b1064902111c320da2137e48bb351da99b70c7a09ab6284864677",
           "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/launch.out"
-        },
-        {
-          "hash": "df9889d80805278f044c975b7acc49c76cd1884f13a7e03c7adfc00300a089f1",
-          "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/launch.sh"
-        },
-        {
-          "hash": "a28c35dc768b43c753b40460f38ba41ae489a8deece80361c78f3aec40630d3e",
-          "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/out/critic-eval/s0/critic-eval.log"
         },
         {
           "hash": "7d78908b586245784d5e21dfb2e98e7b12eaac825134d40fbe6a09705de96331",
@@ -5308,7 +5096,7 @@
           "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/vm_gate.py"
         },
         {
-          "hash": "60150e51e94b319cbc9fc5c7b40b14fcdd6eafd15536ede8b7d5abc59be0e5f7",
+          "hash": "68aa99d01ac2810e6992fe05552ebea76d4ef03fb3aec19a7ce09e5abcad1449",
           "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/manifest.json"
         },
         {
@@ -5458,12 +5246,12 @@
           "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/.fetch.out"
         },
         {
-          "hash": "4e01bb8412c367ff14e8bf8c0dd4032d2c45c6559597f6e9f8a730ab8686ebaf",
-          "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/launch.out"
+          "hash": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+          "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/card-values.json"
         },
         {
-          "hash": "09fa4d7c934e77ea9f83c0d444ef0b2c47207f49d8a96fbf0a3cd5d0747b5038",
-          "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/out/critic-eval/s0/critic-eval.log"
+          "hash": "4e01bb8412c367ff14e8bf8c0dd4032d2c45c6559597f6e9f8a730ab8686ebaf",
+          "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/launch.out"
         },
         {
           "hash": "8c0403f6d150ae6ac84b435302dc6447042c4b5736df73483af9f29a3f738a5b",
@@ -5497,7 +5285,7 @@
           "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/vm_gate.py"
         },
         {
-          "hash": "ee47c16f8b1f8e062219d30a69def4ad866f1712d3f8e44f93e73e86a7347662",
+          "hash": "f91364fb1ebe70352212b85dcdffd9602e56f27a18b338ac946ceaae9b36a7d1",
           "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/manifest.json"
         },
         {
@@ -6976,15 +6764,11 @@
           "path": "runs/receipts--colab/files/stub_rung.sh"
         },
         {
-          "hash": "fec89031df1f8ae77fad293a924567798a8dd4b9d86c0824aa32842f7472e393",
-          "path": "runs/receipts--colab/files/stub_rung_launch.sh"
-        },
-        {
           "hash": "b5da1f6ad76ea40afefc46fbcf35acaf85198385d3aa6fa41f439f7c72a290f3",
           "path": "runs/receipts--colab/files/units-ledger.md"
         },
         {
-          "hash": "5a305b423e45f5b8c89c4dce3e235e51b0069dda1986f81d42bec79880631add",
+          "hash": "c08b1c46846e05c33f9d8f4844568df0cc0a127d6773064f874a55c0cc35b70f",
           "path": "runs/receipts--colab/manifest.json"
         },
         {
@@ -7012,10 +6796,6 @@
           "path": "runs/receipts--offrig-supervl-convert-20261019--plan2/files/job.log"
         },
         {
-          "hash": "3c470d5d0c65c93a3cbde351f0606c6c2a9c9383a8bb9454e581ab130baa0889",
-          "path": "runs/receipts--offrig-supervl-convert-20261019--plan2/files/outcome.json"
-        },
-        {
           "hash": "a9f332428629a68cd357dd5c078efe85aa0849df9cb9402d107a33c7128e334c",
           "path": "runs/receipts--offrig-supervl-convert-20261019--plan2/files/pin-result.json"
         },
@@ -7024,7 +6804,7 @@
           "path": "runs/receipts--offrig-supervl-convert-20261019--plan2/files/upload-job.log"
         },
         {
-          "hash": "62a803397f9fc670322a6ba6e87a0a6d860ffc49faee9fa13ccbf2adb868c917",
+          "hash": "73b2c9d96932380da32be917e4fe8d1c878d4e60f61ea7ccb9d699190d6a7a1f",
           "path": "runs/receipts--offrig-supervl-convert-20261019--plan2/manifest.json"
         },
         {
@@ -8819,24 +8599,19 @@
       "origin": "authored",
       "outsidePlaces": [
         {
-          "reads": 88,
+          "reads": 84,
           "where": [
             "caller"
           ],
           "writes": 8
         }
       ],
-      "outsideReads": 88,
+      "outsideReads": 84,
       "outsideWrites": 8,
       "role": "data",
       "testedBy": 1,
       "testedInside": true,
       "unresolvedNamed": [
-        {
-          "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/prestep_fit_tokenizer.py",
-          "specifier": "pin_window",
-          "why": "unplaced"
-        },
         {
           "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/rung_prestep_muse.py",
           "specifier": "pin_window",
@@ -8846,9 +8621,14 @@
           "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/derive_allow.py",
           "specifier": "pin_window",
           "why": "unplaced"
+        },
+        {
+          "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/rung_prestep_muse.py",
+          "specifier": "pin_window",
+          "why": "unplaced"
         }
       ],
-      "unresolvedSites": 14
+      "unresolvedSites": 10
     },
     {
       "dynamicReads": 0,
@@ -10336,8 +10116,8 @@
   ],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "1cc3f3dc9ebd9b7579b681365316e94a9ae5227f",
-    "tracked": 1324
+    "commit": "640315659977f9340495c3fbd86fbb7f2de22149",
+    "tracked": 1287
   },
   "landings": [
     {
@@ -11432,17 +11212,6 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/job.log",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/outcome.draft.json",
       "writers": []
     },
@@ -11455,28 +11224,6 @@
         }
       ],
       "target": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/outcome.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/pin-result.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/smoke-window.log",
       "writers": []
     },
     {
@@ -11564,17 +11311,6 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/job.log",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019--try4/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/outcome.draft.json",
       "writers": []
     },
@@ -11587,28 +11323,6 @@
         }
       ],
       "target": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/outcome.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019--try4/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/pin-result.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019--try4/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/smoke-window.log",
       "writers": []
     },
     {
@@ -11674,17 +11388,6 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/job.log",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019--try5/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/outcome.draft.json",
       "writers": []
     },
@@ -11707,40 +11410,7 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/pin-result.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019--try5/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/prestep_fit_tokenizer.py",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019--try5/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/rung_prestep_muse.py",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019--try5/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/smoke-window.log",
       "writers": []
     },
     {
@@ -11817,51 +11487,7 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/job.log",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/outcome.draft.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/pin-result.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/smoke-window.log",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--rung-prestep-muse-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--rung-prestep-muse-20261019/files/prestep_fit_tokenizer.py",
       "writers": []
     },
     {
@@ -13148,17 +12774,6 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window12b-20261017/files/pin-result.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window12b-20261017/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab--window12b-20261017/files/rig.log",
       "writers": []
     },
@@ -13258,17 +12873,6 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window12c-20261017/files/pin-result.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window12c-20261017/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab--window12c-20261017/files/rig.log",
       "writers": []
     },
@@ -13358,17 +12962,6 @@
         }
       ],
       "target": "runs/receipts--colab--window12d-20261017/files/outcome.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window12d-20261017/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window12d-20261017/files/pin-result.json",
       "writers": []
     },
     {
@@ -13577,17 +13170,6 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window12f-20261017/files/pin-result.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window12f-20261017/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab--window12f-20261017/files/rig.log",
       "writers": []
     },
@@ -13677,50 +13259,6 @@
         }
       ],
       "target": "runs/receipts--colab--window12g-20261017/files/outcome.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window12g-20261017/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window12g-20261017/files/resume/pilot-w0/granite-4.2-30b.jsonl.sha256",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window12g-20261017/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window12g-20261017/files/resume/pilot-w0/muse-glimmer-30b.jsonl.sha256",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window12g-20261017/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window12g-20261017/files/resume/pilot-w0/nemotron-3.5-bolt-74b-a9b.jsonl.sha256",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window12g-20261017/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window12g-20261017/files/resume/pilot-w0/nemotron-3.5-lightning-30b-a3b.jsonl.sha256",
       "writers": []
     },
     {
@@ -13831,28 +13369,6 @@
         }
       ],
       "target": "runs/receipts--colab--window12h-20261017/files/pin-result.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window12h-20261017/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window12h-20261017/files/resume/pilot-w0/muse-glimmer-30b.jsonl.sha256",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window12h-20261017/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window12h-20261017/files/resume/pilot-w0/nemotron-3.5-lightning-30b-a3b.jsonl.sha256",
       "writers": []
     },
     {
@@ -14765,17 +14281,6 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window12s6a-20261018/files/pin-result.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window12s6a-20261018/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab--window12s6a-20261018/files/rig.log",
       "writers": []
     },
@@ -14853,17 +14358,6 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window12s6b-20261018/files/pin-result.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window12s6b-20261018/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab--window12s6b-20261018/files/rig.log",
       "writers": []
     },
@@ -14931,17 +14425,6 @@
         }
       ],
       "target": "runs/receipts--colab--window13b-20261018/files/card-values.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13b-20261018/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13b-20261018/files/launch.sh",
       "writers": []
     },
     {
@@ -16437,39 +15920,6 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window13o-probe-bolt-20261018/files/job.log",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13o-probe-bolt-20261018/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13o-probe-bolt-20261018/files/launch.out",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13o-probe-bolt-20261018/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13o-probe-bolt-20261018/files/launch.sh",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13o-probe-bolt-20261018/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab--window13o-probe-bolt-20261018/files/mock_job.py",
       "writers": []
     },
@@ -16493,50 +15943,6 @@
         }
       ],
       "target": "runs/receipts--colab--window13o-probe-bolt-20261018/files/outcome.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13o-probe-bolt-20261018/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13o-probe-bolt-20261018/files/pin-result.json",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13o-probe-bolt-20261018/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13o-probe-bolt-20261018/files/probe_bolt_fetch.py",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13o-probe-bolt-20261018/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13o-probe-bolt-20261018/files/rig.log",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13o-probe-bolt-20261018/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13o-probe-bolt-20261018/files/smoke-window.log",
       "writers": []
     },
     {
@@ -16647,17 +16053,6 @@
         }
       ],
       "target": "runs/receipts--colab--window13p-rung-deadline-20261018/files/launch.out",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13p-rung-deadline-20261018/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13p-rung-deadline-20261018/files/launch.sh",
       "writers": []
     },
     {
@@ -17125,6 +16520,94 @@
     {
       "readers": [
         {
+          "by": "runs/receipts--colab--window13s-rung-rescore-20261018/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/receipts--colab--window13s-rung-rescore-20261018/files",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/receipts--colab--window13s-rung-rescore-20261018/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/receipts--colab--window13s-rung-rescore-20261018/files/card-values.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/receipts--colab--window13s-rung-rescore-20261018/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/receipts--colab--window13s-rung-rescore-20261018/files/smoke_window.sh",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/receipts--colab--window13s-rung-rescore-20261018/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/receipts--colab--window13s-rung-rescore-20261018/files/vm_gate.py",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/receipts--colab--window13t-rescore-20261018/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/receipts--colab--window13t-rescore-20261018/files",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/receipts--colab--window13t-rescore-20261018/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/receipts--colab--window13t-rescore-20261018/files/card-values.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/receipts--colab--window13t-rescore-20261018/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/receipts--colab--window13t-rescore-20261018/files/smoke_window.sh",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/receipts--colab--window13t-rescore-20261018/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/receipts--colab--window13t-rescore-20261018/files/vm_gate.py",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
           "by": "runs/receipts--colab--window13u-probe-xet-20261019/manifest.json",
           "call": "configuration",
           "confidence": "config"
@@ -17262,17 +16745,6 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window13u-probe-xet-20261019/files/probe_xet_signal.py",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13u-probe-xet-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab--window13u-probe-xet-20261019/files/rig.log",
       "writers": []
     },
@@ -17372,29 +16844,18 @@
           "confidence": "config"
         }
       ],
+      "target": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/card-values.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
       "target": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/launch.out",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/out/critic-eval/s0/critic-eval.log",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/out/critic-eval/s1/critic-eval.log",
       "writers": []
     },
     {
@@ -17493,29 +16954,18 @@
           "confidence": "config"
         }
       ],
+      "target": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/card-values.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
       "target": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/launch.out",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/out/critic-eval/s0/critic-eval.log",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/out/critic-eval/s1/critic-eval.log",
       "writers": []
     },
     {
@@ -17614,40 +17064,18 @@
           "confidence": "config"
         }
       ],
+      "target": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/card-values.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
       "target": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/launch.out",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/out/critic-eval/s0/critic-eval.log",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/out/critic-eval/s1/critic-eval.log",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/out/critic-eval/s2/critic-eval.log",
       "writers": []
     },
     {
@@ -17801,7 +17229,7 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/launch.out",
+      "target": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/card-values.json",
       "writers": []
     },
     {
@@ -17812,7 +17240,7 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/out/critic-eval/s0/critic-eval.log",
+      "target": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/launch.out",
       "writers": []
     },
     {
@@ -17911,7 +17339,7 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/launch.out",
+      "target": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/card-values.json",
       "writers": []
     },
     {
@@ -17922,7 +17350,7 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/out/critic-eval/s1/critic-eval.log",
+      "target": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/launch.out",
       "writers": []
     },
     {
@@ -18021,29 +17449,18 @@
           "confidence": "config"
         }
       ],
+      "target": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/card-values.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/manifest.json",
+          "call": "configuration",
+          "confidence": "config"
+        }
+      ],
       "target": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/launch.out",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/launch.sh",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/out/critic-eval/s0/critic-eval.log",
       "writers": []
     },
     {
@@ -18428,7 +17845,7 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/launch.out",
+      "target": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/card-values.json",
       "writers": []
     },
     {
@@ -18439,7 +17856,7 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/out/critic-eval/s0/critic-eval.log",
+      "target": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/launch.out",
       "writers": []
     },
     {
@@ -19429,17 +18846,6 @@
           "confidence": "config"
         }
       ],
-      "target": "runs/receipts--colab/files/stub_rung_launch.sh",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--colab/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
       "target": "runs/receipts--colab/files/units-ledger.md",
       "writers": []
     },
@@ -19496,17 +18902,6 @@
         }
       ],
       "target": "runs/receipts--offrig-supervl-convert-20261019--plan2/files/job.log",
-      "writers": []
-    },
-    {
-      "readers": [
-        {
-          "by": "runs/receipts--offrig-supervl-convert-20261019--plan2/manifest.json",
-          "call": "configuration",
-          "confidence": "config"
-        }
-      ],
-      "target": "runs/receipts--offrig-supervl-convert-20261019--plan2/files/outcome.json",
       "writers": []
     },
     {
