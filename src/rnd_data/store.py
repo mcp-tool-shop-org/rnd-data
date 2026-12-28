@@ -329,7 +329,7 @@ class Store:
                     csha in public_shas_in_manifest
                     and csha in by_sha
                     and isinstance(cstore, str)
-                    and cstore != "rnd-data-private"
+                    and cstore.strip().lower() != "rnd-data-private"
                     and isinstance(cloc, str)
                 ):
                     resolved_loc = cloc if cstore == "rnd-data" else blob_rel(csha)
