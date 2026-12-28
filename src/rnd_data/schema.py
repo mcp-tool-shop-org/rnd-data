@@ -290,19 +290,25 @@ def validate_document(data: Any) -> list[str]:
     return problems
 
 
-def validate_file(path: str | Path) -> tuple[str | None, list[str]]:
-    """Read a JSON file from `path` and validate it against its declared schema."""
+def _load_and_validate_file(path: str | Path) -> tuple[str | None, list[str], Any]:
+    """Read and validate a JSON file from `path`, returning `(schema_id, problems, data)`."""
     file_path = Path(path)
     try:
         raw = file_path.read_text(encoding="utf-8")
     except UnicodeDecodeError:
-        return None, ["not valid UTF-8"]
+        return None, ["not valid UTF-8"], None
     except OSError as exc:
-        return None, [f"cannot read file ({exc.strerror or type(exc).__name__})"]
+        return None, [f"cannot read file ({exc.strerror or type(exc).__name__})"], None
     try:
         data = json.loads(raw)
     except json.JSONDecodeError as exc:
-        return None, [f"not valid JSON (line {exc.lineno}, column {exc.colno})"]
+        return None, [f"not valid JSON (line {exc.lineno}, column {exc.colno})"], None
 
     schema_id = data.get("schema") if isinstance(data, dict) else None
-    return (schema_id if isinstance(schema_id, str) else None), validate_document(data)
+    return (schema_id if isinstance(schema_id, str) else None), validate_document(data), data
+
+
+def validate_file(path: str | Path) -> tuple[str | None, list[str]]:
+    """Read a JSON file from `path` and validate it against its declared schema."""
+    schema_id, problems, _ = _load_and_validate_file(path)
+    return schema_id, problems
