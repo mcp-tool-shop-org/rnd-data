@@ -1,0 +1,100 @@
+# Weekly drift check for the pinned mcptoolshop-rnd verifier revision.
+# Runs on a schedule and via workflow_dispatch (not on pull requests) so
+# transient git ls-remote network errors never block PR CI.
+
+name: Verifier Freshness
+
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  check-verifier-pin:
+    name: Check mcptoolshop-rnd pin freshness
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Verify mcptoolshop-rnd pin matches latest release tag
+        run: |
+          python3 - <<'PY'
+          import re
+          import subprocess
+          import sys
+          import tomllib
+          from pathlib import Path
+
+          with Path("pyproject.toml").open("rb") as f:
+              data = tomllib.load(f)
+
+          source = data["tool"]["uv"]["sources"]["mcptoolshop-rnd"]
+          repo_url = source["git"]
+          pinned_rev = source["rev"]
+
+          if not re.fullmatch(r"[0-9a-f]{40}", pinned_rev):
+              print(f"::error::Pinned mcptoolshop-rnd rev is not a 40-char commit SHA: {pinned_rev!r}")
+              sys.exit(1)
+
+          result = subprocess.run(
+              ["git", "ls-remote", "--tags", repo_url],
+              check=True,
+              capture_output=True,
+              text=True,
+          )
+
+          tag_pattern = re.compile(r"^refs/tags/(v\d+(?:\.\d+)*)(\^\{\})?$")
+          direct_tags: dict[str, str] = {}
+          peeled_tags: dict[str, str] = {}
+
+          for line in result.stdout.splitlines():
+              if not line.strip():
+                  continue
+              sha, ref = line.split("\t", 1)
+              match = tag_pattern.match(ref)
+              if not match:
+                  continue
+              tag_name, is_peeled = match.groups()
+              if is_peeled:
+                  peeled_tags[tag_name] = sha
+              else:
+                  direct_tags[tag_name] = sha
+
+          if not direct_tags:
+              print(f"::error::No v* release tags found at {repo_url}")
+              sys.exit(1)
+
+          def version_key(tag: str) -> tuple[int, ...]:
+              return tuple(int(part) for part in tag[1:].split("."))
+
+          latest_tag = max(direct_tags, key=version_key)
+          latest_sha = peeled_tags.get(latest_tag, direct_tags[latest_tag])
+
+          print(f"Pinned mcptoolshop-rnd rev: {pinned_rev}")
+          print(f"Latest release tag:         {latest_tag} ({latest_sha})")
+
+          if pinned_rev != latest_sha:
+              print(
+                  f"::error::mcptoolshop-rnd pin is stale: pyproject.toml pins {pinned_rev}, "
+                  f"but latest release {latest_tag} is at {latest_sha}. "
+                  "Update [tool.uv.sources].mcptoolshop-rnd.rev and run "
+                  "`uv lock --upgrade-package mcptoolshop-rnd`."
+              )
+              sys.exit(1)
+
+          print(f"mcptoolshop-rnd pin is up to date with {latest_tag}.")
+          PY
