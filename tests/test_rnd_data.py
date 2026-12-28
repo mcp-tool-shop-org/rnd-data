@@ -1204,3 +1204,109 @@ def test_wheel_and_sdist_ship_no_data(tmp_path: Path) -> None:
     )
     assert ver_res.returncode == 0
     assert "rnd-data 0.1.2" in ver_res.stdout
+
+
+# ----------------------------------------------------------------------
+# 7. Schema & manifest caching, mutation isolation, and read-count guards
+# ----------------------------------------------------------------------
+
+
+def test_load_schemas_mutation_does_not_corrupt_cache() -> None:
+    """Mutating the dict returned by `load_schemas()` or `Store.schema()` must not affect cached validation."""
+    schemas = load_schemas()
+    schemas[RUN_SCHEMA]["required"].append("injected_field")
+    schemas[RUN_SCHEMA]["properties"]["id"]["pattern"] = "^NEVER_MATCHES$"
+    schemas["extra"] = {"type": "object"}
+
+    fresh = load_schemas()
+    assert "extra" not in fresh
+    assert "injected_field" not in fresh[RUN_SCHEMA]["required"]
+    assert "pattern" not in fresh[RUN_SCHEMA]["properties"]["id"]
+
+    store_schema = Store.schema("store")
+    assert isinstance(store_schema, dict)
+    store_schema["required"].append("bogus")
+    assert "bogus" not in Store.schema("store")["required"]  # type: ignore[index]
+
+    assert validate_document(make_run_manifest("run-cache-check")) == []
+    assert validate_document(make_store_json()) == []
+
+
+def test_store_manifest_and_ids_mutation_do_not_corrupt_cache(tmp_path: Path) -> None:
+    """Mutating dicts/lists returned by `manifest()`, `store_manifest()`, or `manifest_ids()` leaves cache intact."""
+    store_dir = write_fixture_store(tmp_path)
+    store = Store(store_dir)
+
+    ids = store.manifest_ids()
+    original_ids = list(ids)
+    ids.append("injected-id")
+    ids.pop(0)
+    assert store.manifest_ids() == original_ids
+
+    store_doc = store.store_manifest()
+    store_doc["stores"]["rnd-data"]["kind"] = "corrupted"
+    assert store.store_manifest()["stores"]["rnd-data"]["kind"] == "git"
+
+    m1 = store.manifest("run-mixed")
+    m1["source"] = "corrupted/source"
+    m1["files"][0]["licence"] = "CORRUPTED"
+    m1["files"].clear()
+
+    m2 = store.manifest("run-mixed")
+    assert m2["source"] == "receipts/window-mixed"
+    assert len(m2["files"]) == 3
+    assert m2["files"][0]["licence"] == LIC_CC
+
+    rows = store.runs(licence="MIT")
+    assert [r["id"] for r in rows] == ["collection-mit", "run-mixed"]
+
+
+def test_store_invalid_manifest_raises_exact_error(tmp_path: Path) -> None:
+    """Invalid manifests still raise the exact `RndDataError` code/exit_code and are not cached."""
+    store_dir = write_fixture_store(tmp_path)
+    bad_path = store_dir / "runs" / "run-mixed" / "manifest.json"
+    bad_doc = make_run_manifest("run-mixed")
+    del bad_doc["ingested"]
+    bad_path.write_text(json.dumps(bad_doc), encoding="utf-8")
+
+    store = Store(store_dir)
+    for _ in range(2):
+        with pytest.raises(RndDataError) as exc_info:
+            store.manifest("run-mixed")
+        assert exc_info.value.code == "MANIFEST_INVALID"
+        assert exc_info.value.exit_code == 1
+        assert "ingested" in exc_info.value.message
+        assert "rnd-data schema --check runs/run-mixed/manifest.json" in exc_info.value.hint
+
+
+def test_store_reads_schemas_and_manifests_once() -> None:
+    """`Store.runs()` reads bundled schemas and each JSON file once; `licence_identifiers()` reads zero."""
+    from rnd_data import schema as schema_mod
+
+    schema_mod._load_raw_schemas.cache_clear()
+    schema_mod._load_compiled_schemas.cache_clear()
+
+    read_paths: list[Path] = []
+    real_read_text = Path.read_text
+
+    def counting_read_text(self: Path, *args: Any, **kwargs: Any) -> str:
+        read_paths.append(self)
+        return real_read_text(self, *args, **kwargs)
+
+    with mock.patch.object(Path, "read_text", counting_read_text):
+        store = Store(REPO_ROOT)
+        rows = store.runs()
+        reads_after_runs = len(read_paths)
+        lics = store.licence_identifiers()
+        reads_after_lics = len(read_paths)
+
+    expected_manifest_count = len(rows)
+    assert expected_manifest_count >= SNAPSHOT_MIN_MANIFESTS
+    assert lics
+    # 2 bundled schemas + 1 store.json + N run manifests
+    assert reads_after_runs == 2 + 1 + expected_manifest_count
+    # Every path was read at most once
+    assert len(set(read_paths)) == reads_after_runs
+    # Repeated reads via licence_identifiers() trigger zero extra disk reads
+    assert reads_after_lics == reads_after_runs
+
