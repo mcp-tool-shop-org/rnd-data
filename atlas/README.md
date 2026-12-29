@@ -1,6 +1,6 @@
 # rnd-data: how it works
 
-Mapped at 2026-12-29 from commit e167a01 by Atlas 1.28.0.
+Mapped at 2026-12-29 from commit ca1c791 by Atlas 1.28.0.
 
 ## What this is
 
@@ -8,10 +8,9 @@ The raw data behind the studio's research: every run's receipts and outputs, wit
 
 7 parts, in shell (81 files), Python (76 files), Astro (2 files), CSS (2 files), JavaScript (2 files), TypeScript (2 files) and Rust (1 file). Work enters through 6 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.
 
-## What changed since 2026-12-29 (478db09)
+## What changed since 2026-12-29 (e167a01)
 
-- CI now also runs tests/test_contract_parity.py.
-- 1 file added and 5 changed content, across 4 parts.
+Nothing structural changed since 2026-12-29; 1 file changed content.
 
 ## What comes in
 
