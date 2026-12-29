@@ -97,8 +97,8 @@
   },
   {
    "path": "stub_rung_launch.sh",
-   "sha256": "fec89031df1f8ae77fad293a924567798a8dd4b9d86c0824aa32842f7472e393",
-   "bytes": 1899,
+   "sha256": "2d8fcc8f47e6aa08240e2a47a809b68add274a6a37b8af7adefd08850badd961",
+   "bytes": 1743,
    "tier": "T4",
    "licence": "MIT",
    "visibility": "public"
@@ -164,7 +164,7 @@
    "location": "runs/receipts--colab/files/stub_rung.sh"
   },
   {
-   "sha256": "fec89031df1f8ae77fad293a924567798a8dd4b9d86c0824aa32842f7472e393",
+   "sha256": "2d8fcc8f47e6aa08240e2a47a809b68add274a6a37b8af7adefd08850badd961",
    "store": "rnd-data",
    "location": "runs/receipts--colab/files/stub_rung_launch.sh"
   },

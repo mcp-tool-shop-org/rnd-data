@@ -7,13 +7,13 @@ case "$L" in
   WA) D=$R/window12s6a-20261018; export PIN_SESSION=pinw12s6a
       export PIN_PILOT_WRITERS=qwen3.8-27b,gemma-4-31b-it,granite-4.2-30b,nemotron-3.5-bolt-74b-a9b
       export PIN_PILOT_CRITIC=muse-glimmer-30b
-      WANT=3d8b7ed583a3d23ace92c9263a7d59e006f06dc246adabf27e5d66dbdd7f15c1
-      WANT_PRIOR=ed8263776dc09b7e64688b37bcd097b415740895aafdc83beb2abc6bf23efc50 ;;
+      WANT=<redacted-private-sha256>
+      WANT_PRIOR=<redacted-private-sha256> ;;
   WB) D=$R/window12s6b-20261018; export PIN_SESSION=pinw12s6b
       export PIN_PILOT_WRITERS=nemotron-3.5-lightning-30b-a3b,muse-glimmer-30b
       export PIN_PILOT_CRITIC_FOR=nemotron-3.5-lightning-30b-a3b=muse-glimmer-30b,muse-glimmer-30b=nemotron-3.5-lightning-30b-a3b
-      WANT=1f5348940987c7facfb64b564a87c936c86d187f58603853d7e3b2ff0d4eec45
-      WANT_PRIOR=2b49f6ac54e967a81342ff60cac76ed545ae047275ada2036d5d2ecb9d8aba5e ;;
+      WANT=<redacted-private-sha256>
+      WANT_PRIOR=<redacted-private-sha256> ;;
   *) echo "WA or WB" >&2; exit 2 ;;
 esac
 [ "$(sha256sum "$D/resume.tar" | cut -d' ' -f1)" = "$WANT" ] || { echo "REFUSED: $D/resume.tar is not $WANT" >&2; exit 2; }
