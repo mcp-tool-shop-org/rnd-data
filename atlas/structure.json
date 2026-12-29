@@ -13,7 +13,7 @@
           "path": ".github/dependabot.yml"
         },
         {
-          "hash": "0d2439c44ec935f50332375aa1e198dae62043790a25ab6713532e8c4528415b",
+          "hash": "46051eade9979ab1ea8024e66cd5cff275c331657fdcfeca2aca65477f543a73",
           "path": ".github/workflows/ci.yml"
         },
         {
@@ -243,7 +243,7 @@
           "path": "SHIP_GATE.md"
         },
         {
-          "hash": "8b81d9c6878235e0967bab1ebc13976235a2dd4f10ddae6b0e1b2fddf44e29e0",
+          "hash": "7ba86abb5b89184b6ac7c6b864a5767546925cbd2854636a55a1ded3468e9efa",
           "path": "pyproject.toml"
         },
         {
@@ -251,7 +251,7 @@
           "path": "store.json"
         },
         {
-          "hash": "05117e6583b88dbdeb47c17540282906f9c21afb08bdf2decaa71b6ed245ba31",
+          "hash": "d435b8f54c57a6049d36a04c53e8e6e09eece833ec7fb01e7f4c8738e4c4c526",
           "path": "uv.lock"
         },
         {
@@ -9495,25 +9495,25 @@
             {
               "in": "_resolve_ref",
               "kind": "raise",
-              "line": 80
+              "line": 90
             },
             {
               "in": "load_and_validate_file",
               "kind": "except",
-              "line": 421
+              "line": 431
             },
             {
               "in": "load_and_validate_file",
               "kind": "except",
-              "line": 423
+              "line": 433
             },
             {
               "in": "load_and_validate_file",
               "kind": "except",
-              "line": 427
+              "line": 437
             }
           ],
-          "hash": "29e9355fffe78c59e2ae1052041c2509019e72d5e95bd09fbeaa4c549ddbec80",
+          "hash": "df409fac01c92f4e311ffc2875e4f869faafe2fd44fd7f1618c88c0e683eea20",
           "path": "src/rnd_data/schema.py"
         },
         {
@@ -9671,7 +9671,7 @@
       "testRunners": [
         "pytest"
       ],
-      "testedBy": 2,
+      "testedBy": 3,
       "unresolvedSites": 0
     },
     {
@@ -9682,6 +9682,164 @@
       "entryPoints": [],
       "externals": 0,
       "files": [
+        {
+          "entry": "test_fresh_ingest_tree_outputs_validate_under_both_verifiers",
+          "entryRule": 4,
+          "exports": [
+            "test_blob_rel_agrees_on_valid_and_invalid_digests",
+            "test_fresh_ingest_tree_outputs_validate_under_both_verifiers",
+            "test_path_safety_helpers_agree_on_shared_vectors",
+            "test_vendored_run_schema_matches_canonical_byte_for_byte",
+            "test_verifiers_agree_on_shared_schema_vectors"
+          ],
+          "hash": "2a8d2824315578e03a598a4cc75202cff19efa417a1a3031246c7d5e7670a5fb",
+          "importsFiles": [
+            "src/rnd_data/__init__.py"
+          ],
+          "path": "tests/test_contract_parity.py",
+          "pytestStyle": true,
+          "sequences": [
+            {
+              "calls": [
+                {
+                  "line": 61,
+                  "name": "exists",
+                  "target": null
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "_rmtree_force"
+            },
+            {
+              "calls": [
+                {
+                  "line": 147,
+                  "name": "Store",
+                  "target": {
+                    "file": "src/rnd_data/store.py"
+                  }
+                },
+                {
+                  "line": 150,
+                  "name": "validate_document",
+                  "target": {
+                    "file": "src/rnd_data/schema.py"
+                  }
+                },
+                {
+                  "line": 151,
+                  "name": "validate_file",
+                  "target": {
+                    "file": "src/rnd_data/schema.py"
+                  }
+                },
+                {
+                  "line": 154,
+                  "name": "manifest",
+                  "receiver": "Store",
+                  "target": {
+                    "file": "src/rnd_data/store.py"
+                  }
+                },
+                {
+                  "line": 61,
+                  "name": "exists",
+                  "target": null,
+                  "via": "_rmtree_force"
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "test_fresh_ingest_tree_outputs_validate_under_both_verifiers"
+            },
+            {
+              "calls": [
+                {
+                  "line": 203,
+                  "name": "is_safe_rel_posix_path",
+                  "target": {
+                    "file": "src/rnd_data/schema.py"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "test_path_safety_helpers_agree_on_shared_vectors"
+            },
+            {
+              "calls": [
+                {
+                  "line": 213,
+                  "name": "blob_rel",
+                  "target": {
+                    "file": "src/rnd_data/store.py"
+                  }
+                },
+                {
+                  "line": 229,
+                  "name": "RndDataError",
+                  "passed": true,
+                  "target": {
+                    "file": "src/rnd_data/store.py"
+                  }
+                },
+                {
+                  "line": 230,
+                  "name": "blob_rel",
+                  "target": {
+                    "file": "src/rnd_data/store.py"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "test_blob_rel_agrees_on_valid_and_invalid_digests"
+            },
+            {
+              "calls": [
+                {
+                  "line": 292,
+                  "name": "validate_document",
+                  "target": {
+                    "file": "src/rnd_data/schema.py"
+                  }
+                },
+                {
+                  "line": 311,
+                  "name": "RndDataError",
+                  "passed": true,
+                  "target": {
+                    "file": "src/rnd_data/store.py"
+                  }
+                },
+                {
+                  "line": 312,
+                  "name": "Store",
+                  "target": {
+                    "file": "src/rnd_data/store.py"
+                  }
+                },
+                {
+                  "line": 320,
+                  "name": "validate_document",
+                  "target": {
+                    "file": "src/rnd_data/schema.py"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "test_verifiers_agree_on_shared_schema_vectors"
+            }
+          ],
+          "testFramework": "unittest"
+        },
         {
           "exports": [
             "test_fuzz_corpus_deterministic_random_bytes",
@@ -9725,7 +9883,7 @@
             "test_where_declared_and_undeclared_never_touches_blobs",
             "write_fixture_store"
           ],
-          "hash": "b4e0a2cd7d735b735e4df335a82c091062ae4dc64fc3a08c5550180f932b32d6",
+          "hash": "4f93030cc423e3fa32c16c1c67152611a5ef2b30beea01ae675afee896f993b4",
           "importsFiles": [
             "src/rnd_data/__init__.py",
             "src/rnd_data/cli.py",
@@ -9800,6 +9958,14 @@
             "uv"
           ],
           "step": "Test with coverage (-W error)"
+        },
+        {
+          "dir": "",
+          "job": "ci",
+          "programs": [
+            "uv"
+          ],
+          "step": "Contract parity tests (rnd <-> rnd-data)"
         },
         {
           "dir": "",
@@ -9884,7 +10050,7 @@
                   "range": ">=22.0.0 <23.0.0-0"
                 }
               ],
-              "step": "9",
+              "step": "10",
               "uses": "actions/setup-node",
               "version": "22"
             }
@@ -9950,7 +10116,7 @@
         {
           "boundary": "tests",
           "depth": 0,
-          "files": 2
+          "files": 3
         }
       ],
       "readers": [],
@@ -9985,11 +10151,16 @@
         },
         {
           "job": "ci",
+          "path": "tests/test_contract_parity.py",
+          "runKind": "executes"
+        },
+        {
+          "job": "ci",
           "path": "verify.sh",
           "runKind": "executes"
         }
       ],
-      "runsCount": 5,
+      "runsCount": 6,
       "secrets": [],
       "sends": {
         "deploysPages": false,
@@ -10006,10 +10177,17 @@
         {
           "config": "pyproject.toml",
           "coverage": true,
-          "files": 2,
+          "files": 3,
           "job": "ci",
           "runner": "pytest",
           "step": "Test with coverage (-W error)"
+        },
+        {
+          "config": "pyproject.toml",
+          "files": 1,
+          "job": "ci",
+          "runner": "pytest",
+          "step": "Contract parity tests (rnd <-> rnd-data)"
         },
         {
           "job": "python-matrix",
@@ -10531,7 +10709,7 @@
         {
           "boundary": "tests",
           "depth": 0,
-          "files": 2
+          "files": 3
         }
       ],
       "readers": [],
@@ -10588,7 +10766,7 @@
         {
           "config": "pyproject.toml",
           "coverage": true,
-          "files": 2,
+          "files": 3,
           "job": "verify",
           "runner": "pytest",
           "step": "Test with coverage (-W error)"
@@ -10834,8 +11012,8 @@
   ],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "478db09b74bea3650d8b827221a9ad74f5eeaa7e",
-    "tracked": 1334
+    "commit": "e167a01a0c88667588e3d72b651fe9236730ab79",
+    "tracked": 1335
   },
   "landings": [
     {
@@ -25127,6 +25305,6 @@
   "packagesPublished": [],
   "submodules": [],
   "symlinks": [],
-  "testFiles": 3,
+  "testFiles": 4,
   "unassigned": []
 }

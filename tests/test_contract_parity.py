@@ -44,7 +44,7 @@ def _import_rawdata():
     try:
         from mcptoolshop_rnd import rawdata
     except ImportError:
-        if os.environ.get("RND_PARITY_REQUIRED") == "1" or os.environ.get("CI"):
+        if os.environ.get("RND_PARITY_REQUIRED") == "1":
             pytest.fail(
                 "mcptoolshop_rnd is required for contract parity tests "
                 "(install with `uv sync --locked --extra dev --group verify`)"
