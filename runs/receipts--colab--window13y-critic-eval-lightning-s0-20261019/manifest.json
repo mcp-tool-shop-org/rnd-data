@@ -31,6 +31,14 @@
    "visibility": "public"
   },
   {
+   "path": "card-values.json",
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "bytes": 11011,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
    "path": "launch.out",
    "sha256": "2c510bc5b46b1064902111c320da2137e48bb351da99b70c7a09ab6284864677",
    "bytes": 1811,
@@ -40,8 +48,8 @@
   },
   {
    "path": "launch.sh",
-   "sha256": "df9889d80805278f044c975b7acc49c76cd1884f13a7e03c7adfc00300a089f1",
-   "bytes": 2755,
+   "sha256": "ce37d835ee1ff5769ad7268d7b298b007de0c31ad5035b3e39d92cb860572a64",
+   "bytes": 2599,
    "tier": "T4",
    "licence": "MIT",
    "visibility": "public"
@@ -56,8 +64,8 @@
   },
   {
    "path": "out/critic-eval/s0/critic-eval.log",
-   "sha256": "a28c35dc768b43c753b40460f38ba41ae489a8deece80361c78f3aec40630d3e",
-   "bytes": 5907,
+   "sha256": "19764a19bd13f1e7253e97cd9f170a0a61306423f097cb3ab973dae17ad8b824",
+   "bytes": 5868,
    "tier": "T4",
    "licence": "CC-BY-4.0",
    "visibility": "public"
@@ -137,6 +145,36 @@
  ],
  "copies": [
   {
+   "sha256": "0746213cc44db5388bae3827fee0fab0defcb5ceb2983d8614c9ddf3b364a2b2",
+   "store": "d",
+   "location": "blobs/07/0746213cc44db5388bae3827fee0fab0defcb5ceb2983d8614c9ddf3b364a2b2"
+  },
+  {
+   "sha256": "1325ab9fb19e58aaf882c9be839e11c7e05d4f9bb6fa3d69fe7e552e26d59ca8",
+   "store": "d",
+   "location": "blobs/13/1325ab9fb19e58aaf882c9be839e11c7e05d4f9bb6fa3d69fe7e552e26d59ca8"
+  },
+  {
+   "sha256": "1fa020ad16ff747d99be04abde526acd10b5bb3aeab4a28f4a3ea366e315760d",
+   "store": "d",
+   "location": "blobs/1f/1fa020ad16ff747d99be04abde526acd10b5bb3aeab4a28f4a3ea366e315760d"
+  },
+  {
+   "sha256": "57797381332d24aee754d1cf6e34316ba673b0e276fffe11e372cda6fd271036",
+   "store": "d",
+   "location": "blobs/57/57797381332d24aee754d1cf6e34316ba673b0e276fffe11e372cda6fd271036"
+  },
+  {
+   "sha256": "78b51dbe9cb1dd574cffbbb8f4d3582624a96d3d0a06a6a5b462c0c20d8e4ece",
+   "store": "d",
+   "location": "blobs/78/78b51dbe9cb1dd574cffbbb8f4d3582624a96d3d0a06a6a5b462c0c20d8e4ece"
+  },
+  {
+   "sha256": "b35cb0bb3d0a5c28d31d5b4cd88c1068e72d8ad0571d8d87b3fdcf3adf4a0729",
+   "store": "d",
+   "location": "blobs/b3/b35cb0bb3d0a5c28d31d5b4cd88c1068e72d8ad0571d8d87b3fdcf3adf4a0729"
+  },
+  {
    "sha256": "bac650d34a7638bb0aeb5342646d24e3b9ad6b44c9b383621faa482b990a367d",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/.end"
@@ -152,22 +190,22 @@
    "location": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/.fetch.out"
   },
   {
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "store": "rnd-data",
+   "location": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/card-values.json"
+  },
+  {
    "sha256": "2c510bc5b46b1064902111c320da2137e48bb351da99b70c7a09ab6284864677",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/launch.out"
   },
   {
-   "sha256": "df9889d80805278f044c975b7acc49c76cd1884f13a7e03c7adfc00300a089f1",
+   "sha256": "ce37d835ee1ff5769ad7268d7b298b007de0c31ad5035b3e39d92cb860572a64",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/launch.sh"
   },
   {
-   "sha256": "1fa020ad16ff747d99be04abde526acd10b5bb3aeab4a28f4a3ea366e315760d",
-   "store": "d",
-   "location": "blobs/1f/1fa020ad16ff747d99be04abde526acd10b5bb3aeab4a28f4a3ea366e315760d"
-  },
-  {
-   "sha256": "a28c35dc768b43c753b40460f38ba41ae489a8deece80361c78f3aec40630d3e",
+   "sha256": "19764a19bd13f1e7253e97cd9f170a0a61306423f097cb3ab973dae17ad8b824",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/out/critic-eval/s0/critic-eval.log"
   },
@@ -187,38 +225,13 @@
    "location": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/status.log"
   },
   {
-   "sha256": "b35cb0bb3d0a5c28d31d5b4cd88c1068e72d8ad0571d8d87b3fdcf3adf4a0729",
-   "store": "d",
-   "location": "blobs/b3/b35cb0bb3d0a5c28d31d5b4cd88c1068e72d8ad0571d8d87b3fdcf3adf4a0729"
-  },
-  {
-   "sha256": "0746213cc44db5388bae3827fee0fab0defcb5ceb2983d8614c9ddf3b364a2b2",
-   "store": "d",
-   "location": "blobs/07/0746213cc44db5388bae3827fee0fab0defcb5ceb2983d8614c9ddf3b364a2b2"
-  },
-  {
-   "sha256": "78b51dbe9cb1dd574cffbbb8f4d3582624a96d3d0a06a6a5b462c0c20d8e4ece",
-   "store": "d",
-   "location": "blobs/78/78b51dbe9cb1dd574cffbbb8f4d3582624a96d3d0a06a6a5b462c0c20d8e4ece"
-  },
-  {
-   "sha256": "57797381332d24aee754d1cf6e34316ba673b0e276fffe11e372cda6fd271036",
-   "store": "d",
-   "location": "blobs/57/57797381332d24aee754d1cf6e34316ba673b0e276fffe11e372cda6fd271036"
-  },
-  {
-   "sha256": "1325ab9fb19e58aaf882c9be839e11c7e05d4f9bb6fa3d69fe7e552e26d59ca8",
-   "store": "d",
-   "location": "blobs/13/1325ab9fb19e58aaf882c9be839e11c7e05d4f9bb6fa3d69fe7e552e26d59ca8"
-  },
-  {
    "sha256": "2c5a02b7de78929de12312d2dcb10ef11505a06a1bc38c5f29f699a5622858c0",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/vm_gate.py"
   }
  ],
  "private_files": {
-  "item-text": 15
+  "item-text": 14
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"

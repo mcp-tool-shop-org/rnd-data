@@ -40,8 +40,8 @@
   },
   {
    "path": "pin-result.json",
-   "sha256": "b3c952c2e599828a8fd5828c7c56b44efe2fd99eb0d34c1ef2b2285e431c3a44",
-   "bytes": 13696,
+   "sha256": "c995f063adb01bf9be9cce688fcb50d60654dba40d863ac896f4fa6ba321fa05",
+   "bytes": 13579,
    "tier": "T4",
    "licence": "CC-BY-4.0",
    "visibility": "public"
@@ -85,7 +85,7 @@
    "location": "runs/receipts--colab--window12s6b-20261018/files/outcome.json"
   },
   {
-   "sha256": "b3c952c2e599828a8fd5828c7c56b44efe2fd99eb0d34c1ef2b2285e431c3a44",
+   "sha256": "c995f063adb01bf9be9cce688fcb50d60654dba40d863ac896f4fa6ba321fa05",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window12s6b-20261018/files/pin-result.json"
   },

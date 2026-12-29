@@ -10,8 +10,8 @@ set -uo pipefail
 D=/mnt/e/AI/Publisher/receipts/colab/window13o-probe-bolt-20261018
 cd "$D" || exit 2
 check() { [ "$(sha256sum "$1" | cut -d' ' -f1)" = "$2" ] || { echo "REFUSED: $1 is not $2" >&2; exit 2; }; }
-check pin_window.py dc204e1922afd9cb11ec7e437348b478c0e90f3b1c79de47f341c7c96e8f091b
-grep -q "EXPECT_PIN_WINDOW_SHA256 = \"dc204e1922afd9cb11ec7e437348b478c0e90f3b1c79de47f341c7c96e8f091b\"" probe_bolt_fetch.py || { echo "REFUSED: the probe's pin isn't dc204e1922afd9cb11ec7e437348b478c0e90f3b1c79de47f341c7c96e8f091b" >&2; exit 2; }
+check pin_window.py <redacted-private-sha256>
+grep -q "EXPECT_PIN_WINDOW_SHA256 = \"<redacted-private-sha256>\"" probe_bolt_fetch.py || { echo "REFUSED: the probe's pin isn't <redacted-private-sha256>" >&2; exit 2; }
 unset PIN_STUB PIN_STUB_CALL_S HF_TOKEN HF_TOKEN_GGUF_WRITE HF_TOKEN_GGUF_READ PIN_GGUF_REPO PIN_GGUF_REVISION PIN_HF_TOKEN_FROM
 export PIN_GPU=CPU PIN_HIGH_MEM=1 PIN_SESSION=probe13o PIN_CAP_UNITS=0.3 PIN_CAP_MARGIN=0.03 PIN_WALL_S=3000 PIN_SKIP_BINARY=1
 export PIN_JOB_SCRIPT=probe_bolt_fetch.py PIN_DOWNLOADS=pin-result.json PIN_STALL_S=1200

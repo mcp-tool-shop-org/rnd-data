@@ -1,28 +1,32 @@
 # rnd-data: how it works
 
-Mapped at 2026-12-26 from commit 1cc3f3d by Atlas 1.28.0.
+Mapped at 2026-12-29 from commit 478db09 by Atlas 1.28.0.
 
 ## What this is
 
 The raw data behind the studio's research: every run's receipts and outputs, with a manifest per run (rnd-data-run/v1) that pins each file by SHA-256, plus its MIT read-only Python package under src/. (written by a person)
 
-7 parts, in shell (79 files), Python (73 files), CSS (2 files), TypeScript (2 files), Astro (1 file), JavaScript (1 file) and Rust (1 file). Work enters through 5 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.
+7 parts, in shell (81 files), Python (75 files), Astro (2 files), CSS (2 files), JavaScript (2 files), TypeScript (2 files) and Rust (1 file). Work enters through 6 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.
 
-## What changed since 2026-12-26 (cc6a20b)
+## What changed since 2026-12-28 (956624b)
 
-- README.md is now also read by runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json.
-- runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/ is now read by runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json.
-- runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/README.md is now read by runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json.
+- Deploy site to GitHub Pages now also starts on a pull request to main touching 2 paths.
+- Deploy site to GitHub Pages now also runs site/scripts/verify-site.mjs.
+- Verifier Freshness (.github/workflows/verifier-freshness.yml) is a new door. It starts on a schedule (`17 3 * * 1`), Monday at 03:17 UTC; or by hand. It runs no file this map can see.
+- pyproject.toml is now read by .github/workflows/verifier-freshness.yml.
+- runs/rnd-watch/manifest.json is now read by .github/workflows/ci.yml.
+- site/package.json is now read by .github/workflows/pages.yml.
 - And 1 more new writer or reader of a place.
-- 3 files added, across 1 part.
+- 3 files added and 10 changed content, across 5 parts.
 
 ## What comes in
 
 1. **CI.** On a pull request to main; on a push to main touching 16 paths; or by hand. Runs src/rnd_data/cli.py, tests/ and verify.sh; checks fuzz/ and src/.
 2. **Release.** When a tag matching `v*` is pushed; or by hand. Runs src/rnd_data/__init__.py, tests/ and verify.sh; checks fuzz/ and src/.
-3. **Deploy site to GitHub Pages.** On a push to main touching 2 paths; or by hand. Runs site/astro.config.mjs and site/src/.
+3. **Deploy site to GitHub Pages.** On a pull request to main touching 2 paths; on a push to main touching 2 paths; or by hand. Runs site/scripts/verify-site.mjs, site/astro.config.mjs and site/src/.
 4. **OpenSSF Scorecard.** On a `branch_protection_rule` event; on a schedule (`23 1 * * 1`), Monday at 01:23 UTC; or by hand. Runs no file this map can see.
-5. **rnd-data** (a command people run). Runs src/rnd_data/cli.py.
+5. **Verifier Freshness.** On a schedule (`17 3 * * 1`), Monday at 03:17 UTC; or by hand. Runs no file this map can see.
+6. **rnd-data** (a command people run). Runs src/rnd_data/cli.py.
 
 ## What happens through CI
 
@@ -36,9 +40,11 @@ CI writes nothing this map can see.
 
 **Release** runs src/rnd_data/__init__.py, tests/ and verify.sh, checks fuzz/ and src/, publishes to PyPI, creates a GitHub release, and uploads release-assets/* and files named at run time to the release.
 
-**Deploy site to GitHub Pages** runs site/astro.config.mjs and site/src/, and deploys the site.
+**Deploy site to GitHub Pages** runs site/scripts/verify-site.mjs, site/astro.config.mjs and site/src/, and deploys the site on a push to main or by hand.
 
 **OpenSSF Scorecard** runs no file this map can see and uploads a SARIF report to code scanning.
+
+**Verifier Freshness** runs no file this map can see.
 
 **rnd-data** (a command people run) runs src/rnd_data/cli.py.
 
@@ -51,9 +57,11 @@ CI writes nothing this map can see.
 
 ## What tends to change together
 
-No two source files changed together often enough to name.
+- **src/rnd_data/schema.py** and **src/rnd_data/store.py** changed together in 5 of 5 commits, inside the src part.
 
-Window: 180 days; a pair counts from 3 shared commits, since 0 source files reach 10 revisions; the floor rises to 10 when 25 do.
+Confidence is low: fewer than 25 source files reach 10 revisions in the window.
+
+Window: 180 days; a pair counts from 3 shared commits, since 1 source file reaches 10 revisions; the floor rises to 10 when 25 do.
 
 ## What no test touches
 
@@ -84,8 +92,10 @@ Read those in order to follow one pull request end to end.
 ## What this map cannot see
 
 - 14 imports could not be resolved: `runs/receipts--colab--rung-prestep-muse-20261019--try5/files/prestep_fit_tokenizer.py` imports `pin_window`, which is no module on its import path and no declared dependency; `runs/receipts--colab--rung-prestep-muse-20261019--try5/files/rung_prestep_muse.py` imports `pin_window`, which is no module on its import path and no declared dependency; `runs/receipts--colab--rung-prestep-muse-20261019/files/derive_allow.py` imports `pin_window`, which is no module on its import path and no declared dependency; and 11 more.
-- 84 writes and 143 reads use paths built at run time and are not named here.
-- 8 writes and 89 reads go to a path their caller passes, not to this repository.
+- 84 writes and 144 reads use paths built at run time and are not named here.
+- 8 writes and 105 reads go to a path their caller passes, not to this repository.
+- 2 reads go to the directory the command is run in or a path their caller passes, not to this repository.
+- 1 read goes to the directory the command is run in (store.json), not to this repository.
 - Statistics confidence is low: fewer than 25 source files reach 10 revisions in the window.
 
 Regenerate with `npx --yes @dogfood-lab/atlas map`.

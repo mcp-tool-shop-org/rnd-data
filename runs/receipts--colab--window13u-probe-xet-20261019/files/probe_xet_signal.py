@@ -16,7 +16,7 @@ import threading
 import time
 from pathlib import Path
 
-EXPECT_PIN_WINDOW_SHA256 = "27b8f860d801847966fa044cd01f8c4d6f762611d29d98e9acb505d308dc1cff"
+EXPECT_PIN_WINDOW_SHA256 = "<redacted-private-sha256>"
 MODEL = os.environ.get("PROBE_MODEL", "qwen3.8-27b")
 CONTENT = Path("/content")
 WORK = CONTENT / "pin"
