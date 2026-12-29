@@ -657,8 +657,8 @@ wheels = [
 
 [[package]]
 name = "mcptoolshop-rnd"
-version = "1.1.22.0.0"
-source = { git = "https://github.com/mcp-tool-shop-org/rnd?rev=77978647b10b191a15490826860592da8f436961#77978647b10b191a15490826860592da8f436961" }
+version = "1.7.0.0.0"
+source = { git = "https://github.com/mcp-tool-shop-org/rnd?rev=a6f3d254fbdd6f0903ce7caab42888be4b0c7526#a6f3d254fbdd6f0903ce7caab42888be4b0c7526" }
 
 [[package]]
 name = "mdurl"
@@ -1111,7 +1111,7 @@ requires-dist = [
 provides-extras = ["dev"]
 
 [package.metadata.requires-dev]
-verify = [{ name = "mcptoolshop-rnd", git = "https://github.com/mcp-tool-shop-org/rnd?rev=77978647b10b191a15490826860592da8f436961" }]
+verify = [{ name = "mcptoolshop-rnd", git = "https://github.com/mcp-tool-shop-org/rnd?rev=a6f3d254fbdd6f0903ce7caab42888be4b0c7526" }]
 
 [[package]]
 name = "ruff"

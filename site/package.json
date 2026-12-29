@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "check": "astro sync && tsc --noEmit",
+    "verify": "node scripts/verify-site.mjs"
   },
   "dependencies": {
     "@astrojs/starlight": "^0.42.0",
@@ -14,6 +16,9 @@
     "@tailwindcss/vite": "^4.2.0",
     "astro": "^7.4.14",
     "tailwindcss": "^4.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
   },
   "overrides": {
     "postcss-selector-parser": "^7.2.1",

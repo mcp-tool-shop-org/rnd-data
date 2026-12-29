@@ -10,11 +10,11 @@ set -uo pipefail
 D=/mnt/e/AI/Publisher/receipts/colab/window13p-rung-deadline-20261018
 cd "$D" || exit 2
 check() { [ "$(sha256sum "$1" | cut -d' ' -f1)" = "$2" ] || { echo "REFUSED: $1 is not $2" >&2; exit 2; }; }
-check resume.tar 3d8b7ed583a3d23ace92c9263a7d59e006f06dc246adabf27e5d66dbdd7f15c1
-check prior.tar ed8263776dc09b7e64688b37bcd097b415740895aafdc83beb2abc6bf23efc50
-check pack.tar aa11101c9d47e45f3d5626342906090f5360dc2809da80c8318e6bdc21f90fbb
+check resume.tar <redacted-private-sha256>
+check prior.tar <redacted-private-sha256>
+check pack.tar <redacted-private-sha256>
 check card-values.json 36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207
-check pin_window.py dc204e1922afd9cb11ec7e437348b478c0e90f3b1c79de47f341c7c96e8f091b
+check pin_window.py <redacted-private-sha256>
 unset PIN_PILOT_TWINS PIN_ONLY PIN_PILOT_CRITIC_FOR HF_TOKEN HF_TOKEN_GGUF_WRITE HF_TOKEN_GGUF_READ PIN_GGUF_REPO PIN_GGUF_REVISION PIN_HF_TOKEN_FROM
 export PIN_STUB=1 PIN_STUB_CALL_S=30 PIN_GPU=CPU PIN_HIGH_MEM=1 PIN_SESSION=pinw13p PIN_WALL_S=1800
 export PIN_CAP_UNITS=0.07 PIN_CAP_MARGIN=0.03

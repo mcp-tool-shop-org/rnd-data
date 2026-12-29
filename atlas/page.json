@@ -47,64 +47,60 @@
   ],
   "changes": {
     "fileCounts": {
-      "added": 3,
+      "added": 1,
       "assigned": 0,
-      "changed": 0,
+      "changed": 5,
       "moved": 0,
-      "parts": 1,
+      "parts": 4,
       "removed": 0,
       "unassigned": 0
     },
     "items": [
       {
-        "kind": "landing",
-        "sentence": "README.md is now also read by runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json.",
+        "kind": "door",
+        "sentence": "CI now also runs tests/test_contract_parity.py.",
         "subjects": [
-          "README.md",
-          "runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json"
+          ".github/workflows/ci.yml",
+          "tests/test_contract_parity.py"
         ]
-      },
-      {
-        "kind": "landing",
-        "sentence": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/ is now read by runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json.",
-        "subjects": [
-          "runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/",
-          "runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json"
-        ]
-      },
-      {
-        "kind": "landing",
-        "sentence": "runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/README.md is now read by runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json.",
-        "subjects": [
-          "runs/facet--2027-slice5-e79-and-v0140-release-20261226/files/README.md",
-          "runs/facet--2027-slice5-e79-and-v0140-release-20261226/manifest.json"
-        ]
-      },
-      {
-        "kind": "landing",
-        "sentence": "And 1 more new writer or reader of a place.",
-        "subjects": []
       },
       {
         "kind": "counts",
-        "sentence": "3 files added, across 1 part.",
+        "sentence": "1 file added and 5 changed content, across 4 parts.",
         "subjects": []
       }
     ],
     "since": {
-      "commit": "cc6a20bc04aff080f287f3b302f9b45724b34319",
-      "generatedAt": "2026-12-26T11:45:03.069Z"
+      "commit": "478db09b74bea3650d8b827221a9ad74f5eeaa7e",
+      "generatedAt": "2026-12-29T00:20:03.187Z"
     },
     "unchanged": false
   },
-  "changesTogether": [],
+  "changesTogether": [
+    {
+      "a": "src/rnd_data/schema.py",
+      "b": "src/rnd_data/store.py",
+      "either": 6,
+      "partLabels": [
+        "src",
+        "src"
+      ],
+      "parts": [
+        "src",
+        "src"
+      ],
+      "relation": "inside",
+      "shared": 5
+    }
+  ],
   "changesTogetherNote": [
-    "Window: 180 days; a pair counts from 3 shared commits, since 0 source files reach 10 revisions; the floor rises to 10 when 25 do."
+    "Confidence is low: fewer than 25 source files reach 10 revisions in the window.",
+    "Window: 180 days; a pair counts from 3 shared commits, since 1 source file reaches 10 revisions; the floor rises to 10 when 25 do."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "1cc3f3dc9ebd9b7579b681365316e94a9ae5227f",
+  "commit": "e167a01a0c88667588e3d72b651fe9236730ab79",
   "defaultBranch": "main",
-  "derived": "7 parts, in shell (79 files), Python (73 files), CSS (2 files), TypeScript (2 files), Astro (1 file), JavaScript (1 file) and Rust (1 file). Work enters through 5 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.",
+  "derived": "7 parts, in shell (81 files), Python (76 files), Astro (2 files), CSS (2 files), JavaScript (2 files), TypeScript (2 files) and Rust (1 file). Work enters through 6 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.",
   "doors": [
     {
       "checks": [
@@ -137,7 +133,7 @@
         {
           "boundary": "tests",
           "depth": 0,
-          "files": 2
+          "files": 3
         }
       ],
       "runs": [
@@ -186,7 +182,7 @@
         {
           "boundary": "tests",
           "depth": 0,
-          "files": 2
+          "files": 3
         }
       ],
       "runs": [
@@ -220,20 +216,22 @@
         {
           "boundary": "site",
           "depth": 0,
-          "files": 5
+          "files": 7
         }
       ],
       "runs": [
+        "site/scripts/verify-site.mjs",
         "site/astro.config.mjs",
         "site/src/"
       ],
-      "runsCount": 2,
+      "runsCount": 3,
       "runsMore": 0,
       "sends": [
-        "deploys the site"
+        "deploys the site on a push to main or by hand"
       ],
       "stages": [],
       "triggers": [
+        "on a pull request to main touching 2 paths",
         "on a push to main touching 2 paths",
         "or by hand"
       ]
@@ -258,6 +256,26 @@
       "triggers": [
         "on a `branch_protection_rule` event",
         "on a schedule (`23 1 * * 1`), Monday at 01:23 UTC",
+        "or by hand"
+      ]
+    },
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": ".github/workflows/verifier-freshness.yml",
+      "id": ".github/workflows/verifier-freshness.yml",
+      "landings": [],
+      "name": "Verifier Freshness",
+      "pushes": false,
+      "reach": [],
+      "runs": [],
+      "runsCount": 0,
+      "runsMore": 0,
+      "sends": [],
+      "stages": [],
+      "triggers": [
+        "on a schedule (`17 3 * * 1`), Monday at 03:17 UTC",
         "or by hand"
       ]
     },
@@ -310,11 +328,13 @@
   ],
   "engine": "1.28.0",
   "generated": [],
-  "generatedAt": "2026-12-26T16:39:51.700Z",
+  "generatedAt": "2026-12-29T00:58:36.055Z",
   "limits": [
     "14 imports could not be resolved: `runs/receipts--colab--rung-prestep-muse-20261019--try5/files/prestep_fit_tokenizer.py` imports `pin_window`, which is no module on its import path and no declared dependency; `runs/receipts--colab--rung-prestep-muse-20261019--try5/files/rung_prestep_muse.py` imports `pin_window`, which is no module on its import path and no declared dependency; `runs/receipts--colab--rung-prestep-muse-20261019/files/derive_allow.py` imports `pin_window`, which is no module on its import path and no declared dependency; and 11 more.",
-    "84 writes and 143 reads use paths built at run time and are not named here.",
-    "8 writes and 89 reads go to a path their caller passes, not to this repository.",
+    "84 writes and 144 reads use paths built at run time and are not named here.",
+    "8 writes and 105 reads go to a path their caller passes, not to this repository.",
+    "2 reads go to the directory the command is run in or a path their caller passes, not to this repository.",
+    "1 read goes to the directory the command is run in (store.json), not to this repository.",
     "Statistics confidence is low: fewer than 25 source files reach 10 revisions in the window."
   ],
   "mainDoor": ".github/workflows/ci.yml",
@@ -330,7 +350,43 @@
   "parts": 7,
   "readers": [],
   "repo": "mcp-tool-shop-org/rnd-data",
-  "sequences": [],
+  "sequences": [
+    {
+      "entry": "test_fresh_ingest_tree_outputs_validate_under_both_verifiers",
+      "file": "tests/test_contract_parity.py",
+      "inner": [],
+      "part": "tests",
+      "partLabel": "tests",
+      "phrase": "`test_fresh_ingest_tree_outputs_validate_under_both_verifiers`",
+      "steps": [
+        {
+          "name": "Store",
+          "part": "src",
+          "partLabel": "src",
+          "phrase": "`Store`"
+        },
+        {
+          "name": "validate_document",
+          "part": "src",
+          "partLabel": "src",
+          "phrase": "`validate_document`"
+        },
+        {
+          "name": "validate_file",
+          "part": "src",
+          "partLabel": "src",
+          "phrase": "`validate_file`"
+        },
+        {
+          "name": "manifest",
+          "part": "src",
+          "partLabel": "src",
+          "phrase": "`manifest`",
+          "receiver": "Store"
+        }
+      ]
+    }
+  ],
   "startDoor": ".github/workflows/ci.yml",
   "startHere": [
     ".github/workflows/ci.yml",
@@ -341,9 +397,9 @@
   ],
   "summary": "The raw data behind the studio's research: every run's receipts and outputs, with a manifest per run (rnd-data-run/v1) that pins each file by SHA-256, plus its MIT read-only Python package under src/.",
   "summaryFrom": "person",
-  "testFiles": 3,
+  "testFiles": 4,
   "testedBy": {
-    "src": 2
+    "src": 3
   },
   "testedCodeParts": 1,
   "unnamedWrites": 84,

@@ -47,7 +47,7 @@ verify = [
 environments = ["python_full_version >= '3.11'"]
 
 [tool.uv.sources]
-mcptoolshop-rnd = { git = "https://github.com/mcp-tool-shop-org/rnd", rev = "77978647b10b191a15490826860592da8f436961" }
+mcptoolshop-rnd = { git = "https://github.com/mcp-tool-shop-org/rnd", rev = "a6f3d254fbdd6f0903ce7caab42888be4b0c7526" }
 
 [project.urls]
 Homepage = "https://mcp-tool-shop-org.github.io/rnd-data/"

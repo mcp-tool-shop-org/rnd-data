@@ -31,6 +31,14 @@
    "visibility": "public"
   },
   {
+   "path": "card-values.json",
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "bytes": 11011,
+   "tier": "T4",
+   "licence": "CC-BY-4.0",
+   "visibility": "public"
+  },
+  {
    "path": "job.log",
    "sha256": null,
    "bytes": 46644,
@@ -66,8 +74,8 @@
   },
   {
    "path": "out/critic-eval/s0/critic-eval.log",
-   "sha256": "2012a0c5afe5aca7b0705172acaead8fd559a55badbada8994a8ccba0e138370",
-   "bytes": 6237,
+   "sha256": "215c3cf09e265720fa7c2636eb2afb82028a4a580f4d77d20556592751686df7",
+   "bytes": 6198,
    "tier": "T4",
    "licence": "CC-BY-4.0",
    "visibility": "public"
@@ -165,6 +173,36 @@
  ],
  "copies": [
   {
+   "sha256": "0746213cc44db5388bae3827fee0fab0defcb5ceb2983d8614c9ddf3b364a2b2",
+   "store": "d",
+   "location": "blobs/07/0746213cc44db5388bae3827fee0fab0defcb5ceb2983d8614c9ddf3b364a2b2"
+  },
+  {
+   "sha256": "1325ab9fb19e58aaf882c9be839e11c7e05d4f9bb6fa3d69fe7e552e26d59ca8",
+   "store": "d",
+   "location": "blobs/13/1325ab9fb19e58aaf882c9be839e11c7e05d4f9bb6fa3d69fe7e552e26d59ca8"
+  },
+  {
+   "sha256": "57797381332d24aee754d1cf6e34316ba673b0e276fffe11e372cda6fd271036",
+   "store": "d",
+   "location": "blobs/57/57797381332d24aee754d1cf6e34316ba673b0e276fffe11e372cda6fd271036"
+  },
+  {
+   "sha256": "78b51dbe9cb1dd574cffbbb8f4d3582624a96d3d0a06a6a5b462c0c20d8e4ece",
+   "store": "d",
+   "location": "blobs/78/78b51dbe9cb1dd574cffbbb8f4d3582624a96d3d0a06a6a5b462c0c20d8e4ece"
+  },
+  {
+   "sha256": "b35cb0bb3d0a5c28d31d5b4cd88c1068e72d8ad0571d8d87b3fdcf3adf4a0729",
+   "store": "d",
+   "location": "blobs/b3/b35cb0bb3d0a5c28d31d5b4cd88c1068e72d8ad0571d8d87b3fdcf3adf4a0729"
+  },
+  {
+   "sha256": "f6bcaa3525c5c9931e10d0d6d7b7de68ddfefaa6c510d1eb0057e04f413f80c0",
+   "store": "d",
+   "location": "blobs/f6/f6bcaa3525c5c9931e10d0d6d7b7de68ddfefaa6c510d1eb0057e04f413f80c0"
+  },
+  {
    "sha256": "bac650d34a7638bb0aeb5342646d24e3b9ad6b44c9b383621faa482b990a367d",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/.end"
@@ -180,17 +218,17 @@
    "location": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/.fetch.out"
   },
   {
+   "sha256": "36cd89bbd95f2918528ae40b6ebfc1b91c3f17daccc0db708f36251b0bc9e207",
+   "store": "rnd-data",
+   "location": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/card-values.json"
+  },
+  {
    "sha256": "bad53f87c5e653d46ad71bd092637f714590cca73bd4d9b67b4d1109213745bf",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/launch.out"
   },
   {
-   "sha256": "f6bcaa3525c5c9931e10d0d6d7b7de68ddfefaa6c510d1eb0057e04f413f80c0",
-   "store": "d",
-   "location": "blobs/f6/f6bcaa3525c5c9931e10d0d6d7b7de68ddfefaa6c510d1eb0057e04f413f80c0"
-  },
-  {
-   "sha256": "2012a0c5afe5aca7b0705172acaead8fd559a55badbada8994a8ccba0e138370",
+   "sha256": "215c3cf09e265720fa7c2636eb2afb82028a4a580f4d77d20556592751686df7",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/out/critic-eval/s0/critic-eval.log"
   },
@@ -210,38 +248,13 @@
    "location": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/status.log"
   },
   {
-   "sha256": "b35cb0bb3d0a5c28d31d5b4cd88c1068e72d8ad0571d8d87b3fdcf3adf4a0729",
-   "store": "d",
-   "location": "blobs/b3/b35cb0bb3d0a5c28d31d5b4cd88c1068e72d8ad0571d8d87b3fdcf3adf4a0729"
-  },
-  {
-   "sha256": "0746213cc44db5388bae3827fee0fab0defcb5ceb2983d8614c9ddf3b364a2b2",
-   "store": "d",
-   "location": "blobs/07/0746213cc44db5388bae3827fee0fab0defcb5ceb2983d8614c9ddf3b364a2b2"
-  },
-  {
-   "sha256": "78b51dbe9cb1dd574cffbbb8f4d3582624a96d3d0a06a6a5b462c0c20d8e4ece",
-   "store": "d",
-   "location": "blobs/78/78b51dbe9cb1dd574cffbbb8f4d3582624a96d3d0a06a6a5b462c0c20d8e4ece"
-  },
-  {
-   "sha256": "57797381332d24aee754d1cf6e34316ba673b0e276fffe11e372cda6fd271036",
-   "store": "d",
-   "location": "blobs/57/57797381332d24aee754d1cf6e34316ba673b0e276fffe11e372cda6fd271036"
-  },
-  {
-   "sha256": "1325ab9fb19e58aaf882c9be839e11c7e05d4f9bb6fa3d69fe7e552e26d59ca8",
-   "store": "d",
-   "location": "blobs/13/1325ab9fb19e58aaf882c9be839e11c7e05d4f9bb6fa3d69fe7e552e26d59ca8"
-  },
-  {
    "sha256": "2c5a02b7de78929de12312d2dcb10ef11505a06a1bc38c5f29f699a5622858c0",
    "store": "rnd-data",
    "location": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/vm_gate.py"
   }
  ],
  "private_files": {
-  "item-text": 12
+  "item-text": 11
  },
  "ingested": "2026-10-19",
  "rnd_commit": "6c0ec58768b4114ee81804b04b8b5ec8c39e2b0f"
