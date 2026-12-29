@@ -13,11 +13,11 @@
           "path": ".github/dependabot.yml"
         },
         {
-          "hash": "f7454fac26f9425bab22c45d12d6b6b33c80465e4f66ba9888d1179ff308bb63",
+          "hash": "0d2439c44ec935f50332375aa1e198dae62043790a25ab6713532e8c4528415b",
           "path": ".github/workflows/ci.yml"
         },
         {
-          "hash": "2d13f3d4ab44a8480b899cd722cc9c389f39d09472133ee41d292d41330c2729",
+          "hash": "fffc1683e3f53e3ddac9fd5cbd44671abe6af42830645d54f87768db0b5a973a",
           "path": ".github/workflows/pages.yml"
         },
         {
@@ -27,6 +27,10 @@
         {
           "hash": "1ab060d959e26c04136a962fe22423d62ef4c1f3c39292bb7ab85aee9a5284c7",
           "path": ".github/workflows/scorecard.yml"
+        },
+        {
+          "hash": "e750971e5b2db5def7e2325c0c8e642e2cda5c6d0ad25ab629b48fe95e3c6c7c",
+          "path": ".github/workflows/verifier-freshness.yml"
         }
       ],
       "globs": [
@@ -239,7 +243,7 @@
           "path": "SHIP_GATE.md"
         },
         {
-          "hash": "3ed644779680b0ea5ef7c1cdda282e832cb8c936e65e384faf0dd07f76574510",
+          "hash": "8b81d9c6878235e0967bab1ebc13976235a2dd4f10ddae6b0e1b2fddf44e29e0",
           "path": "pyproject.toml"
         },
         {
@@ -247,7 +251,7 @@
           "path": "store.json"
         },
         {
-          "hash": "d5b4db7c5fc9eb30553cfcd70056cdce4c6d025e701a8f2889d5f67fe5eb2e85",
+          "hash": "05117e6583b88dbdeb47c17540282906f9c21afb08bdf2decaa71b6ed245ba31",
           "path": "uv.lock"
         },
         {
@@ -8909,7 +8913,7 @@
       "unresolvedSites": 14
     },
     {
-      "dynamicReads": 0,
+      "dynamicReads": 1,
       "dynamicSpawns": 0,
       "dynamicSpawnsInTests": 0,
       "dynamicWrites": 0,
@@ -8917,7 +8921,7 @@
       "externals": 0,
       "files": [
         {
-          "hash": "1e9b8273663711b5530aa8e8f552b0459f67f186e0e0b49f48908393736aaa16",
+          "hash": "14087f9ecfec59f3c1e486274e1fef6a3d0ff9272b7112dcdc52b3e207932b9d",
           "importNames": [
             {
               "form": "import",
@@ -8973,11 +8977,11 @@
           "path": "site/astro.config.mjs"
         },
         {
-          "hash": "289866f36b5ba7db4e776325fafb0fb13dbb15472d9b3f9bbb249d2d019df62c",
+          "hash": "40b24a6d1a272f1c27db1578c7560c13a5181fb591db361df09fe9fc88f28b05",
           "path": "site/package-lock.json"
         },
         {
-          "hash": "89da83b726cef9989a63ad20e63affa6ab88d5c3cc70d15df1e911d54e386d58",
+          "hash": "65f322ae0c76af86fded9be2802ffe32992d4dd9daa90f43f64c40ef4976e7da",
           "path": "site/package.json"
         },
         {
@@ -8985,8 +8989,107 @@
           "path": "site/public/favicon.svg"
         },
         {
+          "entry": "main",
+          "entryRule": 1,
+          "failurePaths": [
+            {
+              "in": "parseArgs",
+              "kind": "throw",
+              "line": 40
+            },
+            {
+              "in": "resolveDistTarget",
+              "kind": "catch",
+              "line": 93
+            }
+          ],
+          "hash": "5e278bed3c146b400a7c47384b70f2954104b07aa33aa0b6f106ee90d66740f7",
+          "path": "site/scripts/verify-site.mjs",
+          "sequences": [
+            {
+              "calls": [
+                {
+                  "line": 190,
+                  "name": "charCodeAt",
+                  "target": null
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "scanHtmlOpeningTags"
+            },
+            {
+              "calls": [
+                {
+                  "line": 190,
+                  "name": "charCodeAt",
+                  "target": null,
+                  "via": "scanHtmlOpeningTags"
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "extractInternalRefsFromHtml"
+            },
+            {
+              "calls": [
+                {
+                  "line": 190,
+                  "name": "charCodeAt",
+                  "target": null,
+                  "via": "scanHtmlOpeningTags"
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "verifyInternalLinks"
+            },
+            {
+              "calls": [
+                {
+                  "line": 190,
+                  "name": "charCodeAt",
+                  "target": null,
+                  "via": "scanHtmlOpeningTags"
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": true,
+              "isDefaultExport": false,
+              "name": "main"
+            }
+          ]
+        },
+        {
           "hash": "56755a62856489a813592bf7445b063271a5fec4b9b4fbf7d7fcbd60c4715e86",
           "path": "site/src/assets/logo.png"
+        },
+        {
+          "hash": "b217f5eeb70f5455e2f9ed9771c2d6a19d8c513eeed867f9e5a3590c8af259a4",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 2,
+              "names": [
+                {
+                  "name": "Icon"
+                }
+              ],
+              "purl": "pkg:npm/%40astrojs/starlight",
+              "specifier": "@astrojs/starlight/components",
+              "typeOnly": false
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40astrojs/starlight"
+            }
+          ],
+          "path": "site/src/components/Search.astro"
         },
         {
           "constantOnly": true,
@@ -9202,6 +9305,16 @@
       "importConfidence": "full",
       "name": "site",
       "origin": "authored",
+      "outsidePlaces": [
+        {
+          "reads": 16,
+          "where": [
+            "caller"
+          ],
+          "writes": 0
+        }
+      ],
+      "outsideReads": 16,
       "role": "docs",
       "testedBy": 0,
       "unresolvedSites": 0
@@ -9373,6 +9486,7 @@
           "exports": [
             "is_legacy_rnd_watch_id",
             "is_safe_rel_posix_path",
+            "load_and_validate_file",
             "load_schemas",
             "validate_document",
             "validate_file"
@@ -9381,25 +9495,25 @@
             {
               "in": "_resolve_ref",
               "kind": "raise",
-              "line": 72
+              "line": 80
             },
             {
-              "in": "validate_file",
+              "in": "load_and_validate_file",
               "kind": "except",
-              "line": 281
+              "line": 421
             },
             {
-              "in": "validate_file",
+              "in": "load_and_validate_file",
               "kind": "except",
-              "line": 283
+              "line": 423
             },
             {
-              "in": "validate_file",
+              "in": "load_and_validate_file",
               "kind": "except",
-              "line": 287
+              "line": 427
             }
           ],
-          "hash": "588d5349ae79e69958682469679b25e31fa8e1544fba879b8348816451126a80",
+          "hash": "29e9355fffe78c59e2ae1052041c2509019e72d5e95bd09fbeaa4c549ddbec80",
           "path": "src/rnd_data/schema.py"
         },
         {
@@ -9411,6 +9525,8 @@
           "path": "src/rnd_data/schemas/store-v1.schema.json"
         },
         {
+          "entry": "resolve_root",
+          "entryRule": 4,
           "exports": [
             "blob_rel",
             "leading_licence_id",
@@ -9420,64 +9536,104 @@
             {
               "in": "blob_rel",
               "kind": "raise",
-              "line": 47
+              "line": 48
+            },
+            {
+              "in": "_resolve_store_path",
+              "kind": "raise",
+              "line": 65
+            },
+            {
+              "in": "_resolve_store_path",
+              "kind": "raise",
+              "line": 73
             },
             {
               "in": "resolve_root",
               "kind": "raise",
-              "line": 68
+              "line": 95
             },
             {
               "in": "resolve_root",
               "kind": "raise",
-              "line": 80
+              "line": 107
             },
             {
               "in": "_load_store_json",
               "kind": "raise",
-              "line": 106
-            },
-            {
-              "in": "manifest",
-              "kind": "raise",
-              "line": 128
-            },
-            {
-              "in": "manifest",
-              "kind": "raise",
               "line": 136
             },
             {
-              "in": "manifest",
+              "in": "_load_manifest",
               "kind": "raise",
-              "line": 145
+              "line": 173
             },
             {
-              "in": "manifest",
+              "in": "_load_manifest",
               "kind": "raise",
-              "line": 153
+              "line": 184
+            },
+            {
+              "in": "_load_manifest",
+              "kind": "raise",
+              "line": 193
+            },
+            {
+              "in": "_load_manifest",
+              "kind": "raise",
+              "line": 200
             },
             {
               "in": "runs",
               "kind": "raise",
-              "line": 180
+              "line": 232
             },
             {
               "in": "where",
               "kind": "raise",
-              "line": 237
+              "line": 289
             },
             {
               "in": "schema",
               "kind": "raise",
-              "line": 351
+              "line": 403
             }
           ],
-          "hash": "64b66e752bbfc2035d4fdf68c0b239a88de04e439d879d362796a59eff85e65f",
+          "hash": "b43bbcdc6c517f395fa93932da9a6b4e4bbc8b0ad4730faede61ba61182623cc",
           "importsFiles": [
             "src/rnd_data/schema.py"
           ],
-          "path": "src/rnd_data/store.py"
+          "path": "src/rnd_data/store.py",
+          "sequences": [
+            {
+              "calls": [
+                {
+                  "line": 59,
+                  "name": "resolve",
+                  "target": null
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "_resolve_store_path"
+            },
+            {
+              "calls": [
+                {
+                  "branch": "explicit is not None and str(explicit).strip() != \"\"",
+                  "line": 59,
+                  "name": "resolve",
+                  "target": null,
+                  "via": "_resolve_store_path"
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "resolve_root"
+            }
+          ]
         }
       ],
       "globs": [
@@ -9493,9 +9649,24 @@
             "caller"
           ],
           "writes": 0
+        },
+        {
+          "reads": 2,
+          "where": [
+            "caller",
+            "cwd"
+          ],
+          "writes": 0
+        },
+        {
+          "reads": 1,
+          "where": [
+            "cwd:store.json"
+          ],
+          "writes": 0
         }
       ],
-      "outsideReads": 1,
+      "outsideReads": 4,
       "role": "code",
       "testRunners": [
         "pytest"
@@ -9536,20 +9707,29 @@
             "test_leading_licence_id_all_four_forms",
             "test_live_repo_ls_counts",
             "test_live_repo_manifests_and_store_validate",
+            "test_load_schemas_mutation_does_not_corrupt_cache",
             "test_ls_filters_mixed_private_only_and_no_match",
+            "test_module_entrypoint",
             "test_root_resolution_and_error_shape",
             "test_schema_api_and_cli_check",
             "test_seeded_bad_manifests_are_refused",
             "test_seeded_path_and_copy_location_rules",
             "test_show_command_and_errors",
+            "test_store_allows_symlinked_parent_root_and_ignores_non_manifest_entries",
+            "test_store_invalid_manifest_raises_exact_error",
+            "test_store_manifest_and_ids_mutation_do_not_corrupt_cache",
+            "test_store_reads_schemas_and_manifests_once",
+            "test_store_reads_validated_json_files_once",
+            "test_store_rejects_symlinks_escaping_root",
             "test_wheel_and_sdist_ship_no_data",
             "test_where_declared_and_undeclared_never_touches_blobs",
             "write_fixture_store"
           ],
-          "hash": "5404f5f10f574d8c4b5b8e46093b46cdb02c384fb13fed40e9e63d72663af14f",
+          "hash": "b4e0a2cd7d735b735e4df335a82c091062ae4dc64fc3a08c5550180f932b32d6",
           "importsFiles": [
             "src/rnd_data/__init__.py",
-            "src/rnd_data/cli.py"
+            "src/rnd_data/cli.py",
+            "src/rnd_data/schema.py"
           ],
           "path": "tests/test_rnd_data.py",
           "pytestStyle": true,
@@ -9635,7 +9815,7 @@
           "programs": [
             "uv"
           ],
-          "step": "Fresh-venv wheel install and ls check"
+          "step": "Fresh-venv wheel install and CLI smoke checks"
         },
         {
           "dir": "",
@@ -9646,12 +9826,36 @@
           "step": "Atlas check"
         },
         {
-          "dir": "site",
-          "job": "ci",
+          "dir": "",
+          "job": "python-matrix",
           "programs": [
-            "npm"
+            "uv"
           ],
-          "step": "Audit site npm dependencies"
+          "step": "Install dev dependencies"
+        },
+        {
+          "dir": "",
+          "job": "python-matrix",
+          "programs": [
+            ".venv/bin/pytest"
+          ],
+          "step": "Test with coverage (-W error)"
+        },
+        {
+          "dir": "",
+          "job": "python-matrix",
+          "programs": [
+            ".venv/bin/python"
+          ],
+          "step": "Build wheel"
+        },
+        {
+          "dir": "",
+          "job": "python-matrix",
+          "programs": [
+            "uv"
+          ],
+          "step": "Fresh-venv wheel install and CLI smoke checks"
         }
       ],
       "elsewhere": [],
@@ -9685,10 +9889,43 @@
               "version": "22"
             }
           ]
+        },
+        {
+          "basis": "declared",
+          "name": "python-matrix",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ]
         }
       ],
       "landings": [],
-      "mentions": [],
+      "mentions": [
+        {
+          "job": "ci",
+          "path": "runs/rnd-watch/manifest.json"
+        },
+        {
+          "job": "python-matrix",
+          "path": "runs/rnd-watch/manifest.json"
+        },
+        {
+          "job": "ci",
+          "path": "store.json"
+        },
+        {
+          "job": "python-matrix",
+          "path": "store.json"
+        }
+      ],
       "name": "CI",
       "permissions": [
         "contents:read"
@@ -9736,6 +9973,11 @@
           "runKind": "executes"
         },
         {
+          "job": "python-matrix",
+          "path": "src/rnd_data/cli.py",
+          "runKind": "executes"
+        },
+        {
           "directory": true,
           "job": "ci",
           "path": "tests/",
@@ -9767,6 +10009,11 @@
           "files": 2,
           "job": "ci",
           "runner": "pytest",
+          "step": "Test with coverage (-W error)"
+        },
+        {
+          "job": "python-matrix",
+          "runner": null,
           "step": "Test with coverage (-W error)"
         }
       ],
@@ -9814,6 +10061,27 @@
           "step": "Install locked dependencies",
           "tool": "uv sync",
           "why": "no setup-python step before it"
+        },
+        {
+          "job": "python-matrix",
+          "manifest": "pyproject.toml",
+          "requires": ">=3.10",
+          "rule": "D1-python",
+          "step": "Test with coverage (-W error)",
+          "tool": "pytest error",
+          "why": "no setup-python step before it"
+        }
+      ],
+      "unresolvedExpressions": [
+        {
+          "adds": "words",
+          "job": "python-matrix",
+          "step": "Install dev dependencies"
+        },
+        {
+          "adds": "words",
+          "job": "python-matrix",
+          "step": "Fresh-venv wheel install and CLI smoke checks"
         }
       ],
       "uses": [
@@ -9840,11 +10108,75 @@
           "programs": [
             "npm"
           ],
+          "step": "Audit site dependencies"
+        },
+        {
+          "dir": "site",
+          "job": "build",
+          "programs": [
+            "npm"
+          ],
+          "step": "Check site"
+        },
+        {
+          "dir": "site",
+          "job": "build",
+          "programs": [
+            "npm"
+          ],
           "step": "Build site"
+        },
+        {
+          "dir": "site",
+          "job": "build",
+          "programs": [
+            "echo",
+            "node",
+            "npm"
+          ],
+          "step": "Test site"
+        },
+        {
+          "dir": "",
+          "job": "build",
+          "programs": [
+            "node",
+            "npm",
+            "test"
+          ],
+          "step": "Verify built site"
+        },
+        {
+          "dir": "",
+          "job": "build",
+          "programs": [
+            "echo"
+          ],
+          "step": "Write build summary"
         }
       ],
       "elsewhere": [],
       "file": ".github/workflows/pages.yml",
+      "gated": [
+        {
+          "jobs": [
+            "build",
+            "deploy"
+          ],
+          "pushes": false,
+          "sends": [
+            "deploysPages"
+          ],
+          "stages": [],
+          "when": {
+            "branches": [
+              "main"
+            ],
+            "byHand": true,
+            "event": "push"
+          }
+        }
+      ],
       "jobs": [
         {
           "basis": "declared",
@@ -9896,7 +10228,12 @@
         }
       ],
       "landings": [],
-      "mentions": [],
+      "mentions": [
+        {
+          "job": "build",
+          "path": "site/package.json"
+        }
+      ],
       "name": "Deploy site to GitHub Pages",
       "permissions": [
         "contents:read",
@@ -9908,7 +10245,7 @@
         {
           "boundary": "site",
           "depth": 0,
-          "files": 5
+          "files": 7
         }
       ],
       "readers": [],
@@ -9921,6 +10258,11 @@
           "via": "astro build"
         },
         {
+          "job": "build",
+          "path": "site/scripts/verify-site.mjs",
+          "runKind": "executes"
+        },
+        {
           "directory": true,
           "job": "build",
           "matched": true,
@@ -9929,10 +10271,10 @@
           "via": "astro build"
         }
       ],
-      "runsCount": 2,
+      "runsCount": 3,
       "secrets": [],
       "sends": {
-        "deploysPages": true,
+        "deploysPages": false,
         "dispatchesTo": [],
         "opensIssues": false,
         "opensIssuesOnFailure": false,
@@ -9942,7 +10284,24 @@
         "releases": false
       },
       "stages": [],
+      "tests": [
+        {
+          "job": "build",
+          "runner": null,
+          "step": "Test site"
+        }
+      ],
       "triggers": [
+        {
+          "branches": [
+            "main"
+          ],
+          "event": "pull_request",
+          "paths": [
+            ".github/workflows/pages.yml",
+            "site/**"
+          ]
+        },
         {
           "branches": [
             "main"
@@ -9955,6 +10314,13 @@
         },
         {
           "event": "workflow_dispatch"
+        }
+      ],
+      "unresolvedExpressions": [
+        {
+          "adds": "words",
+          "job": "build",
+          "step": "Write build summary"
         }
       ],
       "uses": [
@@ -10332,6 +10698,80 @@
     },
     {
       "checksCount": 0,
+      "commands": [
+        {
+          "dir": "",
+          "job": "check-verifier-pin",
+          "programs": [
+            "python3"
+          ],
+          "step": "Verify mcptoolshop-rnd pin matches latest release tag"
+        }
+      ],
+      "elsewhere": [],
+      "file": ".github/workflows/verifier-freshness.yml",
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "check-verifier-pin",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [
+        {
+          "job": "check-verifier-pin",
+          "path": "pyproject.toml"
+        }
+      ],
+      "name": "Verifier Freshness",
+      "permissions": [
+        "contents:read"
+      ],
+      "pushes": false,
+      "reach": [],
+      "readers": [],
+      "runs": [],
+      "runsCount": 0,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "triggers": [
+        {
+          "cron": "17 3 * * 1",
+          "event": "schedule"
+        },
+        {
+          "event": "workflow_dispatch"
+        }
+      ],
+      "uses": [
+        "actions/checkout"
+      ],
+      "usesWorkflowToken": false
+    },
+    {
+      "checksCount": 0,
       "commands": [],
       "elsewhere": [],
       "file": "pyproject.toml",
@@ -10394,8 +10834,8 @@
   ],
   "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "956624baf24b59a866528b6cb86f4c426a6a7289",
-    "tracked": 1331
+    "commit": "478db09b74bea3650d8b827221a9ad74f5eeaa7e",
+    "tracked": 1334
   },
   "landings": [
     {
@@ -10545,20 +10985,15 @@
     {
       "readers": [
         {
-          "by": "src/rnd_data/schema.py",
-          "call": "read_text",
-          "confidence": "ast"
-        },
-        {
-          "by": "src/rnd_data/store.py",
-          "call": "glob",
-          "confidence": "ast"
-        },
-        {
-          "by": "src/rnd_data/store.py",
-          "call": "read_text",
-          "confidence": "ast"
-        },
+          "by": ".github/workflows/verifier-freshness.yml",
+          "confidence": "config"
+        }
+      ],
+      "target": "pyproject.toml",
+      "writers": []
+    },
+    {
+      "readers": [
         {
           "by": "tests/test_rnd_data.py",
           "call": "literal",
@@ -19911,6 +20346,16 @@
     {
       "readers": [
         {
+          "by": ".github/workflows/ci.yml",
+          "confidence": "config"
+        }
+      ],
+      "target": "runs/rnd-watch/manifest.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
           "by": "runs/studio-fleet--dec25-ga-facet-slice1-armature-v0120-20261226/manifest.json",
           "call": "configuration",
           "confidence": "config"
@@ -24531,6 +24976,16 @@
     {
       "readers": [
         {
+          "by": ".github/workflows/pages.yml",
+          "confidence": "config"
+        }
+      ],
+      "target": "site/package.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
           "by": "site/astro.config.mjs",
           "call": "content-collection",
           "confidence": "ast"
@@ -24576,19 +25031,13 @@
     {
       "readers": [
         {
+          "by": ".github/workflows/ci.yml",
+          "confidence": "config"
+        },
+        {
           "by": "site/src/content/docs/handbook/package.md",
           "call": "--check",
           "confidence": "text"
-        },
-        {
-          "by": "src/rnd_data/schema.py",
-          "call": "read_text",
-          "confidence": "weak"
-        },
-        {
-          "by": "src/rnd_data/store.py",
-          "call": "read_text",
-          "confidence": "weak"
         },
         {
           "by": "tests/test_rnd_data.py",
@@ -24607,7 +25056,7 @@
       "path": "site/package.json",
       "private": true,
       "role": "installed",
-      "roleFrom": "door CI, job ci, step Audit site npm dependencies: npm ci in site",
+      "roleFrom": "door Deploy site to GitHub Pages, job build, step Install site dependencies: npm ci in site",
       "version": "0.0.1"
     }
   ],
@@ -24661,6 +25110,16 @@
       "purl": "pkg:npm/tailwindcss",
       "range": "^4.2.0",
       "version": "4.3.3",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "devDependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "typescript",
+      "purl": "pkg:npm/typescript",
+      "range": "^6.0.3",
+      "version": "6.0.3",
       "versionFrom": "site/package-lock.json"
     }
   ],
