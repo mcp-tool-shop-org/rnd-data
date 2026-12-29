@@ -2,16 +2,17 @@
 
 from __future__ import annotations
 
-import json
 import os
 import re
 from collections.abc import Mapping
+from copy import deepcopy
 from pathlib import Path
 from typing import Any
 
 from .schema import (
     RUN_SCHEMA,
     STORE_SCHEMA,
+    load_and_validate_file,
     load_schemas,
     validate_document,
     validate_file,
@@ -53,6 +54,31 @@ def blob_rel(sha256: str) -> str:
     return f"blobs/{sha256[:2]}/{sha256}"
 
 
+def _resolve_store_path(root: Path, *parts: str, root_resolved: Path | None = None) -> Path:
+    """Resolve `root / parts` while rejecting symlinks below `root` or paths escaping `root`."""
+    resolved_root = root.resolve() if root_resolved is None else root_resolved
+    rel = "/".join(parts)
+    current = root
+    for part in parts:
+        current = current / part
+        if current.is_symlink():
+            raise RndDataError(
+                "SYMLINK_NOT_ALLOWED",
+                f"store path {rel!r} must not be or traverse a symlink",
+                "replace symlinks inside the store with regular files and directories",
+                exit_code=1,
+            )
+    resolved_target = current.resolve()
+    if not resolved_target.is_relative_to(resolved_root):
+        raise RndDataError(
+            "SYMLINK_NOT_ALLOWED",
+            f"store path {rel!r} resolves outside the store root",
+            "keep all store metadata and manifests inside the store root directory",
+            exit_code=1,
+        )
+    return current
+
+
 def resolve_root(
     root: str | Path | None = None,
     *,
@@ -64,7 +90,8 @@ def resolve_root(
     explicit = root if root is not None else environ.get("RND_DATA")
     if explicit is not None and str(explicit).strip() != "":
         candidate = Path(explicit)
-        if not (candidate / "store.json").is_file():
+        store_json = _resolve_store_path(candidate, "store.json")
+        if not store_json.is_file():
             raise RndDataError(
                 "NOT_A_STORE",
                 "specified root does not hold store.json",
@@ -74,7 +101,7 @@ def resolve_root(
         return candidate
 
     here = Path.cwd() if cwd is None else Path(cwd)
-    if (here / "store.json").is_file():
+    if _resolve_store_path(here, "store.json").is_file():
         return here
 
     raise RndDataError(
@@ -96,12 +123,15 @@ class Store:
         cwd: Path | None = None,
     ) -> None:
         self.root = resolve_root(root, env=env, cwd=cwd)
+        self._root_resolved = self.root.resolve()
         self._store_data = self._load_store_json()
+        self._manifest_cache: dict[str, dict[str, Any]] = {}
+        self._manifest_ids_cache: tuple[str, ...] | None = None
 
     def _load_store_json(self) -> dict[str, Any]:
-        store_path = self.root / "store.json"
-        schema_id, problems = validate_file(store_path)
-        if problems or schema_id != STORE_SCHEMA:
+        store_path = _resolve_store_path(self.root, "store.json", root_resolved=self._root_resolved)
+        schema_id, problems, data = load_and_validate_file(store_path)
+        if problems or schema_id != STORE_SCHEMA or not isinstance(data, dict):
             detail = "; ".join(problems) if problems else f"expected schema {STORE_SCHEMA!r}"
             raise RndDataError(
                 "STORE_INVALID",
@@ -109,21 +139,36 @@ class Store:
                 "run `rnd-data schema --check store.json` to inspect every problem",
                 exit_code=1,
             )
-        return json.loads(store_path.read_text(encoding="utf-8"))
+        return data
 
     def store_manifest(self) -> dict[str, Any]:
         """Return a copy of the validated `store.json` document."""
-        return dict(self._store_data)
+        return deepcopy(self._store_data)
+
+    def _manifest_ids(self) -> tuple[str, ...]:
+        if self._manifest_ids_cache is None:
+            runs_dir = _resolve_store_path(self.root, "runs", root_resolved=self._root_resolved)
+            if not runs_dir.is_dir():
+                self._manifest_ids_cache = ()
+            else:
+                ids: list[str] = []
+                for child in sorted(runs_dir.iterdir(), key=lambda p: p.name):
+                    run_dir = _resolve_store_path(self.root, "runs", child.name, root_resolved=self._root_resolved)
+                    if not run_dir.is_dir():
+                        continue
+                    manifest_path = _resolve_store_path(
+                        self.root, "runs", child.name, "manifest.json", root_resolved=self._root_resolved
+                    )
+                    if manifest_path.is_file():
+                        ids.append(child.name)
+                self._manifest_ids_cache = tuple(ids)
+        return self._manifest_ids_cache
 
     def manifest_ids(self) -> list[str]:
         """Return the sorted list of manifest directory names under `runs/`."""
-        runs_dir = self.root / "runs"
-        if not runs_dir.is_dir():
-            return []
-        return sorted(p.parent.name for p in runs_dir.glob("*/manifest.json") if p.is_file())
+        return list(self._manifest_ids())
 
-    def manifest(self, run_id: str) -> dict[str, Any]:
-        """Load and validate one run or collection manifest (`runs/<id>/manifest.json`)."""
+    def _load_manifest(self, run_id: str) -> dict[str, Any]:
         if not isinstance(run_id, str) or not _SAFE_RUN_ID_RE.match(run_id) or ".." in run_id:
             raise RndDataError(
                 "BAD_RUN_ID",
@@ -131,7 +176,10 @@ class Store:
                 "run `rnd-data ls` to see valid run and collection ids",
                 exit_code=2,
             )
-        mpath = self.root / "runs" / run_id / "manifest.json"
+        cached = self._manifest_cache.get(run_id)
+        if cached is not None:
+            return cached
+        mpath = _resolve_store_path(self.root, "runs", run_id, "manifest.json", root_resolved=self._root_resolved)
         if not mpath.is_file():
             raise RndDataError(
                 "NO_RUN",
@@ -139,8 +187,8 @@ class Store:
                 "run `rnd-data ls` to list available run and collection ids",
                 exit_code=1,
             )
-        schema_id, problems = validate_file(mpath)
-        if problems or schema_id != RUN_SCHEMA:
+        schema_id, problems, data = load_and_validate_file(mpath)
+        if problems or schema_id != RUN_SCHEMA or not isinstance(data, dict):
             detail = "; ".join(problems) if problems else f"expected schema {RUN_SCHEMA!r}"
             raise RndDataError(
                 "MANIFEST_INVALID",
@@ -148,7 +196,6 @@ class Store:
                 f"run `rnd-data schema --check runs/{run_id}/manifest.json` to inspect every problem",
                 exit_code=1,
             )
-        data = json.loads(mpath.read_text(encoding="utf-8"))
         if data.get("id") != run_id:
             raise RndDataError(
                 "MANIFEST_ID_MISMATCH",
@@ -156,13 +203,18 @@ class Store:
                 "the manifest's id must match its directory under runs/",
                 exit_code=1,
             )
+        self._manifest_cache[run_id] = data
         return data
+
+    def manifest(self, run_id: str) -> dict[str, Any]:
+        """Load and validate one run or collection manifest (`runs/<id>/manifest.json`)."""
+        return deepcopy(self._load_manifest(run_id))
 
     def licence_identifiers(self) -> list[str]:
         """Return sorted unique leading licence identifiers present across all public entries."""
         ids: set[str] = set()
-        for rid in self.manifest_ids():
-            m = self.manifest(rid)
+        for rid in self._manifest_ids():
+            m = self._load_manifest(rid)
             for entry in m.get("files", ()):
                 if entry.get("visibility") == "public" and entry.get("licence"):
                     ids.add(leading_licence_id(entry["licence"]))
@@ -185,8 +237,8 @@ class Store:
             )
 
         rows: list[dict[str, Any]] = []
-        for rid in self.manifest_ids():
-            m = self.manifest(rid)
+        for rid in self._manifest_ids():
+            m = self._load_manifest(rid)
             mkind = m.get("kind")
             msource = m.get("source", "")
             files = m.get("files", ())
@@ -247,8 +299,8 @@ class Store:
         by_sha: dict[str, dict[str, Any]] = {}
         matched_shas: set[str] = set()
 
-        for rid in self.manifest_ids():
-            m = self.manifest(rid)
+        for rid in self._manifest_ids():
+            m = self._load_manifest(rid)
             public_shas_in_manifest: set[str] = set()
             for entry in m.get("files", ()):
                 if entry.get("visibility") != "public":
@@ -293,7 +345,7 @@ class Store:
                     csha in public_shas_in_manifest
                     and csha in by_sha
                     and isinstance(cstore, str)
-                    and cstore != "rnd-data-private"
+                    and cstore.strip().lower() != "rnd-data-private"
                     and isinstance(cloc, str)
                 ):
                     resolved_loc = cloc if cstore == "rnd-data" else blob_rel(csha)

@@ -14,7 +14,6 @@ export default defineConfig({
       logo: {
         src: './src/assets/logo.png',
         alt: 'rnd-data',
-        href: '/rnd-data/',
         replacesTitle: false,
       },
       disable404Route: true,
@@ -28,6 +27,9 @@ export default defineConfig({
         },
       ],
       customCss: ['./src/styles/starlight-custom.css'],
+      components: {
+        Search: './src/components/Search.astro',
+      },
     }),
   ],
   vite: {

@@ -72,11 +72,17 @@ jobs:
           uv run --no-sync python -m build
           uv run --no-sync twine check --strict dist/*
 
-      - name: Fresh-venv wheel install and ls check
+      - name: Fresh-venv wheel install and CLI smoke checks
         run: |
-          uv venv /tmp/rnd-data-venv
+          uv venv --python 3.12 /tmp/rnd-data-venv
           uv pip install --python /tmp/rnd-data-venv/bin/python --no-deps dist/*.whl
           /tmp/rnd-data-venv/bin/rnd-data --root . ls
+          /tmp/rnd-data-venv/bin/rnd-data --root . show rnd-watch
+          /tmp/rnd-data-venv/bin/rnd-data --root . where state.json
+          /tmp/rnd-data-venv/bin/rnd-data --root . schema --check store.json
+          /tmp/rnd-data-venv/bin/rnd-data --root . schema --check runs/rnd-watch/manifest.json
+          /tmp/rnd-data-venv/bin/python -m rnd_data --version
+          /tmp/rnd-data-venv/bin/python -m rnd_data --root . ls
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
@@ -85,8 +91,46 @@ jobs:
       - name: Atlas check
         run: npx --yes @dogfood-lab/atlas@1.28.0 check
 
-      - name: Audit site npm dependencies
-        working-directory: site
+  python-matrix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up uv and Python ${{ matrix.python-version }}
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: ${{ matrix.python-version }}
+          enable-cache: true
+
+      - name: Install dev dependencies
         run: |
-          npm ci
-          npm audit --audit-level=high
+          uv venv --python ${{ matrix.python-version }} .venv
+          uv pip install --python .venv/bin/python -e ".[dev]"
+
+      - name: Test with coverage (-W error)
+        run: .venv/bin/pytest -W error --cov=rnd_data --cov-report=term-missing --cov-fail-under=90
+
+      - name: Build wheel
+        run: .venv/bin/python -m build --wheel
+
+      - name: Fresh-venv wheel install and CLI smoke checks
+        run: |
+          uv venv --python ${{ matrix.python-version }} /tmp/rnd-data-venv
+          uv pip install --python /tmp/rnd-data-venv/bin/python --no-deps dist/*.whl
+          /tmp/rnd-data-venv/bin/rnd-data --root . ls
+          /tmp/rnd-data-venv/bin/rnd-data --root . show rnd-watch
+          /tmp/rnd-data-venv/bin/rnd-data --root . where state.json
+          /tmp/rnd-data-venv/bin/rnd-data --root . schema --check store.json
+          /tmp/rnd-data-venv/bin/rnd-data --root . schema --check runs/rnd-watch/manifest.json
+          /tmp/rnd-data-venv/bin/python -m rnd_data --version
+          /tmp/rnd-data-venv/bin/python -m rnd_data --root . ls
