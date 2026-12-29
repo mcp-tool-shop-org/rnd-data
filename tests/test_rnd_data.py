@@ -573,7 +573,17 @@ def test_seeded_path_and_copy_location_rules(tmp_path: Path) -> None:
         "C" + ":/folder/file.txt",
         "/ho" + "me/someone/file.txt",
         "sub\\notes.txt",
+        "a:b",
+        "sub/file:1.txt",
+        "./outcome.json",
+        "sub/./outcome.json",
+        "sub//outcome.json",
+        "sub/",
+        "outcome.json\n",
+        "foo\rbar",
+        "foo\x00bar",
     ]
+    assert rnd_data.is_safe_rel_posix_path(".") is False
     for bad_path in bad_paths:
         # Refused on public_file_entry.path, without echoing the path value
         m_pub = make_run_manifest(

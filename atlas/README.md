@@ -1,23 +1,17 @@
 # rnd-data: how it works
 
-Mapped at 2026-12-29 from commit 478db09 by Atlas 1.28.0.
+Mapped at 2026-12-29 from commit e167a01 by Atlas 1.28.0.
 
 ## What this is
 
 The raw data behind the studio's research: every run's receipts and outputs, with a manifest per run (rnd-data-run/v1) that pins each file by SHA-256, plus its MIT read-only Python package under src/. (written by a person)
 
-7 parts, in shell (81 files), Python (75 files), Astro (2 files), CSS (2 files), JavaScript (2 files), TypeScript (2 files) and Rust (1 file). Work enters through 6 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.
+7 parts, in shell (81 files), Python (76 files), Astro (2 files), CSS (2 files), JavaScript (2 files), TypeScript (2 files) and Rust (1 file). Work enters through 6 doors; CI and Release each reach 4 parts, and CI is followed because a pull request goes through it. It publishes to PyPI. It deploys a site to GitHub Pages. People run rnd-data.
 
-## What changed since 2026-12-28 (956624b)
+## What changed since 2026-12-29 (478db09)
 
-- Deploy site to GitHub Pages now also starts on a pull request to main touching 2 paths.
-- Deploy site to GitHub Pages now also runs site/scripts/verify-site.mjs.
-- Verifier Freshness (.github/workflows/verifier-freshness.yml) is a new door. It starts on a schedule (`17 3 * * 1`), Monday at 03:17 UTC; or by hand. It runs no file this map can see.
-- pyproject.toml is now read by .github/workflows/verifier-freshness.yml.
-- runs/rnd-watch/manifest.json is now read by .github/workflows/ci.yml.
-- site/package.json is now read by .github/workflows/pages.yml.
-- And 1 more new writer or reader of a place.
-- 3 files added and 10 changed content, across 5 parts.
+- CI now also runs tests/test_contract_parity.py.
+- 1 file added and 5 changed content, across 4 parts.
 
 ## What comes in
 
@@ -31,6 +25,7 @@ The raw data behind the studio's research: every run's receipts and outputs, wit
 ## What happens through CI
 
 1. The workflow runs verify.sh in the repository root, src/rnd_data/cli.py in src and tests/ in tests; it checks fuzz/ in fuzz and src/ in src.
+   1. Inside tests/test_contract_parity.py, `test_fresh_ingest_tree_outputs_validate_under_both_verifiers` does, in order: `Store` (src), `validate_document`, `validate_file` and `manifest` (Store).
 
 ## Who reads the results
 
@@ -57,7 +52,7 @@ CI writes nothing this map can see.
 
 ## What tends to change together
 
-- **src/rnd_data/schema.py** and **src/rnd_data/store.py** changed together in 5 of 5 commits, inside the src part.
+- **src/rnd_data/schema.py** and **src/rnd_data/store.py** changed together in 5 of 6 commits, inside the src part.
 
 Confidence is low: fewer than 25 source files reach 10 revisions in the window.
 

@@ -67,6 +67,11 @@ jobs:
       - name: Test with coverage (-W error)
         run: uv run --no-sync pytest -W error --cov=rnd_data --cov-report=term-missing --cov-fail-under=90
 
+      - name: Contract parity tests (rnd <-> rnd-data)
+        env:
+          RND_PARITY_REQUIRED: "1"
+        run: uv run --no-sync pytest -W error tests/test_contract_parity.py
+
       - name: Build and twine check
         run: |
           uv run --no-sync python -m build

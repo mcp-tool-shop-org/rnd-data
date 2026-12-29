@@ -102,7 +102,7 @@
       "confidence": "low",
       "highWater": null,
       "name": "src",
-      "qualifyingSourceCommits": 8,
+      "qualifyingSourceCommits": 9,
       "rebaseline": null
     },
     {
@@ -118,7 +118,7 @@
       "confidence": "low",
       "highWater": null,
       "name": "tests",
-      "qualifyingSourceCommits": 11,
+      "qualifyingSourceCommits": 12,
       "rebaseline": null
     }
   ],
@@ -136,8 +136,8 @@
         "path": ".github/dependabot.yml"
       },
       {
-        "commits": 9,
-        "lines": 252,
+        "commits": 11,
+        "lines": 261,
         "path": ".github/workflows/ci.yml"
       },
       {
@@ -246,8 +246,8 @@
         "path": "SHIP_GATE.md"
       },
       {
-        "commits": 19,
-        "lines": 355,
+        "commits": 20,
+        "lines": 415,
         "path": "atlas/README.md"
       },
       {
@@ -256,18 +256,18 @@
         "path": "atlas/boundaries.yaml"
       },
       {
-        "commits": 19,
-        "lines": 1132,
+        "commits": 20,
+        "lines": 1316,
         "path": "atlas/page.json"
       },
       {
-        "commits": 19,
-        "lines": 8642,
+        "commits": 20,
+        "lines": 9619,
         "path": "atlas/statistics.json"
       },
       {
-        "commits": 19,
-        "lines": 31188,
+        "commits": 20,
+        "lines": 32893,
         "path": "atlas/structure.json"
       },
       {
@@ -701,8 +701,8 @@
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/gate.jsonl"
       },
       {
-        "commits": 2,
-        "lines": 11,
+        "commits": 3,
+        "lines": 13,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/job.log"
       },
       {
@@ -716,18 +716,18 @@
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/outcome.json"
       },
       {
-        "commits": 2,
-        "lines": 3,
+        "commits": 3,
+        "lines": 5,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/pin-result.json"
       },
       {
-        "commits": 2,
-        "lines": 15,
+        "commits": 3,
+        "lines": 17,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/files/smoke-window.log"
       },
       {
-        "commits": 3,
-        "lines": 188,
+        "commits": 4,
+        "lines": 206,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try2-content-path/manifest.json"
       },
       {
@@ -761,8 +761,8 @@
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/gate.jsonl"
       },
       {
-        "commits": 2,
-        "lines": 13,
+        "commits": 3,
+        "lines": 15,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/job.log"
       },
       {
@@ -776,18 +776,18 @@
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/outcome.json"
       },
       {
-        "commits": 2,
-        "lines": 3,
+        "commits": 3,
+        "lines": 5,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/pin-result.json"
       },
       {
-        "commits": 2,
-        "lines": 17,
+        "commits": 3,
+        "lines": 19,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/files/smoke-window.log"
       },
       {
-        "commits": 3,
-        "lines": 188,
+        "commits": 4,
+        "lines": 206,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try4/manifest.json"
       },
       {
@@ -811,8 +811,8 @@
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/gate.jsonl"
       },
       {
-        "commits": 2,
-        "lines": 13,
+        "commits": 3,
+        "lines": 15,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/job.log"
       },
       {
@@ -826,13 +826,13 @@
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/outcome.json"
       },
       {
-        "commits": 2,
-        "lines": 3,
+        "commits": 3,
+        "lines": 5,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/pin-result.json"
       },
       {
-        "commits": 2,
-        "lines": 98,
+        "commits": 3,
+        "lines": 100,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/prestep_fit_tokenizer.py"
       },
       {
@@ -841,13 +841,13 @@
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/rung_prestep_muse.py"
       },
       {
-        "commits": 2,
-        "lines": 17,
+        "commits": 3,
+        "lines": 19,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/files/smoke-window.log"
       },
       {
-        "commits": 3,
-        "lines": 233,
+        "commits": 4,
+        "lines": 257,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019--try5/manifest.json"
       },
       {
@@ -876,8 +876,8 @@
         "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/gate.jsonl"
       },
       {
-        "commits": 2,
-        "lines": 13,
+        "commits": 3,
+        "lines": 15,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/job.log"
       },
       {
@@ -886,18 +886,18 @@
         "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/outcome.draft.json"
       },
       {
-        "commits": 2,
-        "lines": 3,
+        "commits": 3,
+        "lines": 5,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/pin-result.json"
       },
       {
-        "commits": 2,
-        "lines": 17,
+        "commits": 3,
+        "lines": 19,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/out/smoke-window.log"
       },
       {
-        "commits": 2,
-        "lines": 89,
+        "commits": 3,
+        "lines": 91,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/prestep_fit_tokenizer.py"
       },
       {
@@ -906,8 +906,8 @@
         "path": "runs/receipts--colab--rung-prestep-muse-20261019/files/rung_prestep_muse.py"
       },
       {
-        "commits": 3,
-        "lines": 233,
+        "commits": 4,
+        "lines": 257,
         "path": "runs/receipts--colab--rung-prestep-muse-20261019/manifest.json"
       },
       {
@@ -1481,8 +1481,8 @@
         "path": "runs/receipts--colab--window12b-20261017/files/outcome.json"
       },
       {
-        "commits": 2,
-        "lines": 1085,
+        "commits": 3,
+        "lines": 1087,
         "path": "runs/receipts--colab--window12b-20261017/files/pin-result.json"
       },
       {
@@ -1501,8 +1501,8 @@
         "path": "runs/receipts--colab--window12b-20261017/files/status.log"
       },
       {
-        "commits": 3,
-        "lines": 223,
+        "commits": 4,
+        "lines": 229,
         "path": "runs/receipts--colab--window12b-20261017/manifest.json"
       },
       {
@@ -1531,8 +1531,8 @@
         "path": "runs/receipts--colab--window12c-20261017/files/outcome.json"
       },
       {
-        "commits": 2,
-        "lines": 1187,
+        "commits": 3,
+        "lines": 1189,
         "path": "runs/receipts--colab--window12c-20261017/files/pin-result.json"
       },
       {
@@ -1551,8 +1551,8 @@
         "path": "runs/receipts--colab--window12c-20261017/files/status.log"
       },
       {
-        "commits": 3,
-        "lines": 223,
+        "commits": 4,
+        "lines": 229,
         "path": "runs/receipts--colab--window12c-20261017/manifest.json"
       },
       {
@@ -1581,8 +1581,8 @@
         "path": "runs/receipts--colab--window12d-20261017/files/outcome.json"
       },
       {
-        "commits": 2,
-        "lines": 1195,
+        "commits": 3,
+        "lines": 1199,
         "path": "runs/receipts--colab--window12d-20261017/files/pin-result.json"
       },
       {
@@ -1601,8 +1601,8 @@
         "path": "runs/receipts--colab--window12d-20261017/files/status.log"
       },
       {
-        "commits": 3,
-        "lines": 223,
+        "commits": 4,
+        "lines": 229,
         "path": "runs/receipts--colab--window12d-20261017/manifest.json"
       },
       {
@@ -1676,8 +1676,8 @@
         "path": "runs/receipts--colab--window12f-20261017/files/outcome.json"
       },
       {
-        "commits": 2,
-        "lines": 1338,
+        "commits": 3,
+        "lines": 1346,
         "path": "runs/receipts--colab--window12f-20261017/files/pin-result.json"
       },
       {
@@ -1696,8 +1696,8 @@
         "path": "runs/receipts--colab--window12f-20261017/files/status.log"
       },
       {
-        "commits": 3,
-        "lines": 223,
+        "commits": 4,
+        "lines": 229,
         "path": "runs/receipts--colab--window12f-20261017/manifest.json"
       },
       {
@@ -1726,23 +1726,23 @@
         "path": "runs/receipts--colab--window12g-20261017/files/outcome.json"
       },
       {
-        "commits": 2,
-        "lines": 2,
+        "commits": 3,
+        "lines": 3,
         "path": "runs/receipts--colab--window12g-20261017/files/resume/pilot-w0/granite-4.2-30b.jsonl.sha256"
       },
       {
-        "commits": 2,
-        "lines": 2,
+        "commits": 3,
+        "lines": 3,
         "path": "runs/receipts--colab--window12g-20261017/files/resume/pilot-w0/muse-glimmer-30b.jsonl.sha256"
       },
       {
-        "commits": 2,
-        "lines": 2,
+        "commits": 3,
+        "lines": 3,
         "path": "runs/receipts--colab--window12g-20261017/files/resume/pilot-w0/nemotron-3.5-bolt-74b-a9b.jsonl.sha256"
       },
       {
-        "commits": 2,
-        "lines": 2,
+        "commits": 3,
+        "lines": 3,
         "path": "runs/receipts--colab--window12g-20261017/files/resume/pilot-w0/nemotron-3.5-lightning-30b-a3b.jsonl.sha256"
       },
       {
@@ -1761,8 +1761,8 @@
         "path": "runs/receipts--colab--window12g-20261017/files/status.log"
       },
       {
-        "commits": 3,
-        "lines": 317,
+        "commits": 4,
+        "lines": 371,
         "path": "runs/receipts--colab--window12g-20261017/manifest.json"
       },
       {
@@ -1796,13 +1796,13 @@
         "path": "runs/receipts--colab--window12h-20261017/files/pin-result.json"
       },
       {
-        "commits": 2,
-        "lines": 2,
+        "commits": 3,
+        "lines": 3,
         "path": "runs/receipts--colab--window12h-20261017/files/resume/pilot-w0/muse-glimmer-30b.jsonl.sha256"
       },
       {
-        "commits": 2,
-        "lines": 2,
+        "commits": 3,
+        "lines": 3,
         "path": "runs/receipts--colab--window12h-20261017/files/resume/pilot-w0/nemotron-3.5-lightning-30b-a3b.jsonl.sha256"
       },
       {
@@ -1821,8 +1821,8 @@
         "path": "runs/receipts--colab--window12h-20261017/files/status.log"
       },
       {
-        "commits": 3,
-        "lines": 276,
+        "commits": 4,
+        "lines": 304,
         "path": "runs/receipts--colab--window12h-20261017/manifest.json"
       },
       {
@@ -2216,8 +2216,8 @@
         "path": "runs/receipts--colab--window12s6a-20261018/files/outcome.json"
       },
       {
-        "commits": 2,
-        "lines": 910,
+        "commits": 3,
+        "lines": 920,
         "path": "runs/receipts--colab--window12s6a-20261018/files/pin-result.json"
       },
       {
@@ -2231,8 +2231,8 @@
         "path": "runs/receipts--colab--window12s6a-20261018/files/stub_rung.sh"
       },
       {
-        "commits": 3,
-        "lines": 128,
+        "commits": 4,
+        "lines": 134,
         "path": "runs/receipts--colab--window12s6a-20261018/manifest.json"
       },
       {
@@ -2256,8 +2256,8 @@
         "path": "runs/receipts--colab--window12s6b-20261018/files/outcome.json"
       },
       {
-        "commits": 2,
-        "lines": 549,
+        "commits": 3,
+        "lines": 555,
         "path": "runs/receipts--colab--window12s6b-20261018/files/pin-result.json"
       },
       {
@@ -2271,8 +2271,8 @@
         "path": "runs/receipts--colab--window12s6b-20261018/files/stub_rung.sh"
       },
       {
-        "commits": 3,
-        "lines": 128,
+        "commits": 4,
+        "lines": 134,
         "path": "runs/receipts--colab--window12s6b-20261018/manifest.json"
       },
       {
@@ -2296,8 +2296,8 @@
         "path": "runs/receipts--colab--window13b-20261018/files/card-values.json"
       },
       {
-        "commits": 2,
-        "lines": 32,
+        "commits": 3,
+        "lines": 38,
         "path": "runs/receipts--colab--window13b-20261018/files/launch.sh"
       },
       {
@@ -2326,8 +2326,8 @@
         "path": "runs/receipts--colab--window13b-20261018/files/status.log"
       },
       {
-        "commits": 3,
-        "lines": 238,
+        "commits": 4,
+        "lines": 244,
         "path": "runs/receipts--colab--window13b-20261018/manifest.json"
       },
       {
@@ -2971,18 +2971,18 @@
         "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/gate.jsonl"
       },
       {
-        "commits": 2,
-        "lines": 7,
+        "commits": 3,
+        "lines": 9,
         "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/job.log"
       },
       {
-        "commits": 2,
-        "lines": 22,
+        "commits": 3,
+        "lines": 24,
         "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/launch.out"
       },
       {
-        "commits": 2,
-        "lines": 24,
+        "commits": 3,
+        "lines": 28,
         "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/launch.sh"
       },
       {
@@ -3001,23 +3001,23 @@
         "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/outcome.json"
       },
       {
-        "commits": 2,
-        "lines": 28,
+        "commits": 3,
+        "lines": 30,
         "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/pin-result.json"
       },
       {
-        "commits": 2,
-        "lines": 65,
+        "commits": 3,
+        "lines": 67,
         "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/probe_bolt_fetch.py"
       },
       {
-        "commits": 2,
-        "lines": 22,
+        "commits": 3,
+        "lines": 24,
         "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/rig.log"
       },
       {
-        "commits": 2,
-        "lines": 9,
+        "commits": 3,
+        "lines": 11,
         "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/smoke-window.log"
       },
       {
@@ -3036,8 +3036,8 @@
         "path": "runs/receipts--colab--window13o-probe-bolt-20261018/files/vm_gate.py"
       },
       {
-        "commits": 3,
-        "lines": 329,
+        "commits": 4,
+        "lines": 371,
         "path": "runs/receipts--colab--window13o-probe-bolt-20261018/manifest.json"
       },
       {
@@ -3071,8 +3071,8 @@
         "path": "runs/receipts--colab--window13p-rung-deadline-20261018/files/launch.out"
       },
       {
-        "commits": 2,
-        "lines": 40,
+        "commits": 3,
+        "lines": 48,
         "path": "runs/receipts--colab--window13p-rung-deadline-20261018/files/launch.sh"
       },
       {
@@ -3116,8 +3116,8 @@
         "path": "runs/receipts--colab--window13p-rung-deadline-20261018/files/vm_gate.py"
       },
       {
-        "commits": 3,
-        "lines": 248,
+        "commits": 4,
+        "lines": 254,
         "path": "runs/receipts--colab--window13p-rung-deadline-20261018/manifest.json"
       },
       {
@@ -3291,43 +3291,43 @@
         "path": "runs/receipts--colab--window13r-dead-kernel-stall600-20261018/manifest.json"
       },
       {
-        "commits": 1,
-        "lines": 203,
+        "commits": 2,
+        "lines": 406,
         "path": "runs/receipts--colab--window13s-rung-rescore-20261018/files/card-values.json"
       },
       {
-        "commits": 1,
-        "lines": 286,
+        "commits": 2,
+        "lines": 572,
         "path": "runs/receipts--colab--window13s-rung-rescore-20261018/files/smoke_window.sh"
       },
       {
-        "commits": 1,
-        "lines": 119,
+        "commits": 2,
+        "lines": 238,
         "path": "runs/receipts--colab--window13s-rung-rescore-20261018/files/vm_gate.py"
       },
       {
-        "commits": 2,
-        "lines": 62,
+        "commits": 3,
+        "lines": 109,
         "path": "runs/receipts--colab--window13s-rung-rescore-20261018/manifest.json"
       },
       {
-        "commits": 1,
-        "lines": 203,
+        "commits": 2,
+        "lines": 406,
         "path": "runs/receipts--colab--window13t-rescore-20261018/files/card-values.json"
       },
       {
-        "commits": 1,
-        "lines": 286,
+        "commits": 2,
+        "lines": 572,
         "path": "runs/receipts--colab--window13t-rescore-20261018/files/smoke_window.sh"
       },
       {
-        "commits": 1,
-        "lines": 119,
+        "commits": 2,
+        "lines": 238,
         "path": "runs/receipts--colab--window13t-rescore-20261018/files/vm_gate.py"
       },
       {
-        "commits": 2,
-        "lines": 127,
+        "commits": 3,
+        "lines": 239,
         "path": "runs/receipts--colab--window13t-rescore-20261018/manifest.json"
       },
       {
@@ -3386,8 +3386,8 @@
         "path": "runs/receipts--colab--window13u-probe-xet-20261019/files/pin-result.json"
       },
       {
-        "commits": 2,
-        "lines": 120,
+        "commits": 3,
+        "lines": 122,
         "path": "runs/receipts--colab--window13u-probe-xet-20261019/files/probe_xet_signal.py"
       },
       {
@@ -3411,8 +3411,8 @@
         "path": "runs/receipts--colab--window13u-probe-xet-20261019/files/vm_gate.py"
       },
       {
-        "commits": 4,
-        "lines": 301,
+        "commits": 5,
+        "lines": 307,
         "path": "runs/receipts--colab--window13u-probe-xet-20261019/manifest.json"
       },
       {
@@ -3436,8 +3436,8 @@
         "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/README.md"
       },
       {
-        "commits": 1,
-        "lines": 203,
+        "commits": 2,
+        "lines": 406,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/card-values.json"
       },
       {
@@ -3446,13 +3446,13 @@
         "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/launch.out"
       },
       {
-        "commits": 2,
-        "lines": 5,
+        "commits": 3,
+        "lines": 7,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/out/critic-eval/s0/critic-eval.log"
       },
       {
-        "commits": 2,
-        "lines": 5,
+        "commits": 3,
+        "lines": 7,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/out/critic-eval/s1/critic-eval.log"
       },
       {
@@ -3476,8 +3476,8 @@
         "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/files/vm_gate.py"
       },
       {
-        "commits": 3,
-        "lines": 245,
+        "commits": 4,
+        "lines": 272,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-a-20261019/manifest.json"
       },
       {
@@ -3496,8 +3496,8 @@
         "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/.fetch.out"
       },
       {
-        "commits": 1,
-        "lines": 203,
+        "commits": 2,
+        "lines": 406,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/card-values.json"
       },
       {
@@ -3506,13 +3506,13 @@
         "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/launch.out"
       },
       {
-        "commits": 2,
-        "lines": 5,
+        "commits": 3,
+        "lines": 7,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/out/critic-eval/s0/critic-eval.log"
       },
       {
-        "commits": 2,
-        "lines": 5,
+        "commits": 3,
+        "lines": 7,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/out/critic-eval/s1/critic-eval.log"
       },
       {
@@ -3536,8 +3536,8 @@
         "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/files/vm_gate.py"
       },
       {
-        "commits": 3,
-        "lines": 230,
+        "commits": 4,
+        "lines": 257,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-b-20261019/manifest.json"
       },
       {
@@ -3556,8 +3556,8 @@
         "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/.fetch.out"
       },
       {
-        "commits": 1,
-        "lines": 203,
+        "commits": 2,
+        "lines": 406,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/card-values.json"
       },
       {
@@ -3566,18 +3566,18 @@
         "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/launch.out"
       },
       {
-        "commits": 2,
-        "lines": 5,
+        "commits": 3,
+        "lines": 7,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/out/critic-eval/s0/critic-eval.log"
       },
       {
-        "commits": 2,
-        "lines": 5,
+        "commits": 3,
+        "lines": 7,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/out/critic-eval/s1/critic-eval.log"
       },
       {
-        "commits": 2,
-        "lines": 5,
+        "commits": 3,
+        "lines": 7,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/out/critic-eval/s2/critic-eval.log"
       },
       {
@@ -3601,8 +3601,8 @@
         "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/files/vm_gate.py"
       },
       {
-        "commits": 3,
-        "lines": 251,
+        "commits": 4,
+        "lines": 284,
         "path": "runs/receipts--colab--window13v-rung-critic-eval-c-20261019/manifest.json"
       },
       {
@@ -3646,8 +3646,8 @@
         "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/.fetch.out"
       },
       {
-        "commits": 1,
-        "lines": 203,
+        "commits": 2,
+        "lines": 406,
         "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/card-values.json"
       },
       {
@@ -3656,8 +3656,8 @@
         "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/launch.out"
       },
       {
-        "commits": 2,
-        "lines": 5,
+        "commits": 3,
+        "lines": 7,
         "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/out/critic-eval/s0/critic-eval.log"
       },
       {
@@ -3681,8 +3681,8 @@
         "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/files/vm_gate.py"
       },
       {
-        "commits": 3,
-        "lines": 349,
+        "commits": 4,
+        "lines": 430,
         "path": "runs/receipts--colab--window13w-critic-eval-muse-s0-20261019/manifest.json"
       },
       {
@@ -3701,8 +3701,8 @@
         "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/.fetch.out"
       },
       {
-        "commits": 1,
-        "lines": 203,
+        "commits": 2,
+        "lines": 406,
         "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/card-values.json"
       },
       {
@@ -3711,8 +3711,8 @@
         "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/launch.out"
       },
       {
-        "commits": 2,
-        "lines": 5,
+        "commits": 3,
+        "lines": 7,
         "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/out/critic-eval/s1/critic-eval.log"
       },
       {
@@ -3736,8 +3736,8 @@
         "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/files/vm_gate.py"
       },
       {
-        "commits": 3,
-        "lines": 349,
+        "commits": 4,
+        "lines": 430,
         "path": "runs/receipts--colab--window13x-critic-eval-muse-s1-20261019/manifest.json"
       },
       {
@@ -3756,8 +3756,8 @@
         "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/.fetch.out"
       },
       {
-        "commits": 1,
-        "lines": 203,
+        "commits": 2,
+        "lines": 406,
         "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/card-values.json"
       },
       {
@@ -3766,13 +3766,13 @@
         "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/launch.out"
       },
       {
-        "commits": 2,
-        "lines": 38,
+        "commits": 3,
+        "lines": 46,
         "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/launch.sh"
       },
       {
-        "commits": 2,
-        "lines": 5,
+        "commits": 3,
+        "lines": 7,
         "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/out/critic-eval/s0/critic-eval.log"
       },
       {
@@ -3796,8 +3796,8 @@
         "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/files/vm_gate.py"
       },
       {
-        "commits": 3,
-        "lines": 334,
+        "commits": 4,
+        "lines": 421,
         "path": "runs/receipts--colab--window13y-critic-eval-lightning-s0-20261019/manifest.json"
       },
       {
@@ -3946,8 +3946,8 @@
         "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/.fetch.out"
       },
       {
-        "commits": 1,
-        "lines": 203,
+        "commits": 2,
+        "lines": 406,
         "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/card-values.json"
       },
       {
@@ -3956,8 +3956,8 @@
         "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/launch.out"
       },
       {
-        "commits": 2,
-        "lines": 5,
+        "commits": 3,
+        "lines": 7,
         "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/out/critic-eval/s0/critic-eval.log"
       },
       {
@@ -3981,8 +3981,8 @@
         "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/files/vm_gate.py"
       },
       {
-        "commits": 3,
-        "lines": 349,
+        "commits": 4,
+        "lines": 430,
         "path": "runs/receipts--colab--window14b-critic-eval-confirm-muse-s0-20261019/manifest.json"
       },
       {
@@ -4406,8 +4406,8 @@
         "path": "runs/receipts--colab/files/stub_rung.sh"
       },
       {
-        "commits": 2,
-        "lines": 36,
+        "commits": 3,
+        "lines": 44,
         "path": "runs/receipts--colab/files/stub_rung_launch.sh"
       },
       {
@@ -4416,8 +4416,8 @@
         "path": "runs/receipts--colab/files/units-ledger.md"
       },
       {
-        "commits": 3,
-        "lines": 212,
+        "commits": 4,
+        "lines": 218,
         "path": "runs/receipts--colab/manifest.json"
       },
       {
@@ -4451,8 +4451,8 @@
         "path": "runs/receipts--offrig-supervl-convert-20261019--plan2/files/job.log"
       },
       {
-        "commits": 2,
-        "lines": 80,
+        "commits": 3,
+        "lines": 82,
         "path": "runs/receipts--offrig-supervl-convert-20261019--plan2/files/outcome.json"
       },
       {
@@ -4466,8 +4466,8 @@
         "path": "runs/receipts--offrig-supervl-convert-20261019--plan2/files/upload-job.log"
       },
       {
-        "commits": 3,
-        "lines": 98,
+        "commits": 4,
+        "lines": 104,
         "path": "runs/receipts--offrig-supervl-convert-20261019--plan2/manifest.json"
       },
       {
@@ -6691,7 +6691,7 @@
         "path": "runs/xrpl-lab-runs--sweep-9a46584-20261021T0018Z/manifest.json"
       },
       {
-        "commits": 4,
+        "commits": 5,
         "lines": 44,
         "path": "site/astro.config.mjs"
       },
@@ -6806,8 +6806,8 @@
         "path": "src/rnd_data/cli.py"
       },
       {
-        "commits": 6,
-        "lines": 937,
+        "commits": 7,
+        "lines": 957,
         "path": "src/rnd_data/schema.py"
       },
       {
@@ -6832,12 +6832,17 @@
       },
       {
         "commits": 1,
+        "lines": 360,
+        "path": "tests/test_contract_parity.py"
+      },
+      {
+        "commits": 1,
         "lines": 143,
         "path": "tests/test_fuzz_corpus.py"
       },
       {
-        "commits": 11,
-        "lines": 1873,
+        "commits": 12,
+        "lines": 1883,
         "path": "tests/test_rnd_data.py"
       },
       {
@@ -6856,9 +6861,9 @@
     "level": "low",
     "reason": "fewer than 25 source files reach 10 revisions in the window"
   },
-  "generatedAt": "2026-12-29T00:20:03.187Z",
+  "generatedAt": "2026-12-29T00:58:36.055Z",
   "generatedFrom": {
-    "commit": "478db09b74bea3650d8b827221a9ad74f5eeaa7e"
+    "commit": "e167a01a0c88667588e3d72b651fe9236730ab79"
   },
   "packageImports": {
     "filesWithLeftOutImports": 0,
@@ -6921,9 +6926,9 @@
     {
       "a": "src/rnd_data/schema.py",
       "b": "src/rnd_data/store.py",
-      "either": 5,
+      "either": 6,
       "shared": 5,
-      "strength": 1
+      "strength": 0.833333
     }
   ],
   "parameters": {
@@ -6936,16 +6941,16 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "revision-depth",
-    "headDate": "2026-12-28T19:18:55-05:00",
-    "inScopeFiles": 1339,
+    "headDate": "2026-12-28T19:57:13-05:00",
+    "inScopeFiles": 1340,
     "pinnedStart": null,
     "priorFloor": "fallen",
-    "qualifyingCommits": 41,
+    "qualifyingCommits": 43,
     "qualifyingMinimum": 30,
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-07-02T00:18:55.000Z",
+    "since": "2026-07-02T00:57:13.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",
